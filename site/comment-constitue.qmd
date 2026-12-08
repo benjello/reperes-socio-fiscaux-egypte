@@ -1,0 +1,43 @@
+# Comment ces repères sont constitués {.unnumbered}
+
+## Les sources
+
+Les textes de loi sont cités par leur numéro, leur date et leur parution à la *Gazette
+officielle* (الجريدة الرسمية) ou aux *Faits égyptiens* (الوقائع المصرية, pour les décisions
+réglementaires). Quand un texte n'est cité que d'après une reproduction (sites juridiques,
+traductions), la page le dit ; aucun barème n'est publié sur cette seule base.
+
+Les chiffres budgétaires viennent de deux familles de documents du ministère des Finances :
+
+- les **lois de règlement** du compte définitif, publiées à la *Gazette*, pour les totaux
+  réalisés ;
+- l'**exposé financier** (البيان المالي) joint à chaque projet de budget, pour le détail réalisé
+  des subventions et prestations sociales et pour les montants des prestations.
+
+Les versements des prestations sociales viennent des bulletins annuels de l'agence statistique
+(CAPMAS) ; les transferts du programme Takāful et Karāma financés par la Banque mondiale, des états
+audités du projet.
+
+## La lecture des documents
+
+Beaucoup de ces documents sont des images (scans, tableaux sans texte). Chaque montant y a été
+lu sur l'image, chiffre par chiffre, et contrôlé par les sommes que le document publie lui-même
+(sous-totaux, totaux) : un chiffre arabe ambigu (٢ et ٣, ٧ et ٨) n'est retenu que si ces sommes
+le confirment. Les montants lus dans plusieurs documents ont été comparés.
+
+## Les séries chiffrées
+
+Les séries ne sont pas saisies dans les pages : elles sont tenues à part, figées et rattachées
+à leur source. Les regroupements (familles de postes du chapitre 4) additionnent des postes
+publiés, sans autre calcul ; les parts sont calculées et signalées comme telles. Une série n'est
+jamais prolongée par une autre source sans que la rupture soit dite.
+
+## L'exercice budgétaire
+
+L'exercice court du 1^er^ juillet au 30 juin. « 2024/25 » désigne l'exercice du 1^er^ juillet
+2024 au 30 juin 2025. Tous les montants sont en livres égyptiennes (EGP) courantes.
+
+## Références {.unnumbered}
+
+::: {#refs}
+:::

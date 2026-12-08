@@ -1,0 +1,96 @@
+# Le budget de l'État réalisé {#sec-budget}
+
+```{python}
+#| echo: false
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd()))
+import pandas as pd
+from IPython.display import Markdown
+import series_eg as s
+
+def tableau(t, dec=1):
+    t = t.map(lambda x: s.fmt(x, dec))
+    return Markdown(t.to_markdown())
+```
+
+::: {.callout-note appearance="simple"}
+## Sources et datation
+
+Chiffres **réalisés** (« ختامي »), lus dans les lois de règlement du compte définitif du budget
+de l'État publiées à la *Gazette officielle* (الجريدة الرسمية), tableau 1 « الصورة الإجمالية » ou
+articles 1 à 4. L'exercice budgétaire court du 1^er^ juillet au 30 juin : « 2024/25 » désigne
+l'exercice clos le 30 juin 2025. Montants en livres égyptiennes (EGP) courantes.
+:::
+
+## Vue d'ensemble
+
+Entre 2015/16 et 2024/25, les dépenses de l'État égyptien ont été multipliées par 4,8 (de 818 à
+3 905 milliards d'EGP courants) et ses recettes par 5,4 (de 491 à 2 644 milliards). Trois
+constats structurent la décennie :
+
+- **la charge d'intérêts domine** : de 30 % des dépenses en 2015/16, elle passe à 49 % en
+  2024/25 ; elle absorbe cette année-là 73 % des recettes ;
+- **les impôts portent les recettes** : entre 70 % et 83 % des recettes selon les années, sauf
+  en 2023/24, où les « autres recettes » atteignent 903 milliards et ramènent la part des impôts
+  à 64 % ;
+- **le chapitre des subventions, dons et prestations sociales** (le « chapitre 4 », objet du
+  [chapitre suivant](subventions.qmd)) recule de 25-27 % des dépenses (2015/16-2017/18) à 16-21 %
+  ensuite, alors que son montant triple.
+
+<!-- TODO (rédacteur) : exprimer les montants en EGP constants (indice des prix à la
+consommation de CAPMAS, dernier indice publié) et en part du PIB (comptes nationaux du ministère
+de la Planification), une fois ces séries vérifiées. -->
+
+## Recettes et dépenses, 2015/16-2024/25
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-budget
+#| tbl-cap: "Budget de l'État réalisé, par chapitre, 2015/16-2024/25 (milliards d'EGP courants)"
+tableau(s.budget())
+```
+:::
+
+*Source* : lois de règlement du compte définitif [@cd2016-17; @cd2017-18; @cd2018-19;
+@loi12-2021; @loi28-2022; @loi32-2023; @loi16-2025; @loi12-2026]. Les montants publiés à la
+livre près ont été arrondis ; les sous-totaux publiés (recettes, dépenses) sont égaux à la somme
+de leurs chapitres pour chaque exercice. *Note de lecture* : en 2024/25, l'État a encaissé
+2 644 milliards d'EGP de recettes, dont 2 202 milliards d'impôts, et dépensé 3 905 milliards,
+dont 1 919 milliards d'intérêts.
+
+Les dépenses ici retenues sont celles des six premiers chapitres (« الاستخدامات » hors
+acquisition d'actifs financiers — chapitre 7 — et remboursement des emprunts — chapitre 8). Les
+recettes excluent les produits des prêts et des cessions d'actifs. L'écart entre les deux n'est
+donc pas le besoin de financement publié par les lois de règlement, qui inclut ces opérations.
+
+## La structure des dépenses
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-parts
+#| tbl-cap: "Part de chaque chapitre dans les dépenses réalisées, 2015/16-2024/25 (%)"
+tableau(s.parts_depenses())
+```
+:::
+
+*Source* : comme le @tbl-budget ; parts calculées.
+
+La masse salariale recule régulièrement dans les dépenses (de 26 % à 15 %), tandis que
+l'investissement public culmine en 2021/22 (18 %) avant de revenir à 10 %. Les intérêts, après un repli en 2020/21-2021/22 (36 % puis 32 %),
+atteignent 45 % en 2023/24 et 49 % en 2024/25.
+
+<!-- TODO (documentaliste) : sourcer l'explication de la hausse des intérêts (rapports de la
+Banque centrale, البيان المالي) et l'origine des « autres recettes » exceptionnelles de
+2023/24 avant de l'écrire. -->
+
+## Remarques sur les sources
+
+- **2015/16 à 2018/19** : les synthèses des comptes définitifs publiées par le ministère des
+  Finances sont des extraits scannés de la *Gazette officielle* ; chaque montant est contrôlé par
+  les sommes publiées, et 2016/17 et 2017/18 figurent dans deux documents concordants. Pour
+  2015/16, un seul chiffre (les milliers des intérêts) n'est établi que par la somme.
+- **2022/23** : la loi de règlement propre à l'exercice n'a pas été trouvée ; les montants sont
+  ceux de la colonne « exercice précédent » de la loi de règlement de 2023/24.
+- Les couches texte des documents du ministère donnent parfois des dixièmes de millions
+  différents de la *Gazette officielle* (2018/19) : seul le texte publié au journal est retenu.

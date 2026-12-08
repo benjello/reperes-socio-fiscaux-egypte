@@ -1,0 +1,631 @@
+[
+ {
+  "id": "cd2016-17",
+  "type": "legislation",
+  "title": "Loi de règlement du compte définitif du budget de l'État, exercice 2016/17",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     5
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 22 bis (ج) du 5 juin 2018 ; tableau 1 « الصورة الإجمالية »."
+ },
+ {
+  "id": "cd2017-18",
+  "type": "legislation",
+  "title": "Loi de règlement du compte définitif du budget de l'État, exercice 2017/18",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     24
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 16 bis (ك) du 24 avril 2019 ; tableau 1."
+ },
+ {
+  "id": "cd2018-19",
+  "type": "legislation",
+  "title": "Loi de règlement du compte définitif du budget de l'État, exercice 2018/19",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     24
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 25 bis (هـ) du 24 juin 2020 ; tableau 1.",
+  "URL": "https://mof.gov.eg/ar/financial-data/final-account"
+ },
+ {
+  "id": "loi12-2021",
+  "type": "legislation",
+  "title": "Loi n° 12 de 2021 portant règlement du compte définitif du budget de l'État, exercice 2019/20",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     31
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 21 bis (أ) du 31 mai 2021 ; art. 1-2 et tableau 1."
+ },
+ {
+  "id": "loi28-2022",
+  "type": "legislation",
+  "title": "Loi n° 28 de 2022 portant règlement du compte définitif du budget de l'État, exercice 2020/21",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     26
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 21 (تابع) du 26 mai 2022 ; art. 1-4."
+ },
+ {
+  "id": "loi32-2023",
+  "type": "legislation",
+  "title": "Loi n° 32 de 2023 portant règlement du compte définitif du budget de l'État, exercice 2021/22",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     19
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 24 bis (د) du 20 juin 2023 ; art. 1-4.",
+  "URL": "https://mksegypt.org/ar/laws/17367"
+ },
+ {
+  "id": "loi16-2025",
+  "type": "legislation",
+  "title": "Loi n° 16 de 2025 portant règlement du compte définitif du budget de l'État, exercice 2023/24",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     13
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 19 bis (ج) du 13 mai 2025 ; art. 1-4 et tableau 1 (colonne 2022/23 comprise)."
+ },
+ {
+  "id": "loi12-2026",
+  "type": "legislation",
+  "title": "Loi n° 12 de 2026 portant règlement du compte définitif du budget de l'État, exercice 2024/25",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     4
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 23 تابع (أ) du 4 juin 2026 ; art. 1-5 et 10.",
+  "URL": "https://mksegypt.org/ar/laws/24669"
+ },
+ {
+  "id": "loi91-2023",
+  "type": "legislation",
+  "title": "Loi n° 91 de 2023 portant budget de l'État pour l'exercice 2023/24",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     30
+    ]
+   ]
+  },
+  "note": "Texte et tableaux 1-3 reproduits par mksegypt.org.",
+  "URL": "https://mksegypt.org/ar/laws/17432"
+ },
+ {
+  "id": "dec540-2015",
+  "type": "legislation",
+  "title": "Décision du Président du Conseil des ministres n° 540 de 2015 (programme Takāful et Karāma)",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     3,
+     11
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية n° 10 bis (د) du 11 mars 2015."
+ },
+ {
+  "id": "loi12-2025",
+  "type": "legislation",
+  "title": "Loi n° 12 de 2025 sur la sécurité sociale (الضمان الاجتماعي)",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     3
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 14 (تابع) du 3 avril 2025 ; abroge la loi n° 137 de 2010."
+ },
+ {
+  "id": "loi91-2005",
+  "type": "legislation",
+  "title": "Loi n° 91 de 2005 relative à l'impôt sur le revenu",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "note": "Règlement d'application : décret n° 991 de 2005.",
+  "URL": "https://www.wipo.int/wipolex/en/legislation/details/19870"
+ },
+ {
+  "id": "loi151-2026",
+  "type": "legislation",
+  "title": "Loi n° 151 de 2026 modifiant certaines dispositions de la loi relative à l'impôt sur le revenu",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     28
+    ]
+   ]
+  },
+  "note": "En vigueur le lendemain de sa publication.",
+  "URL": "https://lawhub.info/eg/?p=19390"
+ },
+ {
+  "id": "loi67-2016",
+  "type": "legislation",
+  "title": "Loi n° 67 de 2016 relative à la taxe sur la valeur ajoutée",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "note": "Administration fiscale égyptienne (ETA).",
+  "URL": "https://www.eta.gov.eg/"
+ },
+ {
+  "id": "loi206-2020",
+  "type": "legislation",
+  "title": "Loi n° 206 de 2020 relative aux procédures fiscales unifiées",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "note": ""
+ },
+ {
+  "id": "loi148-2019",
+  "type": "legislation",
+  "title": "Loi n° 148 de 2019 sur les assurances sociales et les pensions",
+  "jurisdiction": "Égypte",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     8,
+     19
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية n° 33 bis (أ) du 19 août 2019.",
+  "URL": "https://manshurat.org/node/61247"
+ },
+ {
+  "id": "worldbank-p145699",
+  "type": "report",
+  "title": "Strengthening Social Safety Net Project (P145699) : audited financial statements, 2014/15-2023/24",
+  "author": [
+   {
+    "literal": "Banque mondiale"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "note": "États « Fund Accountability Statement » audités du programme Takāful et Karāma.",
+  "URL": "https://documents.worldbank.org/en/publication/documents-reports/documentlist?projectid_s=P145699"
+ },
+ {
+  "id": "worldbank-icr2024",
+  "type": "report",
+  "title": "Strengthening Social Safety Net Project : Implementation Completion and Results Report",
+  "author": [
+   {
+    "literal": "Banque mondiale"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ari2025",
+  "type": "report",
+  "title": "Egypt's Takaful and Karama Program",
+  "author": [
+   {
+    "literal": "Arab Reform Initiative"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4
+    ]
+   ]
+  },
+  "URL": "https://www.arab-reform.net/wp-content/uploads/2025/04/Egypts-Takaful-and-Karama-program.pdf"
+ },
+ {
+  "id": "capmas-services-sociaux-2016",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاءات الخدمات الاجتماعية 2016 (bulletin annuel des statistiques des services sociaux)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.capmas.gov.eg/"
+ },
+ {
+  "id": "capmas-services-sociaux-2022",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاءات الخدمات الاجتماعية 2022 (bulletin annuel des statistiques des services sociaux)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.capmas.gov.eg/"
+ },
+ {
+  "id": "capmas-services-sociaux-2023",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاءات الخدمات الاجتماعية 2023 (bulletin annuel des statistiques des services sociaux)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.capmas.gov.eg/"
+ },
+ {
+  "id": "capmas-services-sociaux-2024",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاءات الخدمات الاجتماعية 2024 (bulletin annuel des statistiques des services sociaux)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.capmas.gov.eg/"
+ },
+ {
+  "id": "bayan2015",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2015/16 (exposé financier du budget 2015/16)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2016",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2016/17 (exposé financier du budget 2016/17)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2017",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2017/18 (exposé financier du budget 2017/18)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2018",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2018/19 (exposé financier du budget 2018/19)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2019",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2019/20 (exposé financier du budget 2019/20)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2020",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2020/21 (exposé financier du budget 2020/21)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2021",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2021/22 (exposé financier du budget 2021/22)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2022",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2022/23 (exposé financier du budget 2022/23)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2023",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2023/24 (exposé financier du budget 2023/24)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2024",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2024/25 (exposé financier du budget 2024/25)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2025",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2025/26 (exposé financier du budget 2025/26)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2026",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2026/27 (exposé financier du budget 2026/27)",
+  "author": [
+   {
+    "literal": "Ministère des Finances (Égypte)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Tableau « الدعم والمنح والمزايا الاجتماعية » ; section « مخصصات الأمان الاجتماعي ».",
+  "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ }
+]

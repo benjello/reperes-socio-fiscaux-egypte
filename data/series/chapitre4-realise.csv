@@ -1,0 +1,1216 @@
+annee,code,millions_egp,edition,page_pdf,lecture,libelle_ar
+2011/12,abonnements_etudiants,190,2015/16,73,couche texte,دعم أشتراكات الطلبة
+2011/12,agriculteurs,378,2015/16,73,couche texte,دعم المزارعين
+2011/12,aliments_rationnes,30282,2015/16,73,couche texte,دعم السلع التموينية
+2011/12,assurance_sante_eleves,248,2015/16,73,couche texte,دعم التأمين الصحى على الطالب
+2011/12,assurance_sante_femmes_chefs,0,2015/16,73,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2011/12,assurance_sante_jeunes_enfants,0,2015/16,73,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2011/12,assurance_sante_universelle_demunis,0,2015/16,73,couche texte,دعم التأمين الصحى الشامل
+2011/12,autres_postes,70,2015/16,73,couche texte,بنود أخرى
+2011/12,autres_prestations_sociales,657,2015/16,73,couche texte,مزايا إجتماعية أخرى
+2011/12,besoins_additionnels_reserves,0,2015/16,73,couche texte,متطلبات إضافية وإحتياطيات
+2011/12,bonification_prets,828,2015/16,73,couche texte,دعم فائدة القروض الميسرة
+2011/12,contributions_caisses_retraite,6200,2015/16,73,couche texte,مساهمات فى صناديق المعاشات
+2011/12,credits_globaux_entites,558,2015/16,73,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2011/12,daman,2463,2015/16,73,couche texte,معاش الضمان االجتماعى
+2011/12,developpement_haute_egypte,0,2015/16,73,couche texte,دعم تنمية الصعيد
+2011/12,dons_aides,5304,2015/16,73,couche texte,المنــــح
+2011/12,eau,750,2015/16,73,couche texte,دعم شركات المياه
+2011/12,effet_impot_foncier,0,2015/16,73,couche texte,األثر المترتب على تطبيق الضريبة العقارية
+2011/12,electricite,0,2015/16,73,couche texte,دعم الكهرباء
+2011/12,fonds_financement_immobilier,0,2015/16,73,couche texte,صندوق دعم نشاط التمويل العقارى
+2011/12,fonds_vehicules_transport_rapide,409,2015/16,73,couche texte,صندوق مركبات النقل السريع
+2011/12,formation,50,2015/16,73,couche texte,التدريب
+2011/12,lignes_non_rentables_rail,411,2015/16,73,couche texte,دعم الخطوط غير االقتصادية
+2011/12,logement_social,1500,2015/16,73,couche texte,دعم برنامج االسكان االجتماعى
+2011/12,medicaments_lait_infantile,93,2015/16,73,couche texte,دعم االدوية والبان األطفال
+2011/12,pension_enfant,48,2015/16,73,couche texte,معاش الطفل
+2011/12,production_militaire,460,2015/16,73,couche texte,دعم االنتاج الحربى
+2011/12,produits_petroliers,95535,2015/16,73,couche texte,دعم المواد البترولية
+2011/12,promotion_exportations,2595,2015/16,73,couche texte,دعم تنشيط الصادرات
+2011/12,raccordement_gaz_menages,0,2015/16,73,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2011/12,total_activites_eco,3200,2015/16,73,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2011/12,total_chapitre4,150194,2015/16,73,couche texte,اإلجمالى
+2011/12,total_developpement,2787,2015/16,73,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2011/12,total_dgm_salai,127038,2015/16,73,couche texte,إجمالى الدعم السلعى
+2011/12,total_services_sociaux,16611,2015/16,73,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2011/12,total_subventions,149636,2015/16,73,couche texte,جملة الدعم
+2011/12,transition_energie_propre,0,2015/16,73,couche texte,دعم التحول للطاقة النظيفة
+2011/12,transport_voyageurs,1090,2015/16,73,couche texte,دعم نقل الركاب
+2011/12,zones_industrielles,75,2015/16,73,couche texte,دعم المناطق الصناعية
+2012/13,abonnements_etudiants,182,2015/16,73,couche texte,دعم أشتراكات الطلبة
+2012/13,agriculteurs,869,2015/16,73,couche texte,دعم المزارعين
+2012/13,aliments_rationnes,32551,2015/16,73,couche texte,دعم السلع التموينية
+2012/13,assurance_sante_eleves,106,2015/16,73,couche texte,دعم التأمين الصحى على الطالب
+2012/13,assurance_sante_femmes_chefs,0,2015/16,73,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2012/13,assurance_sante_jeunes_enfants,25,2015/16,73,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2012/13,assurance_sante_universelle_demunis,234,2015/16,73,couche texte,دعم التأمين الصحى الشامل
+2012/13,autres_postes,12,2015/16,73,couche texte,بنود أخرى
+2012/13,autres_prestations_sociales,748,2015/16,73,couche texte,مزايا إجتماعية أخرى
+2012/13,besoins_additionnels_reserves,0,2015/16,73,couche texte,متطلبات إضافية وإحتياطيات
+2012/13,bonification_prets,722,2015/16,73,couche texte,دعم فائدة القروض الميسرة
+2012/13,contributions_caisses_retraite,16351,2015/16,73,couche texte,مساهمات فى صناديق المعاشات
+2012/13,credits_globaux_entites,501,2015/16,73,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2012/13,daman,3630,2015/16,73,couche texte,معاش الضمان االجتماعى
+2012/13,developpement_haute_egypte,0,2015/16,73,couche texte,دعم تنمية الصعيد
+2012/13,dons_aides,5014,2015/16,73,couche texte,المنــــح
+2012/13,eau,750,2015/16,73,couche texte,دعم شركات المياه
+2012/13,effet_impot_foncier,0,2015/16,73,couche texte,األثر المترتب على تطبيق الضريبة العقارية
+2012/13,electricite,8550,2015/16,73,couche texte,دعم الكهرباء
+2012/13,fonds_financement_immobilier,17,2015/16,73,couche texte,صندوق دعم نشاط التمويل العقارى
+2012/13,fonds_vehicules_transport_rapide,201,2015/16,73,couche texte,صندوق مركبات النقل السريع
+2012/13,formation,20,2015/16,73,couche texte,التدريب
+2012/13,lignes_non_rentables_rail,635,2015/16,73,couche texte,دعم الخطوط غير االقتصادية
+2012/13,logement_social,350,2015/16,73,couche texte,دعم برنامج االسكان االجتماعى
+2012/13,medicaments_lait_infantile,93,2015/16,73,couche texte,دعم االدوية والبان األطفال
+2012/13,pension_enfant,48,2015/16,73,couche texte,معاش الطفل
+2012/13,production_militaire,938,2015/16,73,couche texte,دعم االنتاج الحربى
+2012/13,produits_petroliers,120000,2015/16,73,couche texte,دعم المواد البترولية
+2012/13,promotion_exportations,3067,2015/16,73,couche texte,دعم تنشيط الصادرات
+2012/13,raccordement_gaz_menages,0,2015/16,73,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2012/13,total_activites_eco,4258,2015/16,73,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2012/13,total_chapitre4,197093,2015/16,73,couche texte,اإلجمالى
+2012/13,total_developpement,1310,2015/16,73,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2012/13,total_dgm_salai,162813,2015/16,73,couche texte,إجمالى الدعم السلعى
+2012/13,total_services_sociaux,28211,2015/16,73,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2012/13,total_subventions,196592,2015/16,73,couche texte,جملة الدعم
+2012/13,transition_energie_propre,0,2015/16,73,couche texte,دعم التحول للطاقة النظيفة
+2012/13,transport_voyageurs,1237,2015/16,73,couche texte,دعم نقل الركاب
+2012/13,zones_industrielles,241,2015/16,73,couche texte,دعم المناطق الصناعية
+2012/13,abonnements_etudiants_metro,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,abonnements_etudiants_rail,182,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,agriculteurs,869,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,aliments_rationnes,32551,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,assurance_sante_demunis,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,assurance_sante_eleves,234,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,assurance_sante_femmes_chefs,25,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,assurance_sante_jeunes_enfants,106,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,autres_postes,12,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,autres_prestations_sociales,748,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,besoins_additionnels_reserves,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,bonification_prets,722,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,commerce_interieur,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,contributions_caisses_retraite,16351,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,credits_globaux_entites,501,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,daman,3630,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,developpement_haute_egypte,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,dons_aides,5014,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,eau,750,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,effet_impot_foncier,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,electricite,8550,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,fonds_financement_immobilier,17,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,fonds_vehicules_transport_rapide,201,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,formation,20,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,lignes_non_rentables_rail,635,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,logement_social,350,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,medicaments_lait_infantile,93,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,pension_enfant,48,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,production_militaire,938,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,produits_petroliers,120000,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,promotion_exportations,3067,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,raccordement_gaz_menages,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,total_activites_eco,4274,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,total_chapitre4,197094,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,total_developpement,1293,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,total_dgm_salai,162814,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,total_services_sociaux,28212,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,total_subventions,196593,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,transport_voyageurs,1237,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2012/13,zones_industrielles,241,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,abonnements_etudiants,93,2015/16,73,couche texte,دعم أشتراكات الطلبة
+2013/14,agriculteurs,626,2015/16,73,couche texte,دعم المزارعين
+2013/14,aliments_rationnes,35493,2015/16,73,couche texte,دعم السلع التموينية
+2013/14,assurance_sante_eleves,539,2015/16,73,couche texte,دعم التأمين الصحى على الطالب
+2013/14,assurance_sante_femmes_chefs,0,2015/16,73,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2013/14,assurance_sante_jeunes_enfants,0,2015/16,73,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2013/14,assurance_sante_universelle_demunis,0,2015/16,73,couche texte,دعم التأمين الصحى الشامل
+2013/14,autres_postes,139,2015/16,73,couche texte,بنود أخرى
+2013/14,autres_prestations_sociales,974,2015/16,73,couche texte,مزايا إجتماعية أخرى
+2013/14,besoins_additionnels_reserves,0,2015/16,73,couche texte,متطلبات إضافية وإحتياطيات
+2013/14,bonification_prets,695,2015/16,73,couche texte,دعم فائدة القروض الميسرة
+2013/14,contributions_caisses_retraite,29200,2015/16,73,couche texte,مساهمات فى صناديق المعاشات
+2013/14,credits_globaux_entites,530,2015/16,73,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2013/14,daman,4972,2015/16,73,couche texte,معاش الضمان االجتماعى
+2013/14,developpement_haute_egypte,0,2015/16,73,couche texte,دعم تنمية الصعيد
+2013/14,dons_aides,5190,2015/16,73,couche texte,المنــــح
+2013/14,eau,750,2015/16,73,couche texte,دعم شركات المياه
+2013/14,effet_impot_foncier,0,2015/16,73,couche texte,األثر المترتب على تطبيق الضريبة العقارية
+2013/14,electricite,13280,2015/16,73,couche texte,دعم الكهرباء
+2013/14,fonds_financement_immobilier,65,2015/16,73,couche texte,صندوق دعم نشاط التمويل العقارى
+2013/14,fonds_vehicules_transport_rapide,208,2015/16,73,couche texte,صندوق مركبات النقل السريع
+2013/14,formation,40,2015/16,73,couche texte,التدريب
+2013/14,lignes_non_rentables_rail,887,2015/16,73,couche texte,دعم الخطوط غير االقتصادية
+2013/14,logement_social,82,2015/16,73,couche texte,دعم برنامج االسكان االجتماعى
+2013/14,medicaments_lait_infantile,257,2015/16,73,couche texte,دعم االدوية والبان األطفال
+2013/14,pension_enfant,54,2015/16,73,couche texte,معاش الطفل
+2013/14,production_militaire,1240,2015/16,73,couche texte,دعم االنتاج الحربى
+2013/14,produits_petroliers,126180,2015/16,73,couche texte,دعم المواد البترولية
+2013/14,promotion_exportations,3072,2015/16,73,couche texte,دعم تنشيط الصادرات
+2013/14,raccordement_gaz_menages,1014,2015/16,73,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2013/14,total_activites_eco,7032,2015/16,73,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2013/14,total_chapitre4,228579,2015/16,73,couche texte,اإلجمالى
+2013/14,total_developpement,1089,2015/16,73,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2013/14,total_dgm_salai,176586,2015/16,73,couche texte,إجمالى الدعم السلعى
+2013/14,total_services_sociaux,43343,2015/16,73,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2013/14,total_subventions,228049,2015/16,73,couche texte,جملة الدعم
+2013/14,transition_energie_propre,0,2015/16,73,couche texte,دعم التحول للطاقة النظيفة
+2013/14,transport_voyageurs,1434,2015/16,73,couche texte,دعم نقل الركاب
+2013/14,zones_industrielles,1567,2015/16,73,couche texte,دعم المناطق الصناعية
+2013/14,abonnements_etudiants_metro,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,abonnements_etudiants_rail,93,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,agriculteurs,626,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,aliments_rationnes,35493,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,assurance_sante_demunis,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,assurance_sante_eleves,240,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,assurance_sante_femmes_chefs,124,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,assurance_sante_jeunes_enfants,174,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,autres_postes,139,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,autres_prestations_sociales,974,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,besoins_additionnels_reserves,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,bonification_prets,695,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,commerce_interieur,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,contributions_caisses_retraite,29200,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,credits_globaux_entites,530,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,daman,4972,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,developpement_haute_egypte,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,dons_aides,5190,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,eau,750,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,effet_impot_foncier,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,electricite,13280,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,fonds_financement_immobilier,65,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,fonds_vehicules_transport_rapide,208,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,formation,40,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,lignes_non_rentables_rail,887,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,logement_social,82,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,medicaments_lait_infantile,257,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,pension_enfant,54,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,production_militaire,1240,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,produits_petroliers,126180,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,promotion_exportations,3072,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,raccordement_gaz_menages,1014,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,total_activites_eco,7096,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,total_chapitre4,228580,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,total_developpement,1025,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,total_dgm_salai,176586,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,total_services_sociaux,43343,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,total_subventions,228050,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,transport_voyageurs,1434,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,zones_industrielles,1567,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2013/14,abonnements_etudiants_metro,0,2017/18,80,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2013/14,abonnements_etudiants_rail,93,2017/18,80,couche texte,دعم إشتراكات الطلبة سكك حديد
+2013/14,agriculteurs,626,2017/18,80,couche texte,دعم المزارعين
+2013/14,aides_affaires_sociales,70,2017/18,80,couche texte,اعانات الشئون الاجتماعية
+2013/14,aliments_rationnes,35493,2017/18,80,couche texte,دعم السلع التموينية
+2013/14,assurance_sante_demunis_daman,0,2017/18,80,couche texte,دعم التامين الصحي لغير القادرين من اصحاب معاش الضمان
+2013/14,assurance_sante_eleves,240,2017/18,80,couche texte,دعم التأمين الصحى على الطلاب
+2013/14,assurance_sante_femmes_chefs,124,2017/18,80,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2013/14,assurance_sante_jeunes_enfants,174,2017/18,80,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2013/14,assurance_sante_paysans,0,2017/18,80,couche texte,دعم التأمين الصحى على الفلاحين
+2013/14,autres_postes,139,2017/18,80,couche texte,بنود أخرى
+2013/14,autres_prestations_sociales,904,2017/18,80,couche texte,مزايا إجتماعية أخرى
+2013/14,besoins_additionnels_reserves,0,2017/18,80,couche texte,متطلبات إضافية وإحتياطيات
+2013/14,bonification_prets,695,2017/18,80,couche texte,دعم فائدة القروض الميسرة
+2013/14,commerce_interieur,0,2017/18,80,couche texte,جهاز تنمية التجارة الداخلية
+2013/14,contributions_caisses_retraite,29200,2017/18,80,couche texte,مساهمات فى صناديق المعاشات
+2013/14,credits_globaux_entites,530,2017/18,80,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2013/14,daman,4972,2017/18,80,couche texte,معاش الضمان الاجتماعى
+2013/14,developpement_haute_egypte,0,2017/18,80,couche texte,دعم تنمية الصعيد
+2013/14,dons_aides,5190,2017/18,80,couche texte,المنــــح والمساعدات
+2013/14,eau,750,2017/18,80,couche texte,دعم شركات المياه
+2013/14,electricite,13280,2017/18,80,couche texte,دعم الكهرباء
+2013/14,fonds_financement_immobilier,65,2017/18,80,couche texte,صندوق دعم نشاط التمويل العقارى
+2013/14,fonds_vehicules_transport_rapide,208,2017/18,80,couche texte,صندوق مركبات النقل السريع
+2013/14,formation,40,2017/18,80,couche texte,التدريب
+2013/14,initiative_bassin_nil,0,2017/18,80,couche texte,مبادرة حوض النيل
+2013/14,lignes_non_rentables_rail,887,2017/18,80,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2013/14,logement_social,82,2017/18,80,couche texte,دعم إسكان محدودى الدخل
+2013/14,medicaments_lait_infantile,257,2017/18,80,couche texte,دعم الادوية والبان الأطفال
+2013/14,pension_enfant,54,2017/18,80,couche texte,معاش الطفل
+2013/14,production_militaire,1240,2017/18,80,couche texte,دعم الانتاج الحربى
+2013/14,produits_petroliers,126180,2017/18,80,couche texte,دعم المواد البترولية
+2013/14,promotion_exportations,3072,2017/18,80,couche texte,دعم تنشيط الصادرات
+2013/14,raccordement_gaz_menages,1014,2017/18,80,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2013/14,takaful_karama,0,2017/18,80,couche texte,برنامج تكافل وكرامة
+2013/14,total_activites_eco,7096,2017/18,80,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2013/14,total_chapitre4,228580,2017/18,80,couche texte,الإجمالى
+2013/14,total_developpement,1025,2017/18,80,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2013/14,total_dgm_salai,176586,2017/18,80,couche texte,إجمالى الدعم السلعى
+2013/14,total_services_sociaux,43343,2017/18,80,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2013/14,total_subventions,228050,2017/18,80,couche texte,جملة الدعم
+2013/14,transport_voyageurs,1434,2017/18,80,couche texte,دعم نقل الركاب
+2013/14,zones_industrielles,1567,2017/18,80,couche texte,دعم المناطق الصناعية
+2014/15,abonnements_etudiants_metro,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,abonnements_etudiants_rail,154,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,agriculteurs,1272,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,aliments_rationnes,39395,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,assurance_sante_demunis,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,assurance_sante_eleves,261,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,assurance_sante_femmes_chefs,198,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,assurance_sante_jeunes_enfants,180,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,autres_postes,14,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,autres_prestations_sociales,1032,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,besoins_additionnels_reserves,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,bonification_prets,631,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,commerce_interieur,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,contributions_caisses_retraite,33213,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,credits_globaux_entites,1123,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,daman,6740,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,developpement_haute_egypte,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,dons_aides,6211,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,eau,852,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,effet_impot_foncier,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,electricite,23630,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,fonds_financement_immobilier,148,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,fonds_vehicules_transport_rapide,164,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,formation,10,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,lignes_non_rentables_rail,795,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,logement_social,0,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,medicaments_lait_infantile,201,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,pension_enfant,53,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,production_militaire,2441,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,produits_petroliers,73915,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,promotion_exportations,2580,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,raccordement_gaz_menages,1400,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,total_activites_eco,6983,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,total_chapitre4,198570,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,total_developpement,805,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,total_dgm_salai,139265,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,total_services_sociaux,50395,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,total_subventions,197447,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,transport_voyageurs,1558,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,zones_industrielles,400,2016/17,77,"vectoriel sans texte, transcrit au pixel",
+2014/15,abonnements_etudiants_metro,0,2017/18,80,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2014/15,abonnements_etudiants_rail,154,2017/18,80,couche texte,دعم إشتراكات الطلبة سكك حديد
+2014/15,agriculteurs,1272,2017/18,80,couche texte,دعم المزارعين
+2014/15,aides_affaires_sociales,43,2017/18,80,couche texte,اعانات الشئون الاجتماعية
+2014/15,aliments_rationnes,39395,2017/18,80,couche texte,دعم السلع التموينية
+2014/15,assurance_sante_demunis_daman,0,2017/18,80,couche texte,دعم التامين الصحي لغير القادرين من اصحاب معاش الضمان
+2014/15,assurance_sante_eleves,261,2017/18,80,couche texte,دعم التأمين الصحى على الطلاب
+2014/15,assurance_sante_femmes_chefs,198,2017/18,80,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2014/15,assurance_sante_jeunes_enfants,180,2017/18,80,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2014/15,assurance_sante_paysans,0,2017/18,80,couche texte,دعم التأمين الصحى على الفلاحين
+2014/15,autres_postes,14,2017/18,80,couche texte,بنود أخرى
+2014/15,autres_prestations_sociales,988,2017/18,80,couche texte,مزايا إجتماعية أخرى
+2014/15,besoins_additionnels_reserves,0,2017/18,80,couche texte,متطلبات إضافية وإحتياطيات
+2014/15,bonification_prets,631,2017/18,80,couche texte,دعم فائدة القروض الميسرة
+2014/15,commerce_interieur,0,2017/18,80,couche texte,جهاز تنمية التجارة الداخلية
+2014/15,contributions_caisses_retraite,33213,2017/18,80,couche texte,مساهمات فى صناديق المعاشات
+2014/15,credits_globaux_entites,1123,2017/18,80,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2014/15,daman,6740,2017/18,80,couche texte,معاش الضمان الاجتماعى
+2014/15,developpement_haute_egypte,0,2017/18,80,couche texte,دعم تنمية الصعيد
+2014/15,dons_aides,6211,2017/18,80,couche texte,المنــــح والمساعدات
+2014/15,eau,852,2017/18,80,couche texte,دعم شركات المياه
+2014/15,electricite,23630,2017/18,80,couche texte,دعم الكهرباء
+2014/15,fonds_financement_immobilier,148,2017/18,80,couche texte,صندوق دعم نشاط التمويل العقارى
+2014/15,fonds_vehicules_transport_rapide,164,2017/18,80,couche texte,صندوق مركبات النقل السريع
+2014/15,formation,10,2017/18,80,couche texte,التدريب
+2014/15,initiative_bassin_nil,0,2017/18,80,couche texte,مبادرة حوض النيل
+2014/15,lignes_non_rentables_rail,795,2017/18,80,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2014/15,logement_social,0,2017/18,80,couche texte,دعم إسكان محدودى الدخل
+2014/15,medicaments_lait_infantile,201,2017/18,80,couche texte,دعم الادوية والبان الأطفال
+2014/15,pension_enfant,53,2017/18,80,couche texte,معاش الطفل
+2014/15,production_militaire,2441,2017/18,80,couche texte,دعم الانتاج الحربى
+2014/15,produits_petroliers,73915,2017/18,80,couche texte,دعم المواد البترولية
+2014/15,promotion_exportations,2580,2017/18,80,couche texte,دعم تنشيط الصادرات
+2014/15,raccordement_gaz_menages,1400,2017/18,80,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2014/15,takaful_karama,0,2017/18,80,couche texte,برنامج تكافل وكرامة
+2014/15,total_activites_eco,6983,2017/18,80,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2014/15,total_chapitre4,198570,2017/18,80,couche texte,الإجمالى
+2014/15,total_developpement,805,2017/18,80,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2014/15,total_dgm_salai,139265,2017/18,80,couche texte,إجمالى الدعم السلعى
+2014/15,total_services_sociaux,50395,2017/18,80,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2014/15,total_subventions,197447,2017/18,80,couche texte,جملة الدعم
+2014/15,transport_voyageurs,1558,2017/18,80,couche texte,دعم نقل الركاب
+2014/15,zones_industrielles,400,2017/18,80,couche texte,دعم المناطق الصناعية
+2014/15,abonnements_etudiants_metro,0,2018/19,82,couche texte,دعم إشتراكات الطلبة مترو االنفاق
+2014/15,abonnements_etudiants_rail,154,2018/19,82,couche texte,دعم إشتراكات الطلبة سكك حديد
+2014/15,agriculteurs,1272,2018/19,82,couche texte,دعم المزارعين
+2014/15,aides_affaires_sociales,43,2018/19,82,couche texte,اعانات الشئون االجتماعية
+2014/15,aliments_rationnes,39395,2018/19,82,couche texte,دعم السلع التموينية
+2014/15,assurance_sante_demunis,0,2018/19,82,couche texte,دعم التامين الصحي لغير القادرين
+2014/15,assurance_sante_eleves,261,2018/19,82,couche texte,دعم التأمين الصحى على الطالب
+2014/15,assurance_sante_femmes_chefs,198,2018/19,82,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2014/15,assurance_sante_jeunes_enfants,180,2018/19,82,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2014/15,assurance_sante_paysans,0,2018/19,82,couche texte,دعم التأمين الصحى على الفالحين
+2014/15,autres_postes,14,2018/19,82,couche texte,بنود أخرى
+2014/15,autres_prestations_sociales,957,2018/19,82,couche texte,مزايا إجتماعية أخرى
+2014/15,besoins_additionnels_reserves,0,2018/19,82,couche texte,متطلبات إضافية وإحتياطيات
+2014/15,bonification_prets,631,2018/19,82,couche texte,دعم فائدة القروض الميسرة
+2014/15,commerce_interieur,0,2018/19,82,couche texte,جهاز تنمية التجارة الداخلية
+2014/15,contributions_caisses_retraite,33213,2018/19,82,couche texte,مساهمات فى صناديق المعاشات
+2014/15,credits_globaux_entites,1123,2018/19,82,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2014/15,daman,6740,2018/19,82,couche texte,معاش الضمان االجتماعى
+2014/15,developpement_haute_egypte,0,2018/19,82,couche texte,دعم تنمية الصعيد
+2014/15,dons_aides,6211,2018/19,82,couche texte,المنــــح والمساعدات
+2014/15,eau,852,2018/19,82,couche texte,دعم شركات المياه
+2014/15,electricite,23630,2018/19,82,couche texte,دعم الكهرباء
+2014/15,fonds_financement_immobilier,148,2018/19,82,couche texte,صندوق دعم نشاط التمويل العقارى
+2014/15,fonds_vehicules_transport_rapide,164,2018/19,82,couche texte,صندوق مركبات النقل السريع
+2014/15,formation,10,2018/19,82,couche texte,التدريب
+2014/15,initiative_bassin_nil,0,2018/19,82,couche texte,مبادرة حوض النيل
+2014/15,lignes_non_rentables_rail,795,2018/19,82,couche texte,دعم الخطوط غير االقتصادية سكك حديد
+2014/15,logement_social,0,2018/19,82,couche texte,دعم إسكان محدودى الدخل
+2014/15,medicaments_lait_infantile,201,2018/19,82,couche texte,دعم االدوية والبان األطفال
+2014/15,pension_enfant,53,2018/19,82,couche texte,معاش الطفل
+2014/15,production_militaire,2441,2018/19,82,couche texte,دعم االنتاج الحربى
+2014/15,produits_petroliers,73915,2018/19,82,couche texte,دعم المواد البترولية
+2014/15,promotion_exportations,2580,2018/19,82,couche texte,دعم تنشيط الصادرات
+2014/15,raccordement_gaz_menages,1400,2018/19,82,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2014/15,soins_citoyens,32,2018/19,82,couche texte,عالج مواطنى جمهورية مصر العربية
+2014/15,total_activites_eco,6983,2018/19,82,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2014/15,total_chapitre4,198570,2018/19,82,couche texte,اإلجمالى
+2014/15,total_developpement,805,2018/19,82,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2014/15,total_dgm_salai,139265,2018/19,82,couche texte,إجمالى الدعم السلعى
+2014/15,total_services_sociaux,50395,2018/19,82,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2014/15,total_subventions,197447,2018/19,82,couche texte,جملة الدعم
+2014/15,transport_voyageurs,1558,2018/19,82,couche texte,دعم نقل الركاب
+2014/15,zones_industrielles,400,2018/19,82,couche texte,دعم المناطق الصناعية
+2015/16,abonnements_etudiants_metro,43,2017/18,80,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2015/16,abonnements_etudiants_rail,133,2017/18,80,couche texte,دعم إشتراكات الطلبة سكك حديد
+2015/16,agriculteurs,1743,2017/18,80,couche texte,دعم المزارعين
+2015/16,aides_affaires_sociales,61,2017/18,80,couche texte,اعانات الشئون الاجتماعية
+2015/16,aliments_rationnes,42738,2017/18,80,couche texte,دعم السلع التموينية
+2015/16,assurance_sante_demunis_daman,0,2017/18,80,couche texte,دعم التامين الصحي لغير القادرين من اصحاب معاش الضمان
+2015/16,assurance_sante_eleves,264,2017/18,80,couche texte,دعم التأمين الصحى على الطلاب
+2015/16,assurance_sante_femmes_chefs,157,2017/18,80,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2015/16,assurance_sante_jeunes_enfants,186,2017/18,80,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2015/16,assurance_sante_paysans,0,2017/18,80,couche texte,دعم التأمين الصحى على الفلاحين
+2015/16,autres_postes,37,2017/18,80,couche texte,بنود أخرى
+2015/16,autres_prestations_sociales,1055,2017/18,80,couche texte,مزايا إجتماعية أخرى
+2015/16,besoins_additionnels_reserves,0,2017/18,80,couche texte,متطلبات إضافية وإحتياطيات
+2015/16,bonification_prets,390,2017/18,80,couche texte,دعم فائدة القروض الميسرة
+2015/16,commerce_interieur,0,2017/18,80,couche texte,جهاز تنمية التجارة الداخلية
+2015/16,contributions_caisses_retraite,43954,2017/18,80,couche texte,مساهمات فى صناديق المعاشات
+2015/16,credits_globaux_entites,574,2017/18,80,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2015/16,daman,7079,2017/18,80,couche texte,معاش الضمان الاجتماعى
+2015/16,developpement_haute_egypte,0,2017/18,80,couche texte,دعم تنمية الصعيد
+2015/16,dons_aides,7806,2017/18,80,couche texte,المنــــح والمساعدات
+2015/16,eau,1333,2017/18,80,couche texte,دعم شركات المياه
+2015/16,electricite,28483,2017/18,80,couche texte,دعم الكهرباء
+2015/16,fonds_financement_immobilier,654,2017/18,80,couche texte,صندوق دعم نشاط التمويل العقارى
+2015/16,fonds_vehicules_transport_rapide,76,2017/18,80,couche texte,صندوق مركبات النقل السريع
+2015/16,formation,50,2017/18,80,couche texte,التدريب
+2015/16,initiative_bassin_nil,35,2017/18,80,couche texte,مبادرة حوض النيل
+2015/16,lignes_non_rentables_rail,890,2017/18,80,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2015/16,logement_social,2000,2017/18,80,couche texte,دعم إسكان محدودى الدخل
+2015/16,medicaments_lait_infantile,397,2017/18,80,couche texte,دعم الادوية والبان الأطفال
+2015/16,pension_enfant,70,2017/18,80,couche texte,معاش الطفل
+2015/16,production_militaire,1182,2017/18,80,couche texte,دعم الانتاج الحربى
+2015/16,produits_petroliers,51045,2017/18,80,couche texte,دعم المواد البترولية
+2015/16,promotion_exportations,3700,2017/18,80,couche texte,دعم تنشيط الصادرات
+2015/16,raccordement_gaz_menages,1186,2017/18,80,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2015/16,takaful_karama,1700,2017/18,80,couche texte,برنامج تكافل وكرامة
+2015/16,total_activites_eco,7195,2017/18,80,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2015/16,total_chapitre4,201024,2017/18,80,couche texte,الإجمالى
+2015/16,total_developpement,2516,2017/18,80,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2015/16,total_dgm_salai,125740,2017/18,80,couche texte,إجمالى الدعم السلعى
+2015/16,total_services_sociaux,64999,2017/18,80,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2015/16,total_subventions,200450,2017/18,80,couche texte,جملة الدعم
+2015/16,transport_voyageurs,1600,2017/18,80,couche texte,دعم نقل الركاب
+2015/16,zones_industrielles,400,2017/18,80,couche texte,دعم المناطق الصناعية
+2015/16,abonnements_etudiants_metro,43,2018/19,82,couche texte,دعم إشتراكات الطلبة مترو االنفاق
+2015/16,abonnements_etudiants_rail,133,2018/19,82,couche texte,دعم إشتراكات الطلبة سكك حديد
+2015/16,agriculteurs,1743,2018/19,82,couche texte,دعم المزارعين
+2015/16,aides_affaires_sociales,1761,2018/19,82,couche texte,اعانات الشئون االجتماعية
+2015/16,aliments_rationnes,42738,2018/19,82,couche texte,دعم السلع التموينية
+2015/16,assurance_sante_demunis,0,2018/19,82,couche texte,دعم التامين الصحي لغير القادرين
+2015/16,assurance_sante_eleves,264,2018/19,82,couche texte,دعم التأمين الصحى على الطالب
+2015/16,assurance_sante_femmes_chefs,157,2018/19,82,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2015/16,assurance_sante_jeunes_enfants,186,2018/19,82,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2015/16,assurance_sante_paysans,0,2018/19,82,couche texte,دعم التأمين الصحى على الفالحين
+2015/16,autres_postes,37,2018/19,82,couche texte,بنود أخرى
+2015/16,autres_prestations_sociales,1025,2018/19,82,couche texte,مزايا إجتماعية أخرى
+2015/16,besoins_additionnels_reserves,0,2018/19,82,couche texte,متطلبات إضافية وإحتياطيات
+2015/16,bonification_prets,390,2018/19,82,couche texte,دعم فائدة القروض الميسرة
+2015/16,commerce_interieur,0,2018/19,82,couche texte,جهاز تنمية التجارة الداخلية
+2015/16,contributions_caisses_retraite,43954,2018/19,82,couche texte,مساهمات فى صناديق المعاشات
+2015/16,credits_globaux_entites,574,2018/19,82,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2015/16,daman,7079,2018/19,82,couche texte,معاش الضمان االجتماعى
+2015/16,developpement_haute_egypte,0,2018/19,82,couche texte,دعم تنمية الصعيد
+2015/16,dons_aides,7806,2018/19,82,couche texte,المنــــح والمساعدات
+2015/16,eau,1333,2018/19,82,couche texte,دعم شركات المياه
+2015/16,electricite,28483,2018/19,82,couche texte,دعم الكهرباء
+2015/16,fonds_financement_immobilier,654,2018/19,82,couche texte,صندوق دعم نشاط التمويل العقارى
+2015/16,fonds_vehicules_transport_rapide,76,2018/19,82,couche texte,صندوق مركبات النقل السريع
+2015/16,formation,50,2018/19,82,couche texte,التدريب
+2015/16,initiative_bassin_nil,35,2018/19,82,couche texte,مبادرة حوض النيل
+2015/16,lignes_non_rentables_rail,890,2018/19,82,couche texte,دعم الخطوط غير االقتصادية سكك حديد
+2015/16,logement_social,2000,2018/19,82,couche texte,دعم إسكان محدودى الدخل
+2015/16,medicaments_lait_infantile,397,2018/19,82,couche texte,دعم االدوية والبان األطفال
+2015/16,pension_enfant,70,2018/19,82,couche texte,معاش الطفل
+2015/16,production_militaire,1182,2018/19,82,couche texte,دعم االنتاج الحربى
+2015/16,produits_petroliers,51045,2018/19,82,couche texte,دعم المواد البترولية
+2015/16,promotion_exportations,3700,2018/19,82,couche texte,دعم تنشيط الصادرات
+2015/16,raccordement_gaz_menages,1186,2018/19,82,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2015/16,soins_citoyens,30,2018/19,82,couche texte,عالج مواطنى جمهورية مصر العربية
+2015/16,total_activites_eco,7195,2018/19,82,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2015/16,total_chapitre4,201024,2018/19,82,couche texte,اإلجمالى
+2015/16,total_developpement,2516,2018/19,82,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2015/16,total_dgm_salai,125740,2018/19,82,couche texte,إجمالى الدعم السلعى
+2015/16,total_services_sociaux,64999,2018/19,82,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2015/16,total_subventions,200450,2018/19,82,couche texte,جملة الدعم
+2015/16,transport_voyageurs,1600,2018/19,82,couche texte,دعم نقل الركاب
+2015/16,zones_industrielles,400,2018/19,82,couche texte,دعم المناطق الصناعية
+2015/16,abonnements_etudiants_metro,43,2019/20,61,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2015/16,abonnements_etudiants_rail,133,2019/20,61,couche texte,دعم إشتراكات الطلبة سكك حديد
+2015/16,agence_environnement,0,2019/20,61,couche texte,جهاز شئون البيئة
+2015/16,agriculteurs,1743,2019/20,61,couche texte,دعم المزارعين
+2015/16,aides_affaires_sociales,1761,2019/20,61,couche texte,اعانات الشئون الاجتماعية
+2015/16,aliments_rationnes,42738,2019/20,61,couche texte,دعم السلع التموينية
+2015/16,assurance_sante_demunis_daman,0,2019/20,61,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2015/16,assurance_sante_eleves,264,2019/20,61,couche texte,دعم التأمين الصحى على الطلاب
+2015/16,assurance_sante_femmes_chefs,157,2019/20,61,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2015/16,assurance_sante_jeunes_enfants,186,2019/20,61,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2015/16,assurance_sante_paysans,0,2019/20,61,couche texte,دعم التأمين الصحى على الفلاحين
+2015/16,assurance_sante_universelle_demunis,0,2019/20,61,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2015/16,autres_postes,1091,2019/20,61,couche texte,بنود أخرى
+2015/16,autres_prestations_sociales,1025,2019/20,61,couche texte,مزايا إجتماعية أخرى
+2015/16,besoins_additionnels_reserves,0,2019/20,61,couche texte,متطلبات إضافية وإحتياطيات
+2015/16,bonification_prets,390,2019/20,61,couche texte,دعم فائدة القروض الميسرة
+2015/16,contributions_caisses_retraite,43954,2019/20,61,couche texte,مساهمات فى صناديق المعاشات
+2015/16,credits_globaux_entites,574,2019/20,61,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2015/16,daman,7079,2019/20,61,couche texte,معاش الضمان الاجتماعى
+2015/16,developpement_haute_egypte,0,2019/20,61,couche texte,دعم تنمية الصعيد
+2015/16,dons_aides,7806,2019/20,61,couche texte,المنــــح والمساعدات
+2015/16,eau,1333,2019/20,61,couche texte,دعم شركات المياه
+2015/16,electricite,28483,2019/20,61,couche texte,دعم الكهرباء
+2015/16,fonds_vehicules_transport_rapide,76,2019/20,61,couche texte,صندوق مركبات النقل السريع
+2015/16,formation,50,2019/20,61,couche texte,التدريب
+2015/16,initiative_bassin_nil,35,2019/20,61,couche texte,مبادرة حوض النيل
+2015/16,lignes_non_rentables_rail,890,2019/20,61,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2015/16,logement_social,2000,2019/20,61,couche texte,دعم إسكان محدودى الدخل مقابل المحصل وفق ًا لقانون الإسكان الاجتماعى
+2015/16,medicaments_lait_infantile,397,2019/20,61,couche texte,دعم الادوية والبان الأطفال
+2015/16,pension_enfant,70,2019/20,61,couche texte,معاش الطفل
+2015/16,production_militaire,1182,2019/20,61,couche texte,دعم الانتاج الحربى
+2015/16,produits_petroliers,51045,2019/20,61,couche texte,دعم المواد البترولية
+2015/16,promotion_exportations,3700,2019/20,61,couche texte,دعم تنشيط الصادرات
+2015/16,raccordement_gaz_menages,1186,2019/20,61,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2015/16,soins_citoyens,30,2019/20,61,couche texte,علاج مواطنى جمهورية مصر العربية
+2015/16,total_activites_eco,7195,2019/20,61,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2015/16,total_chapitre4,201024,2019/20,61,couche texte,الإجمالى
+2015/16,total_developpement,2516,2019/20,61,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2015/16,total_dgm_salai,125739,2019/20,61,couche texte,إجمالى الدعم السلعى
+2015/16,total_services_sociaux,64999,2019/20,61,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2015/16,total_subventions,200449,2019/20,61,couche texte,جملة الدعم
+2015/16,transport_voyageurs,1600,2019/20,61,couche texte,دعم نقل الركاب
+2016/17,abonnements_etudiants_metro,127,2018/19,82,couche texte,دعم إشتراكات الطلبة مترو االنفاق
+2016/17,abonnements_etudiants_rail,140,2018/19,82,couche texte,دعم إشتراكات الطلبة سكك حديد
+2016/17,agriculteurs,41,2018/19,82,couche texte,دعم المزارعين
+2016/17,aides_affaires_sociales,61,2018/19,82,couche texte,اعانات الشئون االجتماعية
+2016/17,aliments_rationnes,47535,2018/19,82,couche texte,دعم السلع التموينية
+2016/17,assurance_sante_demunis,0,2018/19,82,couche texte,دعم التامين الصحي لغير القادرين
+2016/17,assurance_sante_eleves,621,2018/19,82,couche texte,دعم التأمين الصحى على الطالب
+2016/17,assurance_sante_femmes_chefs,0,2018/19,82,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2016/17,assurance_sante_jeunes_enfants,0,2018/19,82,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2016/17,assurance_sante_paysans,0,2018/19,82,couche texte,دعم التأمين الصحى على الفالحين
+2016/17,autres_postes,0,2018/19,82,couche texte,بنود أخرى
+2016/17,autres_prestations_sociales,1253,2018/19,82,couche texte,مزايا إجتماعية أخرى
+2016/17,besoins_additionnels_reserves,0,2018/19,82,couche texte,متطلبات إضافية وإحتياطيات
+2016/17,bonification_prets,85,2018/19,82,couche texte,دعم فائدة القروض الميسرة
+2016/17,commerce_interieur,6,2018/19,82,couche texte,جهاز تنمية التجارة الداخلية
+2016/17,contributions_caisses_retraite,45235,2018/19,82,couche texte,مساهمات فى صناديق المعاشات
+2016/17,credits_globaux_entites,1046,2018/19,82,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2016/17,daman,12948,2018/19,82,couche texte,معاش الضمان االجتماعى
+2016/17,developpement_haute_egypte,0,2018/19,82,couche texte,دعم تنمية الصعيد
+2016/17,dons_aides,8919,2018/19,82,couche texte,المنــــح والمساعدات
+2016/17,eau,983,2018/19,82,couche texte,دعم شركات المياه
+2016/17,electricite,27590,2018/19,82,couche texte,دعم الكهرباء
+2016/17,fonds_financement_immobilier,457,2018/19,82,couche texte,صندوق دعم نشاط التمويل العقارى
+2016/17,fonds_vehicules_transport_rapide,180,2018/19,82,couche texte,صندوق مركبات النقل السريع
+2016/17,formation,29,2018/19,82,couche texte,التدريب
+2016/17,initiative_bassin_nil,0,2018/19,82,couche texte,مبادرة حوض النيل
+2016/17,lignes_non_rentables_rail,816,2018/19,82,couche texte,دعم الخطوط غير االقتصادية سكك حديد
+2016/17,logement_social,0,2018/19,82,couche texte,دعم إسكان محدودى الدخل
+2016/17,medicaments_lait_infantile,524,2018/19,82,couche texte,دعم االدوية والبان األطفال
+2016/17,pension_enfant,70,2018/19,82,couche texte,معاش الطفل
+2016/17,production_militaire,1615,2018/19,82,couche texte,دعم االنتاج الحربى
+2016/17,produits_petroliers,115000,2018/19,82,couche texte,دعم المواد البترولية
+2016/17,promotion_exportations,3301,2018/19,82,couche texte,دعم تنشيط الصادرات
+2016/17,raccordement_gaz_menages,1193,2018/19,82,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2016/17,soins_citoyens,4627,2018/19,82,couche texte,عالج مواطنى جمهورية مصر العربية
+2016/17,total_activites_eco,7212,2018/19,82,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2016/17,total_chapitre4,276719,2018/19,82,couche texte,اإلجمالى
+2016/17,total_developpement,294,2018/19,82,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2016/17,total_dgm_salai,191672,2018/19,82,couche texte,إجمالى الدعم السلعى
+2016/17,total_services_sociaux,76494,2018/19,82,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2016/17,total_subventions,275673,2018/19,82,couche texte,جملة الدعم
+2016/17,transport_voyageurs,1676,2018/19,82,couche texte,دعم نقل الركاب
+2016/17,zones_industrielles,640,2018/19,82,couche texte,دعم المناطق الصناعية
+2016/17,abonnements_etudiants_metro,127,2019/20,61,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2016/17,abonnements_etudiants_rail,140,2019/20,61,couche texte,دعم إشتراكات الطلبة سكك حديد
+2016/17,agence_environnement,0,2019/20,61,couche texte,جهاز شئون البيئة
+2016/17,agriculteurs,41,2019/20,61,couche texte,دعم المزارعين
+2016/17,aides_affaires_sociales,5555,2019/20,61,couche texte,اعانات الشئون الاجتماعية
+2016/17,aliments_rationnes,47535,2019/20,61,couche texte,دعم السلع التموينية
+2016/17,assurance_sante_demunis_daman,0,2019/20,61,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2016/17,assurance_sante_eleves,621,2019/20,61,couche texte,دعم التأمين الصحى على الطلاب
+2016/17,assurance_sante_femmes_chefs,0,2019/20,61,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2016/17,assurance_sante_jeunes_enfants,0,2019/20,61,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2016/17,assurance_sante_paysans,0,2019/20,61,couche texte,دعم التأمين الصحى على الفلاحين
+2016/17,assurance_sante_universelle_demunis,0,2019/20,61,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2016/17,autres_postes,1028,2019/20,61,couche texte,بنود أخرى
+2016/17,autres_prestations_sociales,1253,2019/20,61,couche texte,مزايا إجتماعية أخرى
+2016/17,besoins_additionnels_reserves,0,2019/20,61,couche texte,متطلبات إضافية وإحتياطيات
+2016/17,bonification_prets,85,2019/20,61,couche texte,دعم فائدة القروض الميسرة
+2016/17,contributions_caisses_retraite,45235,2019/20,61,couche texte,مساهمات فى صناديق المعاشات
+2016/17,credits_globaux_entites,1046,2019/20,61,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2016/17,daman,7454,2019/20,61,couche texte,معاش الضمان الاجتماعى
+2016/17,developpement_haute_egypte,0,2019/20,61,couche texte,دعم تنمية الصعيد
+2016/17,dons_aides,8919,2019/20,61,couche texte,المنــــح والمساعدات
+2016/17,eau,983,2019/20,61,couche texte,دعم شركات المياه
+2016/17,electricite,27590,2019/20,61,couche texte,دعم الكهرباء
+2016/17,fonds_vehicules_transport_rapide,180,2019/20,61,couche texte,صندوق مركبات النقل السريع
+2016/17,formation,29,2019/20,61,couche texte,التدريب
+2016/17,initiative_bassin_nil,0,2019/20,61,couche texte,مبادرة حوض النيل
+2016/17,lignes_non_rentables_rail,816,2019/20,61,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2016/17,logement_social,0,2019/20,61,couche texte,دعم إسكان محدودى الدخل مقابل المحصل وفق ًا لقانون الإسكان الاجتماعى
+2016/17,medicaments_lait_infantile,524,2019/20,61,couche texte,دعم الادوية والبان الأطفال
+2016/17,pension_enfant,70,2019/20,61,couche texte,معاش الطفل
+2016/17,production_militaire,1615,2019/20,61,couche texte,دعم الانتاج الحربى
+2016/17,produits_petroliers,115000,2019/20,61,couche texte,دعم المواد البترولية
+2016/17,promotion_exportations,3301,2019/20,61,couche texte,دعم تنشيط الصادرات
+2016/17,raccordement_gaz_menages,1193,2019/20,61,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2016/17,soins_citoyens,4627,2019/20,61,couche texte,علاج مواطنى جمهورية مصر العربية
+2016/17,total_activites_eco,7137,2019/20,61,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2016/17,total_chapitre4,276719,2019/20,61,couche texte,الإجمالى
+2016/17,total_developpement,294,2019/20,61,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2016/17,total_dgm_salai,191673,2019/20,61,couche texte,إجمالى الدعم السلعى
+2016/17,total_services_sociaux,76569,2019/20,61,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2016/17,total_subventions,275673,2019/20,61,couche texte,جملة الدعم
+2016/17,transport_voyageurs,1752,2019/20,61,couche texte,دعم نقل الركاب
+2016/17,abonnements_etudiants_metro,127,2020/21,81,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2016/17,abonnements_etudiants_rail,140,2020/21,81,couche texte,دعم إشتراكات الطلبة سكك حديد
+2016/17,agriculteurs,41,2020/21,81,couche texte,دعم المزارعين
+2016/17,aides_affaires_sociales,5555,2020/21,81,couche texte,اعانات الشئون الاجتماعية
+2016/17,aliments_rationnes,47535,2020/21,81,couche texte,دعم السلع التموينية
+2016/17,assurance_sante_demunis_daman,0,2020/21,81,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2016/17,assurance_sante_eleves,621,2020/21,81,couche texte,دعم التأمين الصحى على الطلاب
+2016/17,assurance_sante_femmes_chefs,0,2020/21,81,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2016/17,assurance_sante_jeunes_enfants,0,2020/21,81,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2016/17,assurance_sante_paysans,0,2020/21,81,couche texte,دعم التأمين الصحى على الفلاحين
+2016/17,assurance_sante_universelle_demunis,0,2020/21,81,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2016/17,autres_postes,568,2020/21,81,couche texte,بنود أخرى
+2016/17,autres_prestations_sociales,1253,2020/21,81,couche texte,مزايا إجتماعية أخرى
+2016/17,besoins_additionnels_reserves,0,2020/21,81,couche texte,متطلبات إضافية وإحتياطيات
+2016/17,bonification_prets,85,2020/21,81,couche texte,دعم فائدة القروض الميسرة
+2016/17,contributions_caisses_retraite,45235,2020/21,81,couche texte,مساهمات فى صناديق المعاشات
+2016/17,credits_globaux_entites,1046,2020/21,81,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2016/17,daman,7454,2020/21,81,couche texte,معاش الضمان الاجتماعى
+2016/17,developpement_haute_egypte,0,2020/21,81,couche texte,دعم تنمية الصعيد
+2016/17,dons_aides,8919,2020/21,81,couche texte,المنــــح والمساعدات
+2016/17,eau,983,2020/21,81,couche texte,دعم شركات المياه
+2016/17,electricite,27590,2020/21,81,couche texte,دعم الكهرباء
+2016/17,formation,29,2020/21,81,couche texte,التدريب
+2016/17,initiative_bassin_nil,0,2020/21,81,couche texte,مبادرة حوض النيل
+2016/17,lignes_non_rentables_rail,816,2020/21,81,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2016/17,logement_social,0,2020/21,81,couche texte,دعم إسكان محدودى الدخل مقابل المحصل وفقا ً لقانون الإسكان الاجتماعى
+2016/17,medicaments_lait_infantile,524,2020/21,81,couche texte,دعم الادوية والبان الأطفال
+2016/17,pension_enfant,70,2020/21,81,couche texte,معاش الطفل
+2016/17,privileges_rail_metro,0,2020/21,81,couche texte,دعم الإمتيازات سكك حديد + مترو
+2016/17,production_militaire,1615,2020/21,81,couche texte,دعم الانتاج الحربى
+2016/17,produits_petroliers,115000,2020/21,81,couche texte,دعم المواد البترولية
+2016/17,promotion_exportations,3301,2020/21,81,couche texte,دعم تنشيط الصادرات
+2016/17,raccordement_gaz_menages,1193,2020/21,81,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2016/17,soins_citoyens,4627,2020/21,81,couche texte,علاج مواطنى جمهورية مصر العربية
+2016/17,total_activites_eco,7317,2020/21,81,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2016/17,total_chapitre4,276719,2020/21,81,couche texte,الإجمالى
+2016/17,total_developpement,114,2020/21,81,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2016/17,total_dgm_salai,191673,2020/21,81,couche texte,إجمالى الدعم السلعى
+2016/17,total_services_sociaux,76569,2020/21,81,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2016/17,total_subventions,275673,2020/21,81,couche texte,جملة الدعم
+2016/17,transport_voyageurs,1752,2020/21,81,couche texte,دعم نقل الركاب
+2016/17,zones_industrielles,640,2020/21,81,couche texte,دعم المناطق الصناعية
+2017/18,abonnements_etudiants_metro,98,2019/20,61,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2017/18,abonnements_etudiants_rail,110,2019/20,61,couche texte,دعم إشتراكات الطلبة سكك حديد
+2017/18,agence_environnement,50,2019/20,61,couche texte,جهاز شئون البيئة
+2017/18,agriculteurs,733,2019/20,61,couche texte,دعم المزارعين
+2017/18,aides_affaires_sociales,75,2019/20,61,couche texte,اعانات الشئون الاجتماعية
+2017/18,aliments_rationnes,80500,2019/20,61,couche texte,دعم السلع التموينية
+2017/18,assurance_sante_demunis_daman,0,2019/20,61,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2017/18,assurance_sante_eleves,811,2019/20,61,couche texte,دعم التأمين الصحى على الطلاب
+2017/18,assurance_sante_femmes_chefs,0,2019/20,61,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2017/18,assurance_sante_jeunes_enfants,0,2019/20,61,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2017/18,assurance_sante_paysans,0,2019/20,61,couche texte,دعم التأمين الصحى على الفلاحين
+2017/18,assurance_sante_universelle_demunis,0,2019/20,61,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2017/18,autres_postes,2451,2019/20,61,couche texte,بنود أخرى
+2017/18,autres_prestations_sociales,2129,2019/20,61,couche texte,مزايا إجتماعية أخرى
+2017/18,besoins_additionnels_reserves,0,2019/20,61,couche texte,متطلبات إضافية وإحتياطيات
+2017/18,bonification_prets,124,2019/20,61,couche texte,دعم فائدة القروض الميسرة
+2017/18,contributions_caisses_retraite,52500,2019/20,61,couche texte,مساهمات فى صناديق المعاشات
+2017/18,credits_globaux_entites,1073,2019/20,61,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2017/18,daman,17535,2019/20,61,couche texte,معاش الضمان الاجتماعى
+2017/18,developpement_haute_egypte,200,2019/20,61,couche texte,دعم تنمية الصعيد
+2017/18,dons_aides,6723,2019/20,61,couche texte,المنــــح والمساعدات
+2017/18,eau,1000,2019/20,61,couche texte,دعم شركات المياه
+2017/18,electricite,28585,2019/20,61,couche texte,دعم الكهرباء
+2017/18,fonds_vehicules_transport_rapide,5,2019/20,61,couche texte,صندوق مركبات النقل السريع
+2017/18,formation,0,2019/20,61,couche texte,التدريب
+2017/18,initiative_bassin_nil,38,2019/20,61,couche texte,مبادرة حوض النيل
+2017/18,lignes_non_rentables_rail,794,2019/20,61,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2017/18,logement_social,0,2019/20,61,couche texte,دعم إسكان محدودى الدخل مقابل المحصل وفق ًا لقانون الإسكان الاجتماعى
+2017/18,medicaments_lait_infantile,700,2019/20,61,couche texte,دعم الادوية والبان الأطفال
+2017/18,pension_enfant,8,2019/20,61,couche texte,معاش الطفل
+2017/18,production_militaire,1276,2019/20,61,couche texte,دعم الانتاج الحربى
+2017/18,produits_petroliers,120803,2019/20,61,couche texte,دعم المواد البترولية
+2017/18,promotion_exportations,2305,2019/20,61,couche texte,دعم تنشيط الصادرات
+2017/18,raccordement_gaz_menages,1200,2019/20,61,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2017/18,soins_citoyens,5750,2019/20,61,couche texte,علاج مواطنى جمهورية مصر العربية
+2017/18,total_activites_eco,7320,2019/20,61,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2017/18,total_chapitre4,329379,2019/20,61,couche texte,الإجمالى
+2017/18,total_developpement,329,2019/20,61,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2017/18,total_dgm_salai,232322,2019/20,61,couche texte,إجمالى الدعم السلعى
+2017/18,total_services_sociaux,88336,2019/20,61,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2017/18,total_subventions,328307,2019/20,61,couche texte,جملة الدعم
+2017/18,transport_voyageurs,1804,2019/20,61,couche texte,دعم نقل الركاب
+2017/18,abonnements_etudiants_metro,98,2020/21,81,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2017/18,abonnements_etudiants_rail,110,2020/21,81,couche texte,دعم إشتراكات الطلبة سكك حديد
+2017/18,agriculteurs,733,2020/21,81,couche texte,دعم المزارعين
+2017/18,aides_affaires_sociales,75,2020/21,81,couche texte,اعانات الشئون الاجتماعية
+2017/18,aliments_rationnes,80500,2020/21,81,couche texte,دعم السلع التموينية
+2017/18,assurance_sante_demunis_daman,0,2020/21,81,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2017/18,assurance_sante_eleves,811,2020/21,81,couche texte,دعم التأمين الصحى على الطلاب
+2017/18,assurance_sante_femmes_chefs,0,2020/21,81,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2017/18,assurance_sante_jeunes_enfants,0,2020/21,81,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2017/18,assurance_sante_paysans,0,2020/21,81,couche texte,دعم التأمين الصحى على الفلاحين
+2017/18,assurance_sante_universelle_demunis,0,2020/21,81,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2017/18,autres_postes,1334,2020/21,81,couche texte,بنود أخرى
+2017/18,autres_prestations_sociales,2129,2020/21,81,couche texte,مزايا إجتماعية أخرى
+2017/18,besoins_additionnels_reserves,0,2020/21,81,couche texte,متطلبات إضافية وإحتياطيات
+2017/18,bonification_prets,124,2020/21,81,couche texte,دعم فائدة القروض الميسرة
+2017/18,contributions_caisses_retraite,52500,2020/21,81,couche texte,مساهمات فى صناديق المعاشات
+2017/18,credits_globaux_entites,1073,2020/21,81,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2017/18,daman,17535,2020/21,81,couche texte,معاش الضمان الاجتماعى
+2017/18,developpement_haute_egypte,200,2020/21,81,couche texte,دعم تنمية الصعيد
+2017/18,dons_aides,6723,2020/21,81,couche texte,المنــــح والمساعدات
+2017/18,eau,1000,2020/21,81,couche texte,دعم شركات المياه
+2017/18,electricite,28585,2020/21,81,couche texte,دعم الكهرباء
+2017/18,formation,0,2020/21,81,couche texte,التدريب
+2017/18,initiative_bassin_nil,38,2020/21,81,couche texte,مبادرة حوض النيل
+2017/18,lignes_non_rentables_rail,794,2020/21,81,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2017/18,logement_social,0,2020/21,81,couche texte,دعم إسكان محدودى الدخل مقابل المحصل وفقا ً لقانون الإسكان الاجتماعى
+2017/18,medicaments_lait_infantile,700,2020/21,81,couche texte,دعم الادوية والبان الأطفال
+2017/18,pension_enfant,8,2020/21,81,couche texte,معاش الطفل
+2017/18,privileges_rail_metro,0,2020/21,81,couche texte,دعم الإمتيازات سكك حديد + مترو
+2017/18,production_militaire,1276,2020/21,81,couche texte,دعم الانتاج الحربى
+2017/18,produits_petroliers,120803,2020/21,81,couche texte,دعم المواد البترولية
+2017/18,promotion_exportations,2305,2020/21,81,couche texte,دعم تنشيط الصادرات
+2017/18,raccordement_gaz_menages,1200,2020/21,81,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2017/18,soins_citoyens,5750,2020/21,81,couche texte,علاج مواطنى جمهورية مصر العربية
+2017/18,total_activites_eco,7325,2020/21,81,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2017/18,total_chapitre4,329380,2020/21,81,couche texte,الإجمالى
+2017/18,total_developpement,324,2020/21,81,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2017/18,total_dgm_salai,232322,2020/21,81,couche texte,إجمالى الدعم السلعى
+2017/18,total_services_sociaux,88336,2020/21,81,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2017/18,total_subventions,328307,2020/21,81,couche texte,جملة الدعم
+2017/18,transport_voyageurs,1804,2020/21,81,couche texte,دعم نقل الركاب
+2017/18,zones_industrielles,1172,2020/21,81,couche texte,دعم المناطق الصناعية
+2017/18,abonnements_etudiants_metro,98,2021/22,105,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2017/18,abonnements_etudiants_rail,110,2021/22,105,couche texte,دعم إشتراكات الطلبة سكك حديد
+2017/18,agriculteurs,733,2021/22,105,couche texte,دعم المزارعين
+2017/18,aides_affaires_sociales,75,2021/22,105,couche texte,اعانات الشئون الاجتماعية
+2017/18,aliments_rationnes,80500,2021/22,105,couche texte,دعم السلع التموينية
+2017/18,assurance_sante_demunis_daman,0,2021/22,105,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2017/18,assurance_sante_eleves,811,2021/22,105,couche texte,دعم التأمين الصحى على الطلاب
+2017/18,assurance_sante_femmes_chefs,0,2021/22,105,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2017/18,assurance_sante_jeunes_enfants,0,2021/22,105,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2017/18,assurance_sante_paysans,0,2021/22,105,couche texte,دعم التأمين الصحى على الفلاحين
+2017/18,assurance_sante_universelle_demunis,0,2021/22,105,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2017/18,autres_postes,2501,2021/22,105,couche texte,بنود أخرى
+2017/18,autres_prestations_sociales,2129,2021/22,105,couche texte,مزايا إجتماعية أخرى
+2017/18,besoins_additionnels_reserves,0,2021/22,105,couche texte,متطلبات إضافية وإحتياطيات
+2017/18,bonification_prets,124,2021/22,105,couche texte,دعم فائدة القروض الميسرة
+2017/18,contributions_caisses_retraite,52500,2021/22,105,couche texte,مساهمات فى صناديق المعاشات
+2017/18,credits_globaux_entites,1073,2021/22,105,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2017/18,daman_takaful_karama,17535,2021/22,105,couche texte,معاش الضمان الاجتماعى وتكافل وكرامة
+2017/18,developpement_haute_egypte,200,2021/22,105,couche texte,دعم تنمية الصعيد
+2017/18,dons_aides,6723,2021/22,105,couche texte,المنــــح والمساعدات
+2017/18,eau,1000,2021/22,105,couche texte,دعم شركات المياه
+2017/18,electricite,28585,2021/22,105,couche texte,دعم الكهرباء
+2017/18,fonds_vehicules,5,2021/22,105,couche texte,دعم برامج صندوق تمويل المركبات
+2017/18,formation,0,2021/22,105,couche texte,التدريب
+2017/18,initiative_bassin_nil,38,2021/22,105,couche texte,مبادرة حوض النيل
+2017/18,lignes_non_rentables_rail,794,2021/22,105,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2017/18,logement_social,0,2021/22,105,couche texte,دعم الإسكان الإجتماعى دعم نقدى / دعم مرافق
+2017/18,medicaments_lait_infantile,700,2021/22,105,couche texte,دعم الادوية والبان الأطفال
+2017/18,pension_enfant,8,2021/22,105,couche texte,معاش الطفل
+2017/18,production_militaire,1276,2021/22,105,couche texte,دعم الانتاج الحربى
+2017/18,produits_petroliers,120803,2021/22,105,couche texte,دعم المواد البترولية
+2017/18,promotion_exportations,2305,2021/22,105,couche texte,دعم تنشيط الصادرات
+2017/18,raccordement_gaz_menages,1200,2021/22,105,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2017/18,soins_citoyens,5750,2021/22,105,couche texte,علاج مواطنى جمهورية مصر العربية
+2017/18,total_activites_eco,7325,2021/22,105,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2017/18,total_chapitre4,329379,2021/22,105,couche texte,الإجمالى
+2017/18,total_developpement,324,2021/22,105,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2017/18,total_dgm_salai,232322,2021/22,105,couche texte,إجمالى الدعم السلعى
+2017/18,total_services_sociaux,88336,2021/22,105,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2017/18,total_subventions,328307,2021/22,105,couche texte,جملة الدعم
+2017/18,transport_voyageurs,1804,2021/22,105,couche texte,دعم نقل الركاب
+2018/19,abonnements_etudiants_metro,250,2020/21,81,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2018/19,abonnements_etudiants_rail,102,2020/21,81,couche texte,دعم إشتراكات الطلبة سكك حديد
+2018/19,agriculteurs,575,2020/21,81,couche texte,دعم المزارعين
+2018/19,aides_affaires_sociales,322,2020/21,81,couche texte,اعانات الشئون الاجتماعية
+2018/19,aliments_rationnes,87000,2020/21,81,couche texte,دعم السلع التموينية
+2018/19,assurance_sante_demunis_daman,0,2020/21,81,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2018/19,assurance_sante_eleves,366,2020/21,81,couche texte,دعم التأمين الصحى على الطلاب
+2018/19,assurance_sante_femmes_chefs,156,2020/21,81,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2018/19,assurance_sante_jeunes_enfants,227,2020/21,81,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2018/19,assurance_sante_paysans,0,2020/21,81,couche texte,دعم التأمين الصحى على الفلاحين
+2018/19,assurance_sante_universelle_demunis,0,2020/21,81,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2018/19,autres_postes,12,2020/21,81,couche texte,بنود أخرى
+2018/19,autres_prestations_sociales,2801,2020/21,81,couche texte,مزايا إجتماعية أخرى
+2018/19,besoins_additionnels_reserves,0,2020/21,81,couche texte,متطلبات إضافية وإحتياطيات
+2018/19,bonification_prets,129,2020/21,81,couche texte,دعم فائدة القروض الميسرة
+2018/19,contributions_caisses_retraite,48500,2020/21,81,couche texte,مساهمات فى صناديق المعاشات
+2018/19,credits_globaux_entites,1065,2020/21,81,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2018/19,daman,17512,2020/21,81,couche texte,معاش الضمان الاجتماعى
+2018/19,developpement_haute_egypte,0,2020/21,81,couche texte,دعم تنمية الصعيد
+2018/19,dons_aides,6738,2020/21,81,couche texte,المنــــح والمساعدات
+2018/19,eau,1350,2020/21,81,couche texte,دعم شركات المياه
+2018/19,electricite,16000,2020/21,81,couche texte,دعم الكهرباء
+2018/19,formation,0,2020/21,81,couche texte,التدريب
+2018/19,initiative_bassin_nil,0,2020/21,81,couche texte,مبادرة حوض النيل
+2018/19,lignes_non_rentables_rail,664,2020/21,81,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2018/19,logement_social,1282,2020/21,81,couche texte,دعم إسكان محدودى الدخل مقابل المحصل وفقا ً لقانون الإسكان الاجتماعى
+2018/19,medicaments_lait_infantile,1375,2020/21,81,couche texte,دعم الادوية والبان الأطفال
+2018/19,pension_enfant,53,2020/21,81,couche texte,معاش الطفل
+2018/19,privileges_rail_metro,0,2020/21,81,couche texte,دعم الإمتيازات سكك حديد + مترو
+2018/19,production_militaire,1236,2020/21,81,couche texte,دعم الانتاج الحربى
+2018/19,produits_petroliers,84732,2020/21,81,couche texte,دعم المواد البترولية
+2018/19,promotion_exportations,3657,2020/21,81,couche texte,دعم تنشيط الصادرات
+2018/19,raccordement_gaz_menages,2696,2020/21,81,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2018/19,soins_citoyens,6814,2020/21,81,couche texte,علاج مواطنى جمهورية مصر العربية
+2018/19,total_activites_eco,7601,2020/21,81,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2018/19,total_chapitre4,287462,2020/21,81,couche texte,الإجمالى
+2018/19,total_developpement,1411,2020/21,81,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2018/19,total_dgm_salai,191032,2020/21,81,couche texte,إجمالى الدعم السلعى
+2018/19,total_services_sociaux,86354,2020/21,81,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2018/19,total_subventions,286397,2020/21,81,couche texte,جملة الدعم
+2018/19,transport_voyageurs,1850,2020/21,81,couche texte,دعم نقل الركاب
+2018/19,zones_industrielles,0,2020/21,81,couche texte,دعم المناطق الصناعية
+2018/19,abonnements_etudiants_metro,250,2021/22,105,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2018/19,abonnements_etudiants_rail,102,2021/22,105,couche texte,دعم إشتراكات الطلبة سكك حديد
+2018/19,agriculteurs,575,2021/22,105,couche texte,دعم المزارعين
+2018/19,aides_affaires_sociales,322,2021/22,105,couche texte,اعانات الشئون الاجتماعية
+2018/19,aliments_rationnes,87000,2021/22,105,couche texte,دعم السلع التموينية
+2018/19,assurance_sante_demunis_daman,0,2021/22,105,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2018/19,assurance_sante_eleves,366,2021/22,105,couche texte,دعم التأمين الصحى على الطلاب
+2018/19,assurance_sante_femmes_chefs,156,2021/22,105,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2018/19,assurance_sante_jeunes_enfants,227,2021/22,105,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2018/19,assurance_sante_paysans,0,2021/22,105,couche texte,دعم التأمين الصحى على الفلاحين
+2018/19,assurance_sante_universelle_demunis,0,2021/22,105,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2018/19,autres_postes,8,2021/22,105,couche texte,بنود أخرى
+2018/19,autres_prestations_sociales,2801,2021/22,105,couche texte,مزايا إجتماعية أخرى
+2018/19,besoins_additionnels_reserves,0,2021/22,105,couche texte,متطلبات إضافية وإحتياطيات
+2018/19,bonification_prets,129,2021/22,105,couche texte,دعم فائدة القروض الميسرة
+2018/19,contributions_caisses_retraite,48500,2021/22,105,couche texte,مساهمات فى صناديق المعاشات
+2018/19,credits_globaux_entites,1065,2021/22,105,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2018/19,daman_takaful_karama,17512,2021/22,105,couche texte,معاش الضمان الاجتماعى وتكافل وكرامة
+2018/19,developpement_haute_egypte,0,2021/22,105,couche texte,دعم تنمية الصعيد
+2018/19,dons_aides,6738,2021/22,105,couche texte,المنــــح والمساعدات
+2018/19,eau,1350,2021/22,105,couche texte,دعم شركات المياه
+2018/19,electricite,16000,2021/22,105,couche texte,دعم الكهرباء
+2018/19,fonds_vehicules,4,2021/22,105,couche texte,دعم برامج صندوق تمويل المركبات
+2018/19,formation,0,2021/22,105,couche texte,التدريب
+2018/19,initiative_bassin_nil,0,2021/22,105,couche texte,مبادرة حوض النيل
+2018/19,lignes_non_rentables_rail,664,2021/22,105,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2018/19,logement_social,1282,2021/22,105,couche texte,دعم الإسكان الإجتماعى دعم نقدى / دعم مرافق
+2018/19,medicaments_lait_infantile,1375,2021/22,105,couche texte,دعم الادوية والبان الأطفال
+2018/19,pension_enfant,53,2021/22,105,couche texte,معاش الطفل
+2018/19,privileges_rail_metro,0,2021/22,105,"couche texte, case vide lue sur l'image",دعم الإمتيازات سكك حديد + مترو
+2018/19,production_militaire,1236,2021/22,105,couche texte,دعم الانتاج الحربى
+2018/19,produits_petroliers,84732,2021/22,105,couche texte,دعم المواد البترولية
+2018/19,promotion_exportations,3657,2021/22,105,couche texte,دعم تنشيط الصادرات
+2018/19,raccordement_gaz_menages,2696,2021/22,105,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2018/19,soins_citoyens,6814,2021/22,105,couche texte,علاج مواطنى جمهورية مصر العربية
+2018/19,total_activites_eco,7601,2021/22,105,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2018/19,total_chapitre4,287462,2021/22,105,couche texte,الإجمالى
+2018/19,total_developpement,1411,2021/22,105,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2018/19,total_dgm_salai,191032,2021/22,105,couche texte,إجمالى الدعم السلعى
+2018/19,total_services_sociaux,86354,2021/22,105,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2018/19,total_subventions,286397,2021/22,105,couche texte,جملة الدعم
+2018/19,transport_voyageurs,1850,2021/22,105,couche texte,دعم نقل الركاب
+2018/19,abonnements_etudiants_metro,250,2022/23,101,"image, transcrite au pixel",
+2018/19,abonnements_etudiants_rail,102,2022/23,101,"image, transcrite au pixel",
+2018/19,agriculteurs,575,2022/23,101,"image, transcrite au pixel",
+2018/19,aides_affaires_sociales,322,2022/23,101,"image, transcrite au pixel",
+2018/19,aliments_rationnes,87000,2022/23,101,"image, transcrite au pixel",
+2018/19,assurance_sante_demunis_daman,0,2022/23,101,"image, transcrite au pixel",
+2018/19,assurance_sante_eleves,366,2022/23,101,"image, transcrite au pixel",
+2018/19,assurance_sante_femmes_chefs,156,2022/23,101,"image, transcrite au pixel",
+2018/19,assurance_sante_jeunes_enfants,227,2022/23,101,"image, transcrite au pixel",
+2018/19,assurance_sante_paysans,0,2022/23,101,"image, transcrite au pixel",
+2018/19,assurance_sante_universelle_demunis,0,2022/23,101,"image, transcrite au pixel",
+2018/19,autres_postes,8,2022/23,101,"image, transcrite au pixel",
+2018/19,autres_prestations_sociales,2801,2022/23,101,"image, transcrite au pixel",
+2018/19,besoins_additionnels_reserves,0,2022/23,101,"image, transcrite au pixel",
+2018/19,bonification_prets,129,2022/23,101,"image, transcrite au pixel",
+2018/19,contributions_caisses_retraite,48500,2022/23,101,"image, transcrite au pixel",
+2018/19,credits_globaux_entites,1065,2022/23,101,"image, transcrite au pixel",
+2018/19,daman_takaful_karama,17512,2022/23,101,"image, transcrite au pixel",
+2018/19,developpement_haute_egypte,0,2022/23,101,"image, transcrite au pixel",
+2018/19,dons_aides,6738,2022/23,101,"image, transcrite au pixel",
+2018/19,eau,1350,2022/23,101,"image, transcrite au pixel",
+2018/19,electricite,16000,2022/23,101,"image, transcrite au pixel",
+2018/19,fonds_vehicules,4,2022/23,101,"image, transcrite au pixel",
+2018/19,initiative_bassin_nil,0,2022/23,101,"image, transcrite au pixel",
+2018/19,lignes_non_rentables_rail,664,2022/23,101,"image, transcrite au pixel",
+2018/19,logement_social,1282,2022/23,101,"image, transcrite au pixel",
+2018/19,medicaments_lait_infantile,1375,2022/23,101,"image, transcrite au pixel",
+2018/19,pension_enfant,53,2022/23,101,"image, transcrite au pixel",
+2018/19,privileges_rail_metro,0,2022/23,101,"image, transcrite au pixel",
+2018/19,production_militaire,1236,2022/23,101,"image, transcrite au pixel",
+2018/19,produits_petroliers,84732,2022/23,101,"image, transcrite au pixel",
+2018/19,promotion_exportations,3657,2022/23,101,"image, transcrite au pixel",
+2018/19,raccordement_gaz_menages,2696,2022/23,101,"image, transcrite au pixel",
+2018/19,soins_citoyens,6814,2022/23,101,"image, transcrite au pixel",
+2018/19,total_activites_eco,7601,2022/23,101,"image, transcrite au pixel",
+2018/19,total_chapitre4,287462,2022/23,101,"image, transcrite au pixel",
+2018/19,total_developpement,1411,2022/23,101,"image, transcrite au pixel",
+2018/19,total_dgm_salai,191032,2022/23,101,"image, transcrite au pixel",
+2018/19,total_services_sociaux,86354,2022/23,101,"image, transcrite au pixel",
+2018/19,total_subventions,286397,2022/23,101,"image, transcrite au pixel",
+2018/19,transport_voyageurs,1850,2022/23,101,"image, transcrite au pixel",
+2019/20,abonnements_etudiants_metro,400,2021/22,105,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2019/20,abonnements_etudiants_rail,134,2021/22,105,couche texte,دعم إشتراكات الطلبة سكك حديد
+2019/20,agriculteurs,140,2021/22,105,couche texte,دعم المزارعين
+2019/20,aides_affaires_sociales,290,2021/22,105,couche texte,اعانات الشئون الاجتماعية
+2019/20,aliments_rationnes,80427,2021/22,105,couche texte,دعم السلع التموينية
+2019/20,assurance_sante_demunis_daman,0,2021/22,105,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2019/20,assurance_sante_eleves,305,2021/22,105,couche texte,دعم التأمين الصحى على الطلاب
+2019/20,assurance_sante_femmes_chefs,114,2021/22,105,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2019/20,assurance_sante_jeunes_enfants,183,2021/22,105,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2019/20,assurance_sante_paysans,0,2021/22,105,couche texte,دعم التأمين الصحى على الفلاحين
+2019/20,assurance_sante_universelle_demunis,7,2021/22,105,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2019/20,autres_postes,14391,2021/22,105,couche texte,بنود أخرى
+2019/20,autres_prestations_sociales,2320,2021/22,105,couche texte,مزايا إجتماعية أخرى
+2019/20,besoins_additionnels_reserves,0,2021/22,105,couche texte,متطلبات إضافية وإحتياطيات
+2019/20,bonification_prets,280,2021/22,105,couche texte,دعم فائدة القروض الميسرة
+2019/20,contributions_caisses_retraite,55001,2021/22,105,couche texte,مساهمات فى صناديق المعاشات
+2019/20,credits_globaux_entites,1082,2021/22,105,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2019/20,daman_takaful_karama,18500,2021/22,105,couche texte,معاش الضمان الاجتماعى وتكافل وكرامة
+2019/20,developpement_haute_egypte,200,2021/22,105,couche texte,دعم تنمية الصعيد
+2019/20,dons_aides,10266,2021/22,105,couche texte,المنــــح والمساعدات
+2019/20,eau,923,2021/22,105,couche texte,دعم شركات المياه
+2019/20,electricite,0,2021/22,105,couche texte,دعم الكهرباء
+2019/20,fonds_vehicules,0,2021/22,105,couche texte,دعم برامج صندوق تمويل المركبات
+2019/20,formation,0,2021/22,105,couche texte,التدريب
+2019/20,initiative_bassin_nil,77,2021/22,105,couche texte,مبادرة حوض النيل
+2019/20,lignes_non_rentables_rail,527,2021/22,105,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2019/20,logement_social,1423,2021/22,105,couche texte,دعم الإسكان الإجتماعى دعم نقدى / دعم مرافق
+2019/20,medicaments_lait_infantile,1532,2021/22,105,couche texte,دعم الادوية والبان الأطفال
+2019/20,pension_enfant,70,2021/22,105,couche texte,معاش الطفل
+2019/20,privileges_rail_metro,70,2021/22,105,"couche texte, case vide lue sur l'image",دعم الإمتيازات سكك حديد + مترو
+2019/20,production_militaire,1854,2021/22,105,couche texte,دعم الانتاج الحربى
+2019/20,produits_petroliers,18677,2021/22,105,couche texte,دعم المواد البترولية
+2019/20,promotion_exportations,5682,2021/22,105,couche texte,دعم تنشيط الصادرات
+2019/20,raccordement_gaz_menages,3481,2021/22,105,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2019/20,soins_citoyens,9007,2021/22,105,couche texte,علاج مواطنى جمهورية مصر العربية
+2019/20,total_activites_eco,25486,2021/22,105,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2019/20,total_chapitre4,229213,2021/22,105,couche texte,الإجمالى
+2019/20,total_developpement,1903,2021/22,105,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2019/20,total_dgm_salai,101699,2021/22,105,couche texte,إجمالى الدعم السلعى
+2019/20,total_services_sociaux,99044,2021/22,105,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2019/20,total_subventions,228132,2021/22,105,couche texte,جملة الدعم
+2019/20,transport_voyageurs,1850,2021/22,105,couche texte,دعم نقل الركاب
+2019/20,abonnements_etudiants_metro,400,2022/23,101,"image, transcrite au pixel",
+2019/20,abonnements_etudiants_rail,134,2022/23,101,"image, transcrite au pixel",
+2019/20,agriculteurs,140,2022/23,101,"image, transcrite au pixel",
+2019/20,aides_affaires_sociales,290,2022/23,101,"image, transcrite au pixel",
+2019/20,aliments_rationnes,80427,2022/23,101,"image, transcrite au pixel",
+2019/20,assurance_sante_demunis_daman,0,2022/23,101,"image, transcrite au pixel",
+2019/20,assurance_sante_eleves,305,2022/23,101,"image, transcrite au pixel",
+2019/20,assurance_sante_femmes_chefs,114,2022/23,101,"image, transcrite au pixel",
+2019/20,assurance_sante_jeunes_enfants,183,2022/23,101,"image, transcrite au pixel",
+2019/20,assurance_sante_paysans,0,2022/23,101,"image, transcrite au pixel",
+2019/20,assurance_sante_universelle_demunis,7,2022/23,101,"image, transcrite au pixel",
+2019/20,autres_postes,14391,2022/23,101,"image, transcrite au pixel",
+2019/20,autres_prestations_sociales,2320,2022/23,101,"image, transcrite au pixel",
+2019/20,besoins_additionnels_reserves,0,2022/23,101,"image, transcrite au pixel",
+2019/20,bonification_prets,280,2022/23,101,"image, transcrite au pixel",
+2019/20,contributions_caisses_retraite,55001,2022/23,101,"image, transcrite au pixel",
+2019/20,credits_globaux_entites,1082,2022/23,101,"image, transcrite au pixel",
+2019/20,daman_takaful_karama,18500,2022/23,101,"image, transcrite au pixel",
+2019/20,developpement_haute_egypte,200,2022/23,101,"image, transcrite au pixel",
+2019/20,dons_aides,10266,2022/23,101,"image, transcrite au pixel",
+2019/20,eau,923,2022/23,101,"image, transcrite au pixel",
+2019/20,electricite,0,2022/23,101,"image, transcrite au pixel",
+2019/20,fonds_vehicules,0,2022/23,101,"image, transcrite au pixel",
+2019/20,initiative_bassin_nil,77,2022/23,101,"image, transcrite au pixel",
+2019/20,lignes_non_rentables_rail,527,2022/23,101,"image, transcrite au pixel",
+2019/20,logement_social,1423,2022/23,101,"image, transcrite au pixel",
+2019/20,medicaments_lait_infantile,1532,2022/23,101,"image, transcrite au pixel",
+2019/20,pension_enfant,70,2022/23,101,"image, transcrite au pixel",
+2019/20,privileges_rail_metro,70,2022/23,101,"image, transcrite au pixel",
+2019/20,production_militaire,1854,2022/23,101,"image, transcrite au pixel",
+2019/20,produits_petroliers,18677,2022/23,101,"image, transcrite au pixel",
+2019/20,promotion_exportations,5682,2022/23,101,"image, transcrite au pixel",
+2019/20,raccordement_gaz_menages,3481,2022/23,101,"image, transcrite au pixel",
+2019/20,soins_citoyens,9007,2022/23,101,"image, transcrite au pixel",
+2019/20,total_activites_eco,25485,2022/23,101,"image, transcrite au pixel",
+2019/20,total_chapitre4,229213,2022/23,101,"image, transcrite au pixel",
+2019/20,total_developpement,1903,2022/23,101,"image, transcrite au pixel",
+2019/20,total_dgm_salai,101699,2022/23,101,"image, transcrite au pixel",
+2019/20,total_services_sociaux,99045,2022/23,101,"image, transcrite au pixel",
+2019/20,total_subventions,228132,2022/23,101,"image, transcrite au pixel",
+2019/20,transport_voyageurs,1850,2022/23,101,"image, transcrite au pixel",
+2020/21,abonnements_etudiants_metro,382,2024/25,111,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2020/21,abonnements_etudiants_rail,108,2024/25,111,couche texte,دعم إشتراكات الطلبة سكك حديد
+2020/21,activites_industrielles_agricoles,0,2024/25,111,couche texte,دعم الأنشطة الصناعية والزراعية
+2020/21,agriculteurs,151,2024/25,111,couche texte,دعم المزارعين
+2020/21,aides_affaires_sociales,127,2024/25,111,couche texte,اعانات الشئون الاجتماعية
+2020/21,aliments_rationnes,83018,2024/25,111,couche texte,دعم السلع التموينية
+2020/21,assurance_sante_demunis_daman,0,2024/25,111,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2020/21,assurance_sante_eleves,415,2024/25,111,couche texte,دعم التأمين الصحى على الطلاب
+2020/21,assurance_sante_femmes_chefs,145,2024/25,111,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2020/21,assurance_sante_jeunes_enfants,229,2024/25,111,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2020/21,assurance_sante_paysans,0,2024/25,111,couche texte,دعم التأمين الصحى على الفلاحين
+2020/21,assurance_sante_universelle_demunis,57,2024/25,111,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2020/21,autres_postes,372,2024/25,111,couche texte,بنود أخرى
+2020/21,autres_prestations_sociales,3071,2024/25,111,couche texte,مزايا إجتماعية أخرى
+2020/21,besoins_additionnels_reserves,0,2024/25,111,couche texte,متطلبات إضافية وإحتياطيات
+2020/21,bonification_prets,369,2024/25,111,couche texte,دعم فائدة القروض الميسرة
+2020/21,contributions_caisses_retraite,99149,2024/25,111,couche texte,مساهمات فى صناديق المعاشات
+2020/21,credits_globaux_entites,1075,2024/25,111,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2020/21,daman_takaful_karama,19000,2024/25,111,couche texte,معاش الضمان الاجتماعى وتكافل وكرامة
+2020/21,developpement_haute_egypte,250,2024/25,111,couche texte,دعم تنمية الصعيد
+2020/21,dons_aides,11390,2024/25,111,couche texte,المنــــح والمساعدات
+2020/21,eau,1497,2024/25,111,couche texte,دعم شركات المياه
+2020/21,electricite,0,2024/25,111,couche texte,دعم الكهرباء
+2020/21,fonds_vehicules,57,2024/25,111,couche texte,دعم برامج صندوق تمويل المركبات
+2020/21,initiative_bassin_nil,27,2024/25,111,couche texte,مبادرة حوض النيل
+2020/21,lignes_non_rentables_rail,639,2024/25,111,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2020/21,logement_social,1499,2024/25,111,couche texte,دعم الإسكان الإجتماعى دعم نقدى / دعم مرافق
+2020/21,medicaments_lait_infantile,2234,2024/25,111,couche texte,دعم الادوية والبان الأطفال
+2020/21,pension_enfant,70,2024/25,111,couche texte,معاش الطفل
+2020/21,privileges_rail_metro,194,2024/25,111,couche texte,دعم الإمتيازات سكك حديد + مترو
+2020/21,production_militaire,2395,2024/25,111,couche texte,دعم الانتاج الحربى
+2020/21,produits_petroliers,18913,2024/25,111,couche texte,دعم المواد البترولية
+2020/21,promotion_exportations,3927,2024/25,111,couche texte,دعم تنشيط الصادرات
+2020/21,raccordement_gaz_menages,2854,2024/25,111,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2020/21,soins_citoyens,8472,2024/25,111,couche texte,علاج مواطنى جمهورية مصر العربية
+2020/21,total_activites_eco,9632,2024/25,111,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2020/21,total_chapitre4,263886,2024/25,111,couche texte,الإجمالى
+2020/21,total_developpement,2118,2024/25,111,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2020/21,total_dgm_salai,105812,2024/25,111,couche texte,إجمالى الدعم السلعى
+2020/21,total_services_sociaux,145248,2024/25,111,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2020/21,total_subventions,262811,2024/25,111,couche texte,جملة الدعم
+2020/21,transport_voyageurs,1800,2024/25,111,couche texte,دعم نقل الركاب
+2021/22,abonnements_etudiants_metro,455,2024/25,111,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2021/22,abonnements_etudiants_rail,0,2024/25,111,couche texte,دعم إشتراكات الطلبة سكك حديد
+2021/22,activites_industrielles_agricoles,0,2024/25,111,couche texte,دعم الأنشطة الصناعية والزراعية
+2021/22,agriculteurs,704,2024/25,111,couche texte,دعم المزارعين
+2021/22,aides_affaires_sociales,70,2024/25,111,couche texte,اعانات الشئون الاجتماعية
+2021/22,aliments_rationnes,96805,2024/25,111,couche texte,دعم السلع التموينية
+2021/22,assurance_sante_demunis_daman,320,2024/25,111,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2021/22,assurance_sante_eleves,423,2024/25,111,couche texte,دعم التأمين الصحى على الطلاب
+2021/22,assurance_sante_femmes_chefs,128,2024/25,111,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2021/22,assurance_sante_jeunes_enfants,202,2024/25,111,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2021/22,assurance_sante_paysans,0,2024/25,111,couche texte,دعم التأمين الصحى على الفلاحين
+2021/22,assurance_sante_universelle_demunis,0,2024/25,111,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2021/22,autres_postes,2997,2024/25,111,couche texte,بنود أخرى
+2021/22,autres_prestations_sociales,1389,2024/25,111,couche texte,مزايا إجتماعية أخرى
+2021/22,besoins_additionnels_reserves,0,2024/25,111,couche texte,متطلبات إضافية وإحتياطيات
+2021/22,bonification_prets,260,2024/25,111,couche texte,دعم فائدة القروض الميسرة
+2021/22,contributions_caisses_retraite,119999,2024/25,111,couche texte,مساهمات فى صناديق المعاشات
+2021/22,credits_globaux_entites,1081,2024/25,111,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2021/22,daman_takaful_karama,19000,2024/25,111,couche texte,معاش الضمان الاجتماعى وتكافل وكرامة
+2021/22,developpement_haute_egypte,240,2024/25,111,couche texte,دعم تنمية الصعيد
+2021/22,dons_aides,9036,2024/25,111,couche texte,المنــــح والمساعدات
+2021/22,eau,5926,2024/25,111,couche texte,دعم شركات المياه
+2021/22,electricite,0,2024/25,111,couche texte,دعم الكهرباء
+2021/22,fonds_vehicules,407,2024/25,111,couche texte,دعم برامج صندوق تمويل المركبات
+2021/22,initiative_bassin_nil,32,2024/25,111,couche texte,مبادرة حوض النيل
+2021/22,lignes_non_rentables_rail,5200,2024/25,111,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2021/22,logement_social,2048,2024/25,111,couche texte,دعم الإسكان الإجتماعى دعم نقدى / دعم مرافق
+2021/22,medicaments_lait_infantile,339,2024/25,111,couche texte,دعم الادوية والبان الأطفال
+2021/22,pension_enfant,149,2024/25,111,couche texte,معاش الطفل
+2021/22,privileges_rail_metro,406,2024/25,111,couche texte,دعم الإمتيازات سكك حديد + مترو
+2021/22,production_militaire,1439,2024/25,111,couche texte,دعم الانتاج الحربى
+2021/22,produits_petroliers,59829,2024/25,111,couche texte,دعم المواد البترولية
+2021/22,promotion_exportations,2528,2024/25,111,couche texte,دعم تنشيط الصادرات
+2021/22,raccordement_gaz_menages,2619,2024/25,111,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2021/22,soins_citoyens,7523,2024/25,111,couche texte,علاج مواطنى جمهورية مصر العربية
+2021/22,total_activites_eco,10023,2024/25,111,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2021/22,total_chapitre4,343405,2024/25,111,couche texte,الإجمالى
+2021/22,total_developpement,2548,2024/25,111,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2021/22,total_dgm_salai,163603,2024/25,111,couche texte,إجمالى الدعم السلعى
+2021/22,total_services_sociaux,166149,2024/25,111,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2021/22,total_subventions,342324,2024/25,111,couche texte,جملة الدعم
+2021/22,transport_voyageurs,1848,2024/25,111,couche texte,دعم نقل الركاب
+2022/23,abonnements_etudiants_metro,385,2024/25,111,couche texte,دعم إشتراكات الطلبة مترو الانفاق
+2022/23,abonnements_etudiants_rail,85,2024/25,111,couche texte,دعم إشتراكات الطلبة سكك حديد
+2022/23,activites_industrielles_agricoles,1073,2024/25,111,couche texte,دعم الأنشطة الصناعية والزراعية
+2022/23,agriculteurs,301,2024/25,111,couche texte,دعم المزارعين
+2022/23,aides_affaires_sociales,175,2024/25,111,couche texte,اعانات الشئون الاجتماعية
+2022/23,aliments_rationnes,121810,2024/25,111,couche texte,دعم السلع التموينية
+2022/23,assurance_sante_demunis_daman,100,2024/25,111,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان الإجتماعى
+2022/23,assurance_sante_eleves,245,2024/25,111,couche texte,دعم التأمين الصحى على الطلاب
+2022/23,assurance_sante_femmes_chefs,39,2024/25,111,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2022/23,assurance_sante_jeunes_enfants,115,2024/25,111,couche texte,دعم التأمين الصحى على الأطفال دون السن المدرسي
+2022/23,assurance_sante_paysans,0,2024/25,111,couche texte,دعم التأمين الصحى على الفلاحين
+2022/23,assurance_sante_universelle_demunis,0,2024/25,111,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2022/23,autres_postes,3910,2024/25,111,couche texte,بنود أخرى
+2022/23,autres_prestations_sociales,1350,2024/25,111,couche texte,مزايا إجتماعية أخرى
+2022/23,besoins_additionnels_reserves,0,2024/25,111,couche texte,متطلبات إضافية وإحتياطيات
+2022/23,bonification_prets,232,2024/25,111,couche texte,دعم فائدة القروض الميسرة
+2022/23,contributions_caisses_retraite,127078,2024/25,111,couche texte,مساهمات فى صناديق المعاشات
+2022/23,credits_globaux_entites,0,2024/25,111,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2022/23,daman_takaful_karama,23736,2024/25,111,couche texte,معاش الضمان الاجتماعى وتكافل وكرامة
+2022/23,developpement_haute_egypte,396,2024/25,111,couche texte,دعم تنمية الصعيد
+2022/23,dons_aides,12852,2024/25,111,couche texte,المنــــح والمساعدات
+2022/23,eau,1065,2024/25,111,couche texte,دعم شركات المياه
+2022/23,electricite,2081,2024/25,111,couche texte,دعم الكهرباء
+2022/23,fonds_vehicules,204,2024/25,111,couche texte,دعم برامج صندوق تمويل المركبات
+2022/23,initiative_bassin_nil,0,2024/25,111,couche texte,مبادرة حوض النيل
+2022/23,lignes_non_rentables_rail,5199,2024/25,111,couche texte,دعم الخطوط غير الاقتصادية سكك حديد
+2022/23,logement_social,7608,2024/25,111,couche texte,دعم الإسكان الإجتماعى دعم نقدى / دعم مرافق
+2022/23,medicaments_lait_infantile,1373,2024/25,111,couche texte,دعم الادوية والبان الأطفال
+2022/23,pension_enfant,70,2024/25,111,couche texte,معاش الطفل
+2022/23,privileges_rail_metro,219,2024/25,111,couche texte,دعم الإمتيازات سكك حديد + مترو
+2022/23,production_militaire,1635,2024/25,111,couche texte,دعم الانتاج الحربى
+2022/23,produits_petroliers,125631,2024/25,111,couche texte,دعم المواد البترولية
+2022/23,promotion_exportations,1959,2024/25,111,couche texte,دعم تنشيط الصادرات
+2022/23,raccordement_gaz_menages,2026,2024/25,111,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2022/23,soins_citoyens,9248,2024/25,111,couche texte,علاج مواطنى جمهورية مصر العربية
+2022/23,total_activites_eco,10807,2024/25,111,couche texte,إجمالى الدعم والمنح للأنشطة الإقتصادية
+2022/23,total_chapitre4,454101,2024/25,111,couche texte,الإجمالى
+2022/23,total_developpement,8236,2024/25,111,couche texte,إجمالى الدعم والمنح لمجالات التنمية
+2022/23,total_dgm_salai,252261,2024/25,111,couche texte,إجمالى الدعم السلعى
+2022/23,total_services_sociaux,182797,2024/25,111,couche texte,إجمالى الدعم والمنح للخدمات الاجتماعية
+2022/23,total_subventions,454101,2024/25,111,couche texte,جملة الدعم
+2022/23,transport_voyageurs,1901,2024/25,111,couche texte,دعم نقل الركاب
+2022/23,abonnements_etudiants_metro,385,2026/27,131,couche texte,دعم إشتراكات الطلبة مترو االنفاق
+2022/23,abonnements_etudiants_rail,85,2026/27,131,couche texte,دعم إشتراكات الطلبة سكك حديد
+2022/23,activites_industrielles_agricoles,1073,2026/27,131,couche texte,دعم األنشطة الصناعية والزراعية
+2022/23,agriculteurs,301,2026/27,131,couche texte,دعم المزارعين
+2022/23,aides_affaires_sociales,175,2026/27,131,couche texte,اعانات الشئون االجتماعية
+2022/23,aliments_rationnes,121810,2026/27,131,couche texte,دعم السلع التموينية
+2022/23,assurance_sante_demunis_daman,100,2026/27,131,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان اإلجتماعى
+2022/23,assurance_sante_eleves,245,2026/27,131,couche texte,دعم التأمين الصحى على الطالب
+2022/23,assurance_sante_femmes_chefs,39,2026/27,131,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2022/23,assurance_sante_jeunes_enfants,115,2026/27,131,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2022/23,assurance_sante_paysans,0,2026/27,131,couche texte,دعم التأمين الصحى على الفالحين
+2022/23,assurance_sante_universelle_demunis,0,2026/27,131,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2022/23,autres_postes,3910,2026/27,131,couche texte,بنود أخرى
+2022/23,autres_prestations_sociales,1350,2026/27,131,couche texte,مزايا إجتماعية أخرى
+2022/23,besoins_additionnels_reserves,0,2026/27,131,couche texte,متطلبات إضافية وإحتياطيات
+2022/23,bonification_prets,232,2026/27,131,couche texte,دعم فائدة القروض الميسرة
+2022/23,contributions_caisses_retraite,127078,2026/27,131,couche texte,مساهمات فى صناديق المعاشات
+2022/23,conversion_vehicules_gaz,0,2026/27,131,couche texte,مبادرة تحويل السيارات للعمل بالغاز الطبيعى
+2022/23,credits_globaux_entites,0,2026/27,131,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2022/23,daman_takaful_karama_pension_enfant,23806,2026/27,131,couche texte,الضمان االجتماعى وتكافل وكرامة ومعاش الطفل
+2022/23,developpement_haute_egypte,396,2026/27,131,couche texte,دعم تنمية الصعيد
+2022/23,dons_aides,12852,2026/27,131,couche texte,المنــــح والمساعدات
+2022/23,eau,1065,2026/27,131,couche texte,دعم شركات المياه
+2022/23,electricite,2081,2026/27,131,couche texte,دعم الكهرباء
+2022/23,emploi_jeunes,0,2026/27,131,couche texte,مبادرة دعم تشغيل الشباب
+2022/23,fonds_tourisme_aviation,0,2026/27,131,couche texte,دعم صندوق السياحة واالثار لبرنامج تحفيز الطيران
+2022/23,fonds_vehicules,204,2026/27,131,couche texte,دعم برامج صندوق تمويل المركبات
+2022/23,initiative_bassin_nil,0,2026/27,131,couche texte,مبادرة حوض النيل
+2022/23,lignes_non_rentables_rail,5199,2026/27,131,couche texte,دعم الخطوط غير االقتصادية سكك حديد
+2022/23,logement_social,7608,2026/27,131,couche texte,دعم اإلسكان اإلجتماعى دعم نقدى / دعم مرافق
+2022/23,medicaments_lait_infantile,1373,2026/27,131,couche texte,دعم االدوية والبان األطفال
+2022/23,privileges_rail_metro,219,2026/27,131,couche texte,دعم اإلمتيازات سكك حديد + مترو
+2022/23,production_militaire,1635,2026/27,131,couche texte,دعم االنتاج الحربى
+2022/23,produits_petroliers,125631,2026/27,131,couche texte,دعم المواد البترولية
+2022/23,promotion_exportations,1959,2026/27,131,couche texte,دعم تنشيط الصادرات
+2022/23,raccordement_gaz_menages,2026,2026/27,131,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2022/23,soins_citoyens,9248,2026/27,131,couche texte,عالج مواطنى جمهورية مصر العربية
+2022/23,taxes_produits_petroliers,0,2026/27,131,couche texte,قيمة ما تتحملة الخزانة من ضرائب علي المنتجات البترولية
+2022/23,total_activites_eco,10807,2026/27,131,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2022/23,total_chapitre4,454101,2026/27,131,couche texte,اإلجمالى
+2022/23,total_developpement,8236,2026/27,131,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2022/23,total_dgm_salai,252261,2026/27,131,couche texte,إجمالى الدعم السلعى
+2022/23,total_services_sociaux,182797,2026/27,131,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2022/23,total_subventions,454101,2026/27,131,couche texte,جملة الدعم
+2022/23,transport_voyageurs,1901,2026/27,131,couche texte,دعم نقل الركاب
+2023/24,abonnements_etudiants_metro,656,2026/27,131,couche texte,دعم إشتراكات الطلبة مترو االنفاق
+2023/24,abonnements_etudiants_rail,301,2026/27,131,couche texte,دعم إشتراكات الطلبة سكك حديد
+2023/24,activites_industrielles_agricoles,10990,2026/27,131,couche texte,دعم األنشطة الصناعية والزراعية
+2023/24,agriculteurs,540,2026/27,131,couche texte,دعم المزارعين
+2023/24,aides_affaires_sociales,367,2026/27,131,couche texte,اعانات الشئون االجتماعية
+2023/24,aliments_rationnes,133278,2026/27,131,couche texte,دعم السلع التموينية
+2023/24,assurance_sante_demunis_daman,0,2026/27,131,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان اإلجتماعى
+2023/24,assurance_sante_eleves,179,2026/27,131,couche texte,دعم التأمين الصحى على الطالب
+2023/24,assurance_sante_femmes_chefs,29,2026/27,131,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2023/24,assurance_sante_jeunes_enfants,86,2026/27,131,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2023/24,assurance_sante_paysans,0,2026/27,131,couche texte,دعم التأمين الصحى على الفالحين
+2023/24,assurance_sante_universelle_demunis,588,2026/27,131,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2023/24,autres_postes,302,2026/27,131,couche texte,بنود أخرى
+2023/24,autres_prestations_sociales,5485,2026/27,131,couche texte,مزايا إجتماعية أخرى
+2023/24,besoins_additionnels_reserves,0,2026/27,131,couche texte,متطلبات إضافية وإحتياطيات
+2023/24,bonification_prets,202,2026/27,131,couche texte,دعم فائدة القروض الميسرة
+2023/24,contributions_caisses_retraite,134780,2026/27,131,couche texte,مساهمات فى صناديق المعاشات
+2023/24,conversion_vehicules_gaz,0,2026/27,131,couche texte,مبادرة تحويل السيارات للعمل بالغاز الطبيعى
+2023/24,credits_globaux_entites,1107,2026/27,131,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2023/24,daman_takaful_karama_pension_enfant,35337,2026/27,131,couche texte,الضمان االجتماعى وتكافل وكرامة ومعاش الطفل
+2023/24,developpement_haute_egypte,400,2026/27,131,couche texte,دعم تنمية الصعيد
+2023/24,dons_aides,25784,2026/27,131,couche texte,المنــــح والمساعدات
+2023/24,eau,950,2026/27,131,couche texte,دعم شركات المياه
+2023/24,electricite,2423,2026/27,131,couche texte,دعم الكهرباء
+2023/24,emploi_jeunes,0,2026/27,131,couche texte,مبادرة دعم تشغيل الشباب
+2023/24,fonds_tourisme_aviation,3600,2026/27,131,couche texte,دعم صندوق السياحة واالثار لبرنامج تحفيز الطيران
+2023/24,fonds_vehicules,49,2026/27,131,couche texte,دعم برامج صندوق تمويل المركبات
+2023/24,initiative_bassin_nil,186,2026/27,131,couche texte,مبادرة حوض النيل
+2023/24,lignes_non_rentables_rail,5200,2026/27,131,couche texte,دعم الخطوط غير االقتصادية سكك حديد
+2023/24,logement_social,10237,2026/27,131,couche texte,دعم اإلسكان اإلجتماعى دعم نقدى / دعم مرافق
+2023/24,medicaments_lait_infantile,2470,2026/27,131,couche texte,دعم االدوية والبان األطفال
+2023/24,privileges_rail_metro,681,2026/27,131,couche texte,دعم اإلمتيازات سكك حديد + مترو
+2023/24,production_militaire,1419,2026/27,131,couche texte,دعم االنتاج الحربى
+2023/24,produits_petroliers,165133,2026/27,131,couche texte,دعم المواد البترولية
+2023/24,promotion_exportations,12840,2026/27,131,couche texte,دعم تنشيط الصادرات
+2023/24,raccordement_gaz_menages,1566,2026/27,131,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2023/24,soins_citoyens,13613,2026/27,131,couche texte,عالج مواطنى جمهورية مصر العربية
+2023/24,taxes_produits_petroliers,0,2026/27,131,couche texte,قيمة ما تتحملة الخزانة من ضرائب علي المنتجات البترولية
+2023/24,total_activites_eco,30953,2026/27,131,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2023/24,total_chapitre4,573008,2026/27,131,couche texte,اإلجمالى
+2023/24,total_developpement,10839,2026/27,131,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2023/24,total_dgm_salai,304795,2026/27,131,couche texte,إجمالى الدعم السلعى
+2023/24,total_services_sociaux,225314,2026/27,131,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2023/24,total_subventions,571901,2026/27,131,couche texte,جملة الدعم
+2023/24,transport_voyageurs,2228,2026/27,131,couche texte,دعم نقل الركاب
+2024/25,abonnements_etudiants_metro,511,2026/27,131,couche texte,دعم إشتراكات الطلبة مترو االنفاق
+2024/25,abonnements_etudiants_rail,96,2026/27,131,couche texte,دعم إشتراكات الطلبة سكك حديد
+2024/25,activites_industrielles_agricoles,14296,2026/27,131,couche texte,دعم األنشطة الصناعية والزراعية
+2024/25,agriculteurs,3198,2026/27,131,couche texte,دعم المزارعين
+2024/25,aides_affaires_sociales,114,2026/27,131,couche texte,اعانات الشئون االجتماعية
+2024/25,aliments_rationnes,165401,2026/27,131,couche texte,دعم السلع التموينية
+2024/25,assurance_sante_demunis_daman,0,2026/27,131,couche texte,دعم التامين الصحي لغير القادرين من أصحاب معاش الضمان اإلجتماعى
+2024/25,assurance_sante_eleves,860,2026/27,131,couche texte,دعم التأمين الصحى على الطالب
+2024/25,assurance_sante_femmes_chefs,100,2026/27,131,couche texte,دعم التأمين الصحى على المرأة المعيلة
+2024/25,assurance_sante_jeunes_enfants,382,2026/27,131,couche texte,دعم التأمين الصحى على األطفال دون السن المدرسي
+2024/25,assurance_sante_paysans,0,2026/27,131,couche texte,دعم التأمين الصحى على الفالحين
+2024/25,assurance_sante_universelle_demunis,2399,2026/27,131,couche texte,دعم التامين الصحي لغير القادرين التأمين الصحى الشامل
+2024/25,autres_postes,3194,2026/27,131,couche texte,بنود أخرى
+2024/25,autres_prestations_sociales,10796,2026/27,131,couche texte,مزايا إجتماعية أخرى
+2024/25,besoins_additionnels_reserves,0,2026/27,131,couche texte,متطلبات إضافية وإحتياطيات
+2024/25,bonification_prets,121,2026/27,131,couche texte,دعم فائدة القروض الميسرة
+2024/25,contributions_caisses_retraite,142651,2026/27,131,couche texte,مساهمات فى صناديق المعاشات
+2024/25,conversion_vehicules_gaz,0,2026/27,131,couche texte,مبادرة تحويل السيارات للعمل بالغاز الطبيعى
+2024/25,credits_globaux_entites,1143,2026/27,131,couche texte,اعتمادات إجمالية مدرجة بموازنات الجهات
+2024/25,daman_takaful_karama_pension_enfant,43440,2026/27,131,couche texte,الضمان االجتماعى وتكافل وكرامة ومعاش الطفل
+2024/25,developpement_haute_egypte,365,2026/27,131,couche texte,دعم تنمية الصعيد
+2024/25,dons_aides,22921,2026/27,131,couche texte,المنــــح والمساعدات
+2024/25,eau,1444,2026/27,131,couche texte,دعم شركات المياه
+2024/25,electricite,10000,2026/27,131,couche texte,دعم الكهرباء
+2024/25,emploi_jeunes,0,2026/27,131,couche texte,مبادرة دعم تشغيل الشباب
+2024/25,fonds_tourisme_aviation,6454,2026/27,131,couche texte,دعم صندوق السياحة واالثار لبرنامج تحفيز الطيران
+2024/25,fonds_vehicules,0,2026/27,131,couche texte,دعم برامج صندوق تمويل المركبات
+2024/25,initiative_bassin_nil,499,2026/27,131,couche texte,مبادرة حوض النيل
+2024/25,lignes_non_rentables_rail,5200,2026/27,131,couche texte,دعم الخطوط غير االقتصادية سكك حديد
+2024/25,logement_social,9956,2026/27,131,couche texte,دعم اإلسكان اإلجتماعى دعم نقدى / دعم مرافق
+2024/25,medicaments_lait_infantile,3674,2026/27,131,couche texte,دعم االدوية والبان األطفال
+2024/25,privileges_rail_metro,737,2026/27,131,couche texte,دعم اإلمتيازات سكك حديد + مترو
+2024/25,production_militaire,1289,2026/27,131,couche texte,دعم االنتاج الحربى
+2024/25,produits_petroliers,155573,2026/27,131,couche texte,دعم المواد البترولية
+2024/25,promotion_exportations,17990,2026/27,131,couche texte,دعم تنشيط الصادرات
+2024/25,raccordement_gaz_menages,2893,2026/27,131,couche texte,برنامج توصيل الغاز الطبيعى للمنازل
+2024/25,soins_citoyens,15342,2026/27,131,couche texte,عالج مواطنى جمهورية مصر العربية
+2024/25,taxes_produits_petroliers,0,2026/27,131,couche texte,قيمة ما تتحملة الخزانة من ضرائب علي المنتجات البترولية
+2024/25,total_activites_eco,46615,2026/27,131,couche texte,إجمالى الدعم والمنح لألنشطة اإلقتصادية
+2024/25,total_chapitre4,645499,2026/27,131,couche texte,اإلجمالى
+2024/25,total_developpement,10442,2026/27,131,couche texte,إجمالى الدعم والمنح لمجاالت التنمية
+2024/25,total_dgm_salai,339290,2026/27,131,couche texte,إجمالى الدعم السلعى
+2024/25,total_services_sociaux,248009,2026/27,131,couche texte,إجمالى الدعم والمنح للخدمات االجتماعية
+2024/25,total_subventions,644355,2026/27,131,couche texte,جملة الدعم
+2024/25,transport_voyageurs,2459,2026/27,131,couche texte,دعم نقل الركاب

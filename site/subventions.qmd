@@ -1,0 +1,107 @@
+# Subventions, dons et prestations sociales {#sec-subventions}
+
+```{python}
+#| echo: false
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd()))
+import matplotlib.pyplot as plt
+from IPython.display import Markdown
+import series_eg as s
+
+fam = s.chapitre4_familles()
+```
+
+::: {.callout-note appearance="simple"}
+## Sources et datation
+
+Le budget de l'État égyptien regroupe dans son **chapitre 4** (الباب الرابع : « الدعم والمنح
+والمزايا الاجتماعية ») les subventions aux prix, les transferts aux caisses de retraite, les
+prestations d'assistance et diverses aides aux entreprises publiques. Le détail **réalisé**,
+poste par poste, n'est pas donné par les lois de règlement ; il est publié dans l'exposé
+financier (البيان المالي) qui accompagne chaque projet de budget, avec trois exercices de
+réalisé. Chaque exercice est pris ici dans la dernière édition qui le donne (éditions 2015/16 à
+2026/27) [@bayan2015; @bayan2016; @bayan2017; @bayan2018; @bayan2019; @bayan2020; @bayan2021;
+@bayan2022; @bayan2024; @bayan2026]. Millions ou milliards d'EGP courants, exercices de juillet à juin.
+:::
+
+## Vue d'ensemble
+
+Le chapitre 4 passe de 150 milliards d'EGP en 2011/12 à 645 milliards en 2024/25. Sa
+composition change profondément sur la période :
+
+- les **subventions aux produits pétroliers**, premier poste au début des années 2010
+  (126 milliards en 2013/14), tombent à 19 milliards en 2019/20 et 2020/21, puis remontent à
+  156-165 milliards en 2023/24-2024/25 ;
+- la **subvention à l'électricité**, qui atteint 29 milliards en 2015/16 et 2017/18, est nulle de
+  2019/20 à 2021/22 ;
+- les **denrées rationnées et le pain** (السلع التموينية) croissent de 30 à 165 milliards, avec un
+  seul repli (87 milliards en 2018/19, 80 en 2019/20) ;
+- les **contributions de l'État aux caisses de retraite** deviennent un poste majeur : 6 milliards
+  en 2011/12, 99 milliards en 2020/21, 143 milliards en 2024/25 ;
+- l'**assistance sociale** (pension de sécurité sociale, puis Takāful et Karāma : voir
+  [le chapitre suivant](takaful-karama.qmd)) passe de 2,5 à 43,6 milliards.
+
+Rapporté aux dépenses de l'État, le chapitre 4 pèse entre 16 % et 27 % selon les années
+(@sec-budget).
+
+<!-- TODO (documentaliste) : sourcer les ruptures (réforme des prix des carburants et de
+l'électricité à partir de 2014, mécanisme d'indexation des carburants, versements annuels du
+Trésor à l'Autorité nationale des assurances sociales prévus par la loi 148/2019) avant de les
+commenter ; dater chaque rupture par son texte. -->
+
+## Composition, 2011/12-2024/25
+
+```{python}
+#| label: fig-chapitre4
+#| fig-cap: "Subventions, dons et prestations sociales réalisés (chapitre 4 du budget de l'État), par famille de postes, 2011/12-2024/25 (milliards d'EGP courants)"
+couleurs = ["#8c510a", "#d8b365", "#f6e8c3", "#c7eae5", "#5ab4ac", "#01665e",
+            "#3288bd", "#99d594", "#bababa"]
+d = fam.drop(columns="Total")
+fig, ax = plt.subplots(figsize=(9, 5))
+bas = None
+for (col, c) in zip(d.columns, couleurs):
+    ax.bar(d.index, d[col], bottom=bas, label=col, color=c, width=0.75)
+    bas = d[col] if bas is None else bas + d[col]
+ax.set_ylabel("milliards d'EGP courants")
+ax.tick_params(axis="x", rotation=45)
+ax.legend(fontsize=8, loc="upper left", frameon=False)
+ax.spines[["top", "right"]].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+*Source* : ministère des Finances, البيان المالي, éditions 2015/16 à 2026/27, tableau
+« الدعم والمنح والمزايا الاجتماعية » (colonnes de réalisé). *Note de lecture* : en 2024/25, le
+chapitre 4 atteint 645 milliards d'EGP, dont 165 milliards pour les denrées rationnées et
+156 milliards pour les produits pétroliers. Les neuf familles regroupent les quelque soixante
+postes du tableau publié ; leur somme est égale au total publié, aux arrondis près (±3 millions).
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-chapitre4
+#| tbl-cap: "Chapitre 4 réalisé par famille de postes, 2011/12-2024/25 (milliards d'EGP courants)"
+t = fam.T.map(lambda x: s.fmt(x, 1))
+Markdown(t.to_markdown())
+```
+:::
+
+*Source* : comme la @fig-chapitre4.
+
+<!-- TODO (rédacteur) : montants en EGP constants (indice des prix de CAPMAS) une fois la série
+vérifiée. -->
+
+## Ce que le tableau ne dit pas
+
+- **Takāful et Karāma** ne forment pas une ligne propre : depuis l'édition 2021/22, la ligne
+  s'intitule « معاش الضمان الاجتماعى وتكافل وكرامة » et confond le programme avec l'ancienne
+  pension de sécurité sociale (la seule édition 2017/18 isole le programme : 1,7 milliard réalisé
+  en 2015/16). Le [chapitre suivant](takaful-karama.qmd) en donne la part propre par d'autres
+  sources.
+- **Les éditions se révisent** : une même année peut être ventilée différemment d'une édition à
+  l'autre (postes regroupés dans « autres postes », fonds déplacés entre le développement et les
+  activités économiques, 5,5 milliards de 2016/17 déplacés de la pension de sécurité sociale vers
+  les aides sociales). Les totaux restent identiques. On retient toujours l'édition la plus
+  récente.
+- **Les totaux concordent** avec les lois de règlement (@sec-budget) pour chaque exercice
+  disponible des deux côtés (2014/15-2024/25), à l'arrondi du million près.

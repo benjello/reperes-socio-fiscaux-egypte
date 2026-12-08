@@ -1,0 +1,39 @@
+project:
+  type: book
+  output-dir: _site
+
+book:
+  title: "Repères socio-fiscaux de l'Égypte"
+  chapters:
+    - index.qmd
+    - budget.qmd
+    - subventions.qmd
+    - takaful-karama.qmd
+    - textes.qmd
+  appendices:
+    - comment-constitue.qmd
+
+bibliography: references.json
+csl: precis.csl
+
+format:
+  html:
+    theme: [cosmo, legendes.scss]
+    toc: true
+    toc-depth: 3
+    fig-cap-location: top
+    tbl-cap-location: top
+
+lang: fr
+
+crossref:
+  fig-title: "Figure"
+  tbl-title: "Tableau"
+  fig-prefix: "figure"
+  tbl-prefix: "tableau"
+  sec-prefix: "chapitre"
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false

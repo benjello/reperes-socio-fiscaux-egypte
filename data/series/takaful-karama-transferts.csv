@@ -1,0 +1,11 @@
+annee,periode,mof_egp_annee,ibrd_usd_annee,cumul_mof_egp,cumul_ibrd_usd,statut,source,page,note
+2014/15,2015-03-01/2015-06-30,147853270,0,147853270,0,lu,bm-sssnp-audit-2014-15-en.pdf,6,dépenses « cash transfer » ; colonne IBRD vide
+2015/16,2015-07-01/2016-06-30,149146730,106428300,297000000,106428300,lu,bm-sssnp-audit-2015-16-en.pdf,5,MOF lu en couche OCR (149 146 730) et contrôlé : 147 853 270 + 149 146 730 = 297 000 000 (cumul relu dans l'état 2016/17)
+2016/17,2016-07-01/2017-06-30,3804812084,191067831,4101812084,297496131,lu,bm-sssnp-audit-2016-17-en.pdf,8,cumuls = antérieur + année (297 000 000 + 3 804 812 084 ; 106 428 300 + 191 067 831)
+2017/18,2017-07-01/2018-06-30,10098071935,32486217,14199884019,329982348,lu,bm-sssnp-audit-2017-18-en.pdf,6,image (page miroir) ; cumuls exacts
+2018/19,2018-07-01/2019-06-30,11719670004,-52677,25919554023,329929671,deduit,bm-sssnp-audit-2019-20-en.pdf,11,pas d'état audité 2018/19 publié : différence des cumuls (juin 2019 lu dans l'état 2019/20 ; juin 2018 dans l'état 2017/18)
+2019/20,2019-07-01/2020-06-30,8970955800,324956821,34890509823,654886492,lu,bm-sssnp-audit-2019-20-en.pdf,11,image (pivotée) ; cumuls exacts
+2020/21,2020-07-01/2021-06-30,16113863963,26224351,51004373786,681110843,lu,bm-sssnp-audit-2020-21-en.pdf,11,couche OCR ; cumuls exacts
+2021/22,2021-07-01/2022-06-30,17076338445,-169676,68080712231,680941167,lu,bm-sssnp-audit-2021-22-en.pdf,11,couche OCR ; cumuls exacts
+2022/23,2022-07-01/2023-06-30,21530898310,129805316,89611610541,810746483,lu,bm-sssnp-audit-2022-23-en.pdf,9,image (pivotée) ; cumuls exacts
+2023/24,2023-07-01/2024-01-31,25653800000,22983290,115265410541,833729773,lu,bm-sssnp-audit-2023-24-en.pdf,9,sept mois seulement (photographie) ; cumuls exacts

@@ -1,0 +1,39 @@
+# Impôts et cotisations : les textes de référence {#sec-textes}
+
+::: {.callout-warning appearance="simple"}
+## Chapitre en préparation
+
+Les barèmes de l'impôt sur le revenu, de la TVA et des cotisations sociales ne sont pas encore
+publiés ici : seules des traductions ou des reproductions non officielles en sont disponibles à ce jour.
+Ils le seront une fois rapprochés du texte paru à la *Gazette officielle*.
+:::
+
+## Les textes en vigueur
+
+| Domaine | Texte fondateur | Modifications repérées |
+|:----------|:--------------------|:----------|
+| Impôt sur le revenu | Loi n° 91 de 2005 et son règlement (décret n° 991 de 2005) [@loi91-2005] | loi n° 7 de 2024 ; loi n° 151 de 2026 [@loi151-2026] |
+| Taxe sur la valeur ajoutée | Loi n° 67 de 2016 [@loi67-2016] | – |
+| Procédures fiscales | Loi n° 206 de 2020 sur les procédures fiscales unifiées [@loi206-2020] | amendements 2025-2026 |
+| Assurances sociales et pensions | Loi n° 148 de 2019 (*Gazette* n° 33 bis (أ) du 19 août 2019) [@loi148-2019] | loi n° 8 de 2024 |
+| Sécurité sociale (assistance) | Loi n° 12 de 2025 [@loi12-2025] | voir @sec-takaful |
+
+: Textes de référence de la fiscalité et de la protection sociale égyptiennes {#tbl-textes}
+
+La loi n° 151 de 2026, entrée en vigueur le lendemain de sa publication (signée le 28 juillet
+2026), ne modifie pas le barème de l'impôt sur le revenu des personnes physiques (art. 8 de la loi
+de 2005). Elle porte notamment sur les cessions immobilières (2,5 %, art. 43), les plus-values sur
+titres non cotés, l'imposition des dividendes (10 %, 5 % pour les sociétés cotées), la
+sous-capitalisation et la déduction de la contribution de solidarité à l'assurance maladie
+universelle (texte lu sur une reproduction).
+
+<!-- TODO (juriste) : barème de l'art. 8 de la loi 91/2005 dans chaque rédaction (lois de 2005,
+2020, 2023, 7/2024) lue à la Gazette ; taux et seuils de la TVA ; taux de cotisation et plafonds
+de la loi 148/2019 et leur revalorisation annuelle ; lois 7/2024 et 8/2024 à lire (pages
+manshurat.org repérées, téléchargement refusé au script). -->
+
+## Le budget comme source
+
+Les recettes fiscales réalisées figurent, en total, dans les lois de règlement (@sec-budget) :
+2 202 milliards d'EGP d'impôts en 2024/25, soit 83 % des recettes de l'État. Leur ventilation
+par impôt (revenu, TVA, droits de douane…) reste à reprendre des comptes définitifs.

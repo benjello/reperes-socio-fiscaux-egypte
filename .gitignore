@@ -1,0 +1,9 @@
+corpus/
+*.pdf
+*.xls*
+.venv/
+site/_site/
+site/.quarto/
+.quarto/
+site/figures/
+__pycache__/

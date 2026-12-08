@@ -1,0 +1,28 @@
+{
+ "#resultats": {
+  "budget.qmd": "9e4d8d9aff2eeb4d168b49522eea47d8c1c3fc3b",
+  "subventions.qmd": "fce542a14cdec2e095d17e9ff5d3c060d27dd136",
+  "takaful-karama.qmd": "d80e1cb576ae282330d54cabbae15a98e2f622d1"
+ },
+ "budget.qmd": {
+  "data/series/budget-realise.csv": "537692e86c156d07b4ce8f77b205a0f0e8c1ba6f",
+  "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
+  "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
+  "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
+  "site/series_eg.py": "314a1002ca313662e157b6e82eacc75e2f0013da"
+ },
+ "subventions.qmd": {
+  "data/series/budget-realise.csv": "537692e86c156d07b4ce8f77b205a0f0e8c1ba6f",
+  "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
+  "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
+  "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
+  "site/series_eg.py": "314a1002ca313662e157b6e82eacc75e2f0013da"
+ },
+ "takaful-karama.qmd": {
+  "data/series/budget-realise.csv": "537692e86c156d07b4ce8f77b205a0f0e8c1ba6f",
+  "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
+  "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
+  "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
+  "site/series_eg.py": "314a1002ca313662e157b6e82eacc75e2f0013da"
+ }
+}

@@ -1,0 +1,36 @@
+# Repères socio-fiscaux de l'Égypte {.unnumbered}
+
+::: {.callout-important appearance="simple"}
+## Ébauche
+
+Première version, publiée en décembre 2026. Elle rassemble ce qui est déjà établi sur pièces —
+le budget de l'État réalisé, ses subventions et prestations sociales, le programme Takāful et
+Karāma — et signale ce qui reste à reconstituer. Les autres dispositifs suivront.
+:::
+
+Ces repères rassemblent, pour chaque dispositif, son **histoire**, les **textes** qui le
+régissent — chacun rattaché à sa source à la *Gazette officielle* (الجريدة الرسمية) ou aux
+*Faits égyptiens* (الوقائع المصرية) —, et les **chiffres** quand des séries existent. Ils suivent
+la méthode des [repères socio-fiscaux de la Tunisie](https://benjello.github.io/reperes-socio-fiscaux-tunisie/).
+
+## Ce que couvrent ces repères
+
+- **[Le budget de l'État réalisé](budget.qmd)** : recettes et dépenses par grand chapitre, de
+  2015/16 à 2024/25, d'après les lois de règlement.
+- **[Subventions, dons et prestations sociales](subventions.qmd)** : le « chapitre 4 » du budget,
+  poste par poste, de 2011/12 à 2024/25 — carburants, électricité, pain et denrées rationnées,
+  caisses de retraite, assistance.
+- **[Les transferts monétaires : Takāful et Karāma](takaful-karama.qmd)** : textes, montants,
+  crédits et versements réalisés depuis 2015.
+- **[Impôts et cotisations : les textes de référence](textes.qmd)** : état des textes, barèmes
+  en préparation.
+
+## Périmètre {.unnumbered}
+
+Le volume traite l'**État central** (budget de l'État : appareil administratif, administration
+locale, organismes de service). Il ne couvre pas encore les organismes économiques publics, ni les
+comptes de l'Autorité nationale des assurances sociales, ni les comptes nationaux.
+
+## En savoir plus {.unnumbered}
+
+- [Comment ces repères sont constitués](comment-constitue.qmd)
