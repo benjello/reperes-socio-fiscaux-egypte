@@ -1,38 +1,38 @@
 project:
   type: book
   output-dir: _site
-
 book:
-  title: "Repères socio-fiscaux de l'Égypte"
+  title: Repères socio-fiscaux de l'Égypte
   chapters:
-    - index.qmd
-    - budget.qmd
-    - subventions.qmd
-    - takaful-karama.qmd
-    - textes.qmd
+  - index.qmd
+  - budget.qmd
+  - subventions.qmd
+  - takaful-karama.qmd
+  - textes.qmd
   appendices:
-    - comment-constitue.qmd
-
+  - comment-constitue.qmd
+  - _glossaire.qmd
 bibliography: references.json
 csl: precis.csl
-
 format:
   html:
-    theme: [cosmo, legendes.scss]
+    theme:
+    - cosmo
+    - legendes.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    - _socle_infobulles.html
     toc: true
     toc-depth: 3
     fig-cap-location: top
     tbl-cap-location: top
-
 lang: fr
-
 crossref:
-  fig-title: "Figure"
-  tbl-title: "Tableau"
-  fig-prefix: "figure"
-  tbl-prefix: "tableau"
-  sec-prefix: "chapitre"
-
+  fig-title: Figure
+  tbl-title: Tableau
+  fig-prefix: figure
+  tbl-prefix: tableau
+  sec-prefix: chapitre
 execute:
   freeze: auto
   echo: false

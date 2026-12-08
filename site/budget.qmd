@@ -17,9 +17,9 @@ def tableau(t, dec=1):
 ::: {.callout-note appearance="simple"}
 ## Sources et datation
 
-Chiffres **réalisés** (« ختامي »), lus dans les lois de règlement du compte définitif du budget
+Chiffres **réalisés** (« ختامي »), lus dans les lois de règlement du [compte définitif](#g-compte-definitif) du budget
 de l'État publiées à la *Gazette officielle* (الجريدة الرسمية), tableau 1 « الصورة الإجمالية » ou
-articles 1 à 4. L'exercice budgétaire court du 1^er^ juillet au 30 juin : « 2024/25 » désigne
+articles 1 à 4. L'[exercice budgétaire](#g-exercice-budgetaire) court du 1^er^ juillet au 30 juin : « 2024/25 » désigne
 l'exercice clos le 30 juin 2025. Montants en livres égyptiennes (EGP) courantes.
 :::
 
@@ -34,13 +34,10 @@ constats structurent la décennie :
 - **les impôts portent les recettes** : entre 70 % et 83 % des recettes selon les années, sauf
   en 2023/24, où les « autres recettes » atteignent 903 milliards et ramènent la part des impôts
   à 64 % ;
-- **le chapitre des subventions, dons et prestations sociales** (le « chapitre 4 », objet du
+- **le chapitre des subventions, dons et prestations sociales** (le « [chapitre 4](#g-chapitre-4) », objet du
   [chapitre suivant](subventions.qmd)) recule de 25-27 % des dépenses (2015/16-2017/18) à 16-21 %
   ensuite, alors que son montant triple.
 
-<!-- TODO (rédacteur) : exprimer les montants en EGP constants (indice des prix à la
-consommation de CAPMAS, dernier indice publié) et en part du PIB (comptes nationaux du ministère
-de la Planification), une fois ces séries vérifiées. -->
 
 ## Recettes et dépenses, 2015/16-2024/25
 
@@ -63,6 +60,58 @@ Les dépenses ici retenues sont celles des six premiers chapitres (« الاست
 acquisition d'actifs financiers — chapitre 7 — et remboursement des emprunts — chapitre 8). Les
 recettes excluent les produits des prêts et des cessions d'actifs. L'écart entre les deux n'est
 donc pas le besoin de financement publié par les lois de règlement, qui inclut ces opérations.
+
+## En livres constantes de 2024/25
+
+Les prix urbains ont été multipliés par 4,1 entre 2015/16 et 2024/25 (indice des prix à la
+consommation de CAPMAS, moyenne d'exercice). Une fois les montants exprimés en livres de
+2024/25, la croissance des finances publiques est bien plus modeste : les dépenses augmentent
+de 17 % en dix ans (de 3 328 à 3 905 milliards) et les recettes de 32 % (de 2 000 à
+2 644 milliards). Les intérêts doublent presque (de 992 à 1 919 milliards), les impôts
+progressent de 54 %, tandis que la masse salariale recule d'un tiers (de 870 à 588 milliards) et
+le chapitre 4 d'un cinquième (de 818 à 645 milliards).
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-budget-constants
+#| tbl-cap: "Budget de l'État réalisé, par chapitre, 2015/16-2024/25 (milliards d'EGP de 2024/25, valeurs calculées)"
+tableau(s.en_constants(s.budget()), 0)
+```
+:::
+
+*Source* : @tbl-budget, déflaté par l'indice des prix à la consommation urbain de CAPMAS en
+moyenne d'exercice (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07;
+@capmas-ipc-2025-12]. **Valeurs calculées** : montant courant × indice 2024/25 / indice de
+l'exercice ; elles ne figurent dans aucune publication. *Note de lecture* : les dépenses de
+2015/16 (818 milliards d'EGP courants) valent 3 328 milliards d'EGP de 2024/25.
+
+## En part du PIB
+
+Rapportées au produit intérieur brut, les dépenses de l'État reculent de 30 % du PIB en 2015/16
+à 21,5 % en 2022/23 et s'y maintiennent jusqu'en 2024/25 ; les recettes passent de 18 % à 15 %,
+avec un pic à 18,3 % en 2023/24 dû aux « autres recettes » (6,5 % du PIB). Le repli des dépenses
+vient de la masse salariale (de 7,9 % à 3,2 % du PIB) et du chapitre 4 (de 7,4 % à 3,6 %). Les
+intérêts, entre 7,5 % et 9,5 % du PIB jusqu'en 2022/23, atteignent 9,8 % en 2023/24 et 10,6 % en
+2024/25 ; les impôts restent entre 11,7 % et 13,5 %.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-budget-pib
+#| tbl-cap: "Budget de l'État réalisé, par chapitre, 2015/16-2024/25 (% du PIB, valeurs calculées)"
+tableau(s.en_part_du_pib(s.budget()).dropna(axis=1, how="all"))
+```
+:::
+
+*Source* : @tbl-budget, rapporté au PIB aux prix du marché publié par CAPMAS d'après le
+ministère de la Planification (annuaire statistique 2024, tableau 17-2) [@capmas-annuaire-2024] ;
+pour 2023/24 et 2024/25, PIB préliminaire des notes trimestrielles du ministère de la
+Planification (tableau 3) [@mped-pib-2023-24; @mped-pib-2024-25].
+**Valeurs calculées** : montant / PIB de l'exercice. Le PIB de 2022/23 à 2024/25 est en base
+2021/22, les autres en base 2016/17 ; l'annuaire de 2024 révise le PIB de 2016/17 à 2019/20 par rapport à
+celui de 2021 (d'environ 5 %), sans révision des exercices antérieurs : le passage de 2015/16 à
+2016/17 est donc à lire avec prudence. Les PIB de 2023/24 et 2024/25 sont préliminaires et
+pourront être révisés. *Note de lecture* : en 2024/25, les dépenses de l'État représentent
+21,5 % du PIB.
 
 ## La structure des dépenses
 

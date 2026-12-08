@@ -1,0 +1,85 @@
+# Glossaire du dépôt (français). Validé et rendu par socle.glossaire (socle-rendre).
+# Chaque entrée : id (slug -> ancre #g-<id>), acronyme, statut, references, voir_aussi,
+# fr{terme, definition, synonymes}. Définitions reprises des pages, avec leurs sources.
+
+entries:
+  - id: exercice-budgetaire
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [compte-definitif]
+    fr:
+      terme: Exercice budgétaire
+      definition: >
+        Période couverte par le budget de l'État égyptien : du 1er juillet au 30 juin. « 2024/25 »
+        désigne l'exercice ouvert le 1er juillet 2024 et clos le 30 juin 2025.
+      synonymes: [année budgétaire, السنة المالية]
+
+  - id: compte-definitif
+    acronyme: null
+    statut: valide
+    references: [cd2016-17, loi12-2021, loi16-2025]
+    voir_aussi: [exercice-budgetaire, expose-financier]
+    fr:
+      terme: Compte définitif (loi de règlement)
+      definition: >
+        Budget réalisé d'un exercice (« ختامي »), arrêté par une loi publiée à la Gazette (الجريدة
+        الرسمية). Ses articles 1 à 4 et son tableau d'ensemble (« الصورة الإجمالية ») donnent les
+        recettes et les dépenses effectives par grandes masses et par chapitre.
+      synonymes: [الحساب الختامي, loi du compte définitif]
+
+  - id: expose-financier
+    acronyme: null
+    statut: valide
+    references: [bayan2024, bayan2026]
+    voir_aussi: [compte-definitif, chapitre-4]
+    fr:
+      terme: Exposé financier (البيان المالي)
+      definition: >
+        Document du ministère des Finances joint à chaque projet de budget. Il donne le détail des
+        postes, dont ceux du chapitre 4, avec trois exercices de réalisé, et les montants des
+        prestations sociales (section « مخصصات الأمان الاجتماعي »).
+      synonymes: [البيان المالي, bayan]
+
+  - id: chapitre-4
+    acronyme: null
+    statut: valide
+    references: [bayan2026]
+    voir_aussi: [expose-financier, takaful-karama]
+    fr:
+      terme: Chapitre 4 du budget
+      definition: >
+        Chapitre des dépenses de l'État égyptien consacré aux subventions, dons et prestations
+        sociales (الباب الرابع : « الدعم والمنح والمزايا الاجتماعية ») : denrées rationnées,
+        produits pétroliers, électricité, contributions de l'État aux caisses de retraite, pension de sécurité
+        sociale et programme Takāful et Karāma, entre autres.
+      synonymes: [الباب الرابع, subventions, dons et prestations sociales]
+
+  - id: takaful-karama
+    acronyme: null
+    statut: valide
+    references: [dec540-2015, loi12-2025]
+    voir_aussi: [pension-securite-sociale, chapitre-4]
+    fr:
+      terme: Takāful et Karāma
+      definition: >
+        Programme de transferts monétaires créé par la décision n° 540 de 2015 et inscrit dans la
+        loi n° 12 de 2025 sur la sécurité sociale. Takāful (« solidarité ») est un transfert
+        mensuel aux ménages pauvres ayant des enfants, subordonné par la loi de 2025 à des
+        conditions de scolarité et de santé ; Karāma (« dignité ») est une allocation individuelle,
+        sans condition de comportement, aux personnes âgées de 65 ans et plus, aux personnes
+        handicapées et à d'autres catégories vulnérables.
+      synonymes: [تكافل وكرامة, Takaful, Karama]
+
+  - id: pension-securite-sociale
+    acronyme: null
+    statut: valide
+    references: [loi12-2025]
+    voir_aussi: [takaful-karama]
+    fr:
+      terme: Pension de sécurité sociale (ḍamān)
+      definition: >
+        Pension d'assistance (معاش الضمان الاجتماعي) servie aux ménages pauvres, en dernier lieu
+        sous la loi n° 137 de 2010. Le programme Takāful et Karāma la remplace progressivement ; la
+        loi n° 12 de 2025 abroge la loi de 2010 et fond les deux dispositifs.
+      synonymes: [معاش الضمان الاجتماعي, ḍamān, aide de sécurité sociale]

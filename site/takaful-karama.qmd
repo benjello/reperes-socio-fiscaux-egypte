@@ -27,11 +27,11 @@ EGP courantes par mois.
 
 ## Vue d'ensemble
 
-**Takāful** (« solidarité ») est un transfert monétaire mensuel aux ménages pauvres ayant des
+**[Takāful](#g-takaful-karama)** (« solidarité ») est un transfert monétaire mensuel aux ménages pauvres ayant des
 enfants, que la loi de 2025 subordonne à des conditions de scolarité et de santé ; **Karāma** (« dignité ») est une
 allocation individuelle, sans condition de comportement, aux personnes âgées de 65 ans et plus,
 aux personnes handicapées et à d'autres catégories vulnérables. Lancé en 2015, le programme
-remplace progressivement la pension de sécurité sociale (معاش الضمان الاجتماعي), servie en dernier
+remplace progressivement la [pension de sécurité sociale](#g-pension-securite-sociale) (معاش الضمان الاجتماعي), servie en dernier
 lieu sous la loi n° 137 de 2010, que la loi n° 12 de 2025 abroge et fond avec lui.
 
 | Date | Texte | Nature | Ce qui change |
@@ -69,13 +69,13 @@ Sur la décennie, les versements du ministère de la Solidarité au titre du pro
 </div>
 ```
 
-*Sources* : 2015 : décision n° 540 de 2015, d'après le texte reproduit en ligne et l'étude de
-l'Arab Reform Initiative [@ari2025] (montants à confirmer sur la *Gazette*) ; 2022/23 à 2024/25 :
+*Sources* : 2015 : décision n° 540 de 2015, art. 1 (*Gazette* n° 10 مكرر (د) du 11 mars 2015,
+fac-similé) [@dec540-2015] ; 2022/23 à 2024/25 :
 البيان المالي [@bayan2022; @bayan2023; @bayan2024]. Le supplément par élève vaut pour trois
 enfants au plus (2015, 2022/23) ; Karāma est versé à trois personnes au plus par ménage.
 
-<!-- TODO (juriste) : lire la décision 540/2015 à la الوقائع المصرية (n° 10 bis (د) du
-11/3/2015) et les décisions de revalorisation 2016-2024 ; aucune n'est encore lue au journal. -->
+<!-- TODO (juriste) : décisions de revalorisation 2016-2024, aucune lue au journal ; la
+modification d'août 2023 (Takāful 406,25, Karāma 562,50 EGP) n'est qu'annoncée par la presse. -->
 
 Depuis avril 2025, le barème est décomposé en éléments qui se cumulent par ménage (exposé
 financier 2025/26, repris en 2026/27 [@bayan2025; @bayan2026]) :

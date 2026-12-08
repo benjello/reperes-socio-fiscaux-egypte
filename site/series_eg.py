@@ -135,3 +135,61 @@ def transferts_bm() -> "pd.DataFrame":
                  + d["statut"].map({"deduit": " (déduit des cumuls)", "lu": ""}))
     out.index.name = "exercice"
     return out
+
+
+# --- Prix : IPC urbain de CAPMAS en moyenne d'exercice -----------------------------------------
+BASE_CONSTANTS = "2024/25"
+
+
+def ipc() -> pd.DataFrame:
+    """IPC urbain (CAPMAS), moyenne d'exercice, rebasé BASE_CONSTANTS = 100.
+
+    Indices publiés (base 2018/19 = 100) de 2015/16 à 2024/25. Avant 2015/16, CAPMAS ne publie
+    que le taux d'inflation d'exercice dans la base actuelle : l'indice est rétropolé en chaînant
+    ces taux (I[n-1] = I[n] / (1 + taux[n]/100)) ; colonne `chaine` = True. Contrôle : sur
+    2015/16-2024/25, le chaînage des taux publiés reproduit les indices publiés à 0,15 point près.
+    """
+    d = pd.read_csv(DATA / "ipc-urbain-exercice.csv").set_index("exercice")
+    idx = d["indice_2018_19"].copy()
+    chaine = idx.isna()
+    ex = list(d.index)
+    for i in range(len(ex) - 1, 0, -1):  # du plus récent au plus ancien
+        if pd.isna(idx[ex[i - 1]]):
+            idx[ex[i - 1]] = idx[ex[i]] / (1 + d.loc[ex[i], "taux_pct"] / 100)
+    publie = d["indice_2018_19"].dropna()
+    for a, b in zip(publie.index[:-1], publie.index[1:]):
+        assert abs(publie[a] * (1 + d.loc[b, "taux_pct"] / 100) - publie[b]) <= 0.15, (a, b)
+    return pd.DataFrame({"indice": idx / idx[BASE_CONSTANTS] * 100, "chaine": chaine})
+
+
+def en_constants(t: pd.DataFrame, axe: str = "columns") -> pd.DataFrame:
+    """Convertit des montants courants en EGP de BASE_CONSTANTS (valeurs calculées).
+
+    `axe` désigne où se trouvent les exercices : "columns" ou "index"."""
+    i = ipc()["indice"]
+    if axe == "columns":
+        return t * 100 / i.reindex(t.columns).values
+    return t.mul(100 / i.reindex(t.index).values, axis=0)
+
+
+def exercices_chaines() -> list[str]:
+    p = ipc()
+    return list(p.index[p["chaine"]])
+
+
+# --- PIB aux prix du marché (CAPMAS, annuaire statistique, d'après le ministère de la Planification)
+def pib() -> pd.Series:
+    """PIB aux prix du marché, milliards d'EGP courants, par exercice (2011/12-2024/25).
+
+    Valeurs lues : annuaire 2024, tableau 17-2 (2012/13-2022/23) ; annuaire 2021, tableau 18-2
+    (2011/12) ; notes PIB T4 du ministère de la Planification, tableau 3 (2023/24 : 13 903,
+    préliminaire ; 2024/25 : 18 136,3, préliminaire). 2022/23-2024/25 en base 2021/22, les autres
+    en base 2016/17.
+    """
+    return pd.read_csv(DATA / "pib-prix-marche.csv").set_index("exercice")["pib_md_egp"]
+
+
+def en_part_du_pib(t: pd.DataFrame) -> pd.DataFrame:
+    """Montants en milliards d'EGP (exercices en colonnes) → % du PIB (valeurs calculées).
+    Les exercices sans PIB publié restent vides."""
+    return t * 100 / pib().reindex(t.columns).values
