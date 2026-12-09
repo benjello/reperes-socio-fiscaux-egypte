@@ -1,36 +1,37 @@
-# Repères socio-fiscaux de l'Égypte {.unnumbered}
+# Egypt Tax-Benefit Guide {.unnumbered}
 
 ::: {.callout-important appearance="simple"}
-## Ébauche
+## Draft
 
-Première version, publiée en décembre 2026. Elle rassemble ce qui est déjà établi sur pièces —
-le budget de l'État réalisé, ses subventions et prestations sociales, le programme Takāful et
-Karāma — et signale ce qui reste à reconstituer. Les autres dispositifs suivront.
+First version, published in December 2026. It brings together what is already established from
+the documents — the actual State budget, its subsidies and social benefits, the Takāful and
+Karāma programme — and flags what remains to be reconstructed. The other schemes will follow.
 :::
 
-Ces repères rassemblent, pour chaque dispositif, son **histoire**, les **textes** qui le
-régissent — chacun rattaché à sa source à la *Gazette officielle* (الجريدة الرسمية) ou aux
-*Faits égyptiens* (الوقائع المصرية) —, et les **chiffres** quand des séries existent. Ils suivent
-la méthode des [repères socio-fiscaux de la Tunisie](https://benjello.github.io/reperes-socio-fiscaux-tunisie/).
+This guide sets out, for each scheme, its **history**, the **laws** that govern it — each tied to
+its publication in the *Official Gazette* (الجريدة الرسمية) or in the *Waqā'i' Miṣriyya*
+(الوقائع المصرية) —, and the **figures** where series exist. It follows the method of the
+[tax-benefit benchmarks of Tunisia](https://benjello.github.io/reperes-socio-fiscaux-tunisie/)
+(in French).
 
-## Ce que couvrent ces repères
+## What this guide covers
 
-- **[Le budget de l'État réalisé](budget.qmd)** : recettes et dépenses par grand chapitre, de
-  2015/16 à 2024/25, d'après les lois de règlement.
-- **[Subventions, dons et prestations sociales](subventions.qmd)** : le « chapitre 4 » du budget,
-  poste par poste, de 2011/12 à 2024/25 — carburants, électricité, pain et denrées rationnées,
-  caisses de retraite, assistance.
-- **[Les transferts monétaires : Takāful et Karāma](takaful-karama.qmd)** : textes, montants,
-  crédits et versements réalisés depuis 2015.
-- **[Impôts et cotisations : les textes de référence](textes.qmd)** : état des textes, barèmes
-  en préparation.
+- **[The actual State budget](budget.qmd)**: revenue and expenditure by main chapter, from
+  2015/16 to 2024/25, according to the final account laws.
+- **[Subsidies, grants and social benefits](subventions.qmd)**: "Chapter 4" of the budget, item
+  by item, from 2011/12 to 2024/25 — fuels, electricity, bread and ration goods, pension funds,
+  assistance.
+- **[Cash transfers: Takāful and Karāma](takaful-karama.qmd)**: laws, amounts, appropriations and
+  actual payments since 2015.
+- **[Taxes and contributions: the reference laws](textes.qmd)**: state of the laws, schedules in
+  preparation.
 
-## Périmètre {.unnumbered}
+## Scope {.unnumbered}
 
-Le volume traite l'**État central** (budget de l'État : appareil administratif, administration
-locale, organismes de service). Il ne couvre pas encore les organismes économiques publics, ni les
-comptes de l'Autorité nationale des assurances sociales, ni les comptes nationaux.
+This volume covers the **central government** (State budget: administrative apparatus, local
+administration, public service authorities). It does not yet cover public economic authorities,
+the accounts of the National Organization for Social Insurance, or the national accounts.
 
-## En savoir plus {.unnumbered}
+## Further reading {.unnumbered}
 
-- [Comment ces repères sont constitués](comment-constitue.qmd)
+- [How this guide is compiled](comment-constitue.qmd)

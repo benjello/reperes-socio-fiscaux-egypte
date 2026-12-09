@@ -1,6 +1,6 @@
-# Glossaire du dépôt (français). Validé et rendu par socle.glossaire (socle-rendre).
+# Glossaire du dépôt (bloc en: pour le site anglais, fr: gardé pour mémoire). Validé et rendu par socle.glossaire (socle-rendre).
 # Chaque entrée : id (slug -> ancre #g-<id>), acronyme, statut, references, voir_aussi,
-# fr{terme, definition, synonymes}. Définitions reprises des pages, avec leurs sources.
+# fr{…} et en{terme, definition, synonymes} ; rendu avec --lang en. Définitions reprises des pages, avec leurs sources.
 
 entries:
   - id: exercice-budgetaire
@@ -14,6 +14,12 @@ entries:
         Période couverte par le budget de l'État égyptien : du 1er juillet au 30 juin. « 2024/25 »
         désigne l'exercice ouvert le 1er juillet 2024 et clos le 30 juin 2025.
       synonymes: [année budgétaire, السنة المالية]
+    en:
+      terme: Fiscal year
+      definition: >
+        Period covered by the Egyptian State budget: from 1 July to 30 June. "2024/25" denotes the
+        fiscal year opened on 1 July 2024 and closed on 30 June 2025.
+      synonymes: [budget year, السنة المالية]
 
   - id: compte-definitif
     acronyme: null
@@ -27,6 +33,13 @@ entries:
         الرسمية). Ses articles 1 à 4 et son tableau d'ensemble (« الصورة الإجمالية ») donnent les
         recettes et les dépenses effectives par grandes masses et par chapitre.
       synonymes: [الحساب الختامي, loi du compte définitif]
+    en:
+      terme: Final account (final account law)
+      definition: >
+        Actual budget of a fiscal year ("ختامي"), approved by a law published in the Gazette
+        (الجريدة الرسمية). Its articles 1 to 4 and its overall table ("الصورة الإجمالية") give actual
+        revenue and expenditure by main aggregate and by chapter.
+      synonymes: [الحساب الختامي, final account law]
 
   - id: expose-financier
     acronyme: null
@@ -39,6 +52,13 @@ entries:
         Document du ministère des Finances joint à chaque projet de budget. Il donne le détail des
         postes, dont ceux du chapitre 4, avec trois exercices de réalisé, et les montants des
         prestations sociales (section « مخصصات الأمان الاجتماعي »).
+      synonymes: [البيان المالي, bayan]
+    en:
+      terme: Financial statement (البيان المالي)
+      definition: >
+        Ministry of Finance document attached to each draft budget. It gives the detail of items,
+        including those of Chapter 4, with three years of actuals, and the amounts of social
+        benefits (section "مخصصات الأمان الاجتماعي").
       synonymes: [البيان المالي, bayan]
 
   - id: chapitre-4
@@ -54,6 +74,14 @@ entries:
         produits pétroliers, électricité, contributions de l'État aux caisses de retraite, pension de sécurité
         sociale et programme Takāful et Karāma, entre autres.
       synonymes: [الباب الرابع, subventions, dons et prestations sociales]
+    en:
+      terme: Chapter 4 of the budget
+      definition: >
+        Chapter of Egyptian State expenditure devoted to subsidies, grants and social benefits
+        (الباب الرابع: "الدعم والمنح والمزايا الاجتماعية"): ration goods, petroleum products,
+        electricity, State contributions to pension funds, the social security pension and the
+        Takāful and Karāma programme, among others.
+      synonymes: [الباب الرابع, subsidies, grants and social benefits]
 
   - id: takaful-karama
     acronyme: null
@@ -70,6 +98,15 @@ entries:
         sans condition de comportement, aux personnes âgées de 65 ans et plus, aux personnes
         handicapées et à d'autres catégories vulnérables.
       synonymes: [تكافل وكرامة, Takaful, Karama]
+    en:
+      terme: Takāful and Karāma
+      definition: >
+        Cash transfer programme created by decision No. 540 of 2015 and written into Law No. 12 of
+        2025 on social security. Takāful ("solidarity") is a monthly transfer to poor households
+        with children, made conditional by the 2025 law on schooling and health requirements;
+        Karāma ("dignity") is an individual allowance, without behavioural conditions, for persons
+        aged 65 and over, persons with disabilities and other vulnerable categories.
+      synonymes: [تكافل وكرامة, Takaful, Karama]
 
   - id: pension-securite-sociale
     acronyme: null
@@ -83,3 +120,10 @@ entries:
         sous la loi n° 137 de 2010. Le programme Takāful et Karāma la remplace progressivement ; la
         loi n° 12 de 2025 abroge la loi de 2010 et fond les deux dispositifs.
       synonymes: [معاش الضمان الاجتماعي, ḍamān, aide de sécurité sociale]
+    en:
+      terme: Social security pension (ḍamān)
+      definition: >
+        Assistance pension (معاش الضمان الاجتماعي) paid to poor households, last under Law No. 137
+        of 2010. The Takāful and Karāma programme gradually replaces it; Law No. 12 of 2025
+        repeals the 2010 law and merges the two schemes.
+      synonymes: [معاش الضمان الاجتماعي, ḍamān, social security aid]

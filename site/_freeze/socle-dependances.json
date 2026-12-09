@@ -1,8 +1,8 @@
 {
  "#resultats": {
-  "budget.qmd": "ede8ec7b4743448d488ff16faeaa70d98a20b26c",
-  "subventions.qmd": "ea40199191d270ef90a3468441d89ace9e81692a",
-  "takaful-karama.qmd": "d4e7c675e6d6ed849843d2c3dc3f9050054dba07"
+  "budget.qmd": "03868bcc8abf7005d3948487a228d4f89b3b7fb1",
+  "subventions.qmd": "adc788ec4c6d93c68f6a88f359814a43632dc470",
+  "takaful-karama.qmd": "8135afa6e35362b9f4b678ac065fc1bc504436d4"
  },
  "budget.qmd": {
   "data/series/budget-realise.csv": "537692e86c156d07b4ce8f77b205a0f0e8c1ba6f",
@@ -11,7 +11,7 @@
   "data/series/pib-prix-marche.csv": "283b385b3db105151bb94f03f24e75e60c65d5b6",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "fb5dee9aad3a317c92c93debea6e01b9c3080a5c"
+  "site/series_eg.py": "a8601ceda9ea2442006c97f51e1af9d8d4a7ddfd"
  },
  "subventions.qmd": {
   "data/series/budget-realise.csv": "537692e86c156d07b4ce8f77b205a0f0e8c1ba6f",
@@ -20,7 +20,7 @@
   "data/series/pib-prix-marche.csv": "283b385b3db105151bb94f03f24e75e60c65d5b6",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "fb5dee9aad3a317c92c93debea6e01b9c3080a5c"
+  "site/series_eg.py": "a8601ceda9ea2442006c97f51e1af9d8d4a7ddfd"
  },
  "takaful-karama.qmd": {
   "data/series/budget-realise.csv": "537692e86c156d07b4ce8f77b205a0f0e8c1ba6f",
@@ -29,6 +29,6 @@
   "data/series/pib-prix-marche.csv": "283b385b3db105151bb94f03f24e75e60c65d5b6",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "fb5dee9aad3a317c92c93debea6e01b9c3080a5c"
+  "site/series_eg.py": "a8601ceda9ea2442006c97f51e1af9d8d4a7ddfd"
  }
 }

@@ -14,39 +14,39 @@ import pandas as pd
 DATA = Path(__file__).resolve().parent.parent / "data" / "series"
 
 LIBELLES_BUDGET = {
-    "impots": "Impôts",
-    "dons": "Dons",
-    "autres_recettes": "Autres recettes",
-    "recettes": "Recettes",
-    "salaires": "Salaires et rémunérations",
-    "biens_services": "Achats de biens et services",
-    "interets": "Intérêts",
-    "subventions_prestations": "Subventions, dons et prestations sociales",
-    "autres_depenses": "Autres dépenses",
-    "investissements": "Investissements",
-    "depenses": "Dépenses",
+    "impots": "Taxes",
+    "dons": "Grants",
+    "autres_recettes": "Other revenue",
+    "recettes": "Revenue",
+    "salaires": "Wages and compensation",
+    "biens_services": "Purchases of goods and services",
+    "interets": "Interest",
+    "subventions_prestations": "Subsidies, grants and social benefits",
+    "autres_depenses": "Other expenditure",
+    "investissements": "Investments",
+    "depenses": "Expenditure",
 }
 
 # Regroupement des ~60 postes du tableau « الدعم والمنح والمزايا الاجتماعية » en neuf familles.
 FAMILLES = {
-    "Produits pétroliers": ["produits_petroliers", "taxes_produits_petroliers"],
-    "Électricité": ["electricite"],
-    "Denrées rationnées et pain": ["aliments_rationnes"],
-    "Autres biens (agriculteurs, médicaments, eau)": [
+    "Petroleum products": ["produits_petroliers", "taxes_produits_petroliers"],
+    "Electricity": ["electricite"],
+    "Ration goods and bread": ["aliments_rationnes"],
+    "Other goods (farmers, medicines, water)": [
         "agriculteurs", "medicaments_lait_infantile", "eau"],
-    "Contributions aux caisses de retraite": ["contributions_caisses_retraite"],
-    "Assistance sociale (pension ḍamān, Takāful et Karāma)": [
+    "Contributions to pension funds": ["contributions_caisses_retraite"],
+    "Social assistance (ḍamān pension, Takāful and Karāma)": [
         "daman", "takaful_karama", "daman_takaful_karama", "daman_takaful_karama_pension_enfant",
         "pension_enfant", "aides_affaires_sociales"],
-    "Santé (assurance santé, soins aux frais de l'État)": [
+    "Health (health insurance, treatment at State expense)": [
         "assurance_sante_eleves", "assurance_sante_femmes_chefs", "assurance_sante_jeunes_enfants",
         "assurance_sante_universelle_demunis", "assurance_sante_demunis_daman",
         "assurance_sante_paysans", "assurance_sante_demunis", "soins_citoyens"],
-    "Autres services sociaux (transports, dons, logement…)": [
+    "Other social services (transport, grants, housing…)": [
         "transport_voyageurs", "abonnements_etudiants_rail", "abonnements_etudiants_metro",
         "abonnements_etudiants", "lignes_non_rentables_rail", "privileges_rail_metro",
         "effet_impot_foncier", "emploi_jeunes", "autres_prestations_sociales", "dons_aides"],
-    "Développement et activités économiques": [
+    "Development and economic activities": [
         "total_developpement", "total_activites_eco", "credits_globaux_entites",
         "besoins_additionnels_reserves"],
 }
@@ -65,7 +65,7 @@ def budget() -> pd.DataFrame:
 def parts_depenses() -> pd.DataFrame:
     """Part de chaque chapitre dans les dépenses réalisées (%)."""
     t = budget()
-    dep = t.loc["Dépenses"]
+    dep = t.loc["Expenditure"]
     lignes = [v for k, v in LIBELLES_BUDGET.items()
               if k not in ("impots", "dons", "autres_recettes", "recettes", "depenses")]
     return t.loc[lignes] / dep * 100
@@ -97,19 +97,18 @@ def solidarite() -> pd.DataFrame:
 
 
 def fmt(x: float, dec: int = 1) -> str:
-    """Nombre à la française (espace fine insécable des milliers, virgule décimale)."""
+    """Nombre à l'anglaise (virgule des milliers, point décimal), comme le guide jordanien."""
     if pd.isna(x):
         return "–"
-    s = f"{x:,.{dec}f}".replace(",", "\u202f").replace(".", ",")
-    return s
+    return f"{x:,.{dec}f}"
 
 
 POSTES_SOLIDARITE = {
     "takaful": "Takāful",
     "karama": "Karāma",
-    "takaful_karama": "Takāful et Karāma (non séparés)",
-    "pensions_mss": "Pension de sécurité sociale (ḍamān)",
-    "aides_mss": "Aides ponctuelles",
+    "takaful_karama": "Takāful and Karāma (not separated)",
+    "pensions_mss": "Social security pension (ḍamān)",
+    "aides_mss": "One-off aid",
 }
 
 
@@ -119,6 +118,7 @@ def solidarite_tableau(colonne: str = "valeur_m_egp") -> "pd.DataFrame":
     t = d.pivot(index="exercice", columns="poste", values=colonne)
     t = t[[c for c in POSTES_SOLIDARITE if c in t]].rename(columns=POSTES_SOLIDARITE)
     t.columns.name = None
+    t.index.name = "fiscal year"
     return t
 
 
@@ -127,13 +127,13 @@ def transferts_bm() -> "pd.DataFrame":
     sur le prêt de la Banque mondiale (millions d'USD), états audités."""
     d = pd.read_csv(DATA / "takaful-karama-transferts.csv")
     out = pd.DataFrame({
-        "Fonds du ministère des Finances (M EGP)": d["mof_egp_annee"] / 1e6,
-        "Prêt de la Banque mondiale (M USD)": d["ibrd_usd_annee"] / 1e6,
+        "Ministry of Finance funds (EGP m)": d["mof_egp_annee"] / 1e6,
+        "World Bank loan (USD m)": d["ibrd_usd_annee"] / 1e6,
     })
-    partiel = {"2014/15": " (mars-juin 2015)", "2023/24": " (juillet 2023-janvier 2024)"}
+    partiel = {"2014/15": " (March-June 2015)", "2023/24": " (July 2023-January 2024)"}
     out.index = (d["annee"] + d["annee"].map(partiel).fillna("")
-                 + d["statut"].map({"deduit": " (déduit des cumuls)", "lu": ""}))
-    out.index.name = "exercice"
+                 + d["statut"].map({"deduit": " (derived from cumulative totals)", "lu": ""}))
+    out.index.name = "fiscal year"
     return out
 
 

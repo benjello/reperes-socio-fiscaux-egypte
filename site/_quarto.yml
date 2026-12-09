@@ -2,7 +2,7 @@ project:
   type: book
   output-dir: _site
 book:
-  title: Repères socio-fiscaux de l'Égypte
+  title: Egypt Tax-Benefit Guide
   chapters:
   - index.qmd
   - budget.qmd
@@ -13,7 +13,7 @@ book:
   - comment-constitue.qmd
   - _glossaire.qmd
 bibliography: references.json
-csl: precis.csl
+csl: precis-en.csl
 format:
   html:
     theme:
@@ -26,13 +26,13 @@ format:
     toc-depth: 3
     fig-cap-location: top
     tbl-cap-location: top
-lang: fr
+lang: en
 crossref:
   fig-title: Figure
-  tbl-title: Tableau
+  tbl-title: Table
   fig-prefix: figure
-  tbl-prefix: tableau
-  sec-prefix: chapitre
+  tbl-prefix: table
+  sec-prefix: chapter
 execute:
   freeze: auto
   echo: false

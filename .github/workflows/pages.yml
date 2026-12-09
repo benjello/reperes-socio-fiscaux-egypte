@@ -39,7 +39,7 @@ jobs:
         run: uv sync --extra site
 
       - name: Rendre le site (site)
-        run: uv run socle-rendre --racine . --site site
+        run: uv run socle-rendre --racine . --site site --lang en
 
       - name: Assembler le site public
         run: |

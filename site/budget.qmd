@@ -1,4 +1,4 @@
-# Le budget de l'État réalisé {#sec-budget}
+# The actual State budget {#sec-budget}
 
 ```{python}
 #| echo: false
@@ -11,135 +11,131 @@ import series_eg as s
 
 def tableau(t, dec=1):
     t = t.map(lambda x: s.fmt(x, dec))
-    return Markdown(t.to_markdown())
+    return Markdown(t.to_markdown(disable_numparse=True))
 ```
 
 ::: {.callout-note appearance="simple"}
-## Sources et datation
+## Sources and dating
 
-Chiffres **réalisés** (« ختامي »), lus dans les lois de règlement du [compte définitif](#g-compte-definitif) du budget
-de l'État publiées à la *Gazette officielle* (الجريدة الرسمية), tableau 1 « الصورة الإجمالية » ou
-articles 1 à 4. L'[exercice budgétaire](#g-exercice-budgetaire) court du 1^er^ juillet au 30 juin : « 2024/25 » désigne
-l'exercice clos le 30 juin 2025. Montants en livres égyptiennes (EGP) courantes.
+**Actual** figures ("ختامي"), read in the laws approving the [final account](#g-compte-definitif) of
+the State budget published in the *Official Gazette* (الجريدة الرسمية), table 1 "الصورة الإجمالية" or
+articles 1 to 4. The [fiscal year](#g-exercice-budgetaire) runs from 1 July to 30 June: "2024/25"
+denotes the fiscal year ended 30 June 2025. Amounts in current Egyptian pounds (EGP).
 :::
 
-## Vue d'ensemble
+## Overview
 
-Entre 2015/16 et 2024/25, les dépenses de l'État égyptien ont été multipliées par 4,8 (de 818 à
-3 905 milliards d'EGP courants) et ses recettes par 5,4 (de 491 à 2 644 milliards). Trois
-constats structurent la décennie :
+Between 2015/16 and 2024/25, the expenditure of the Egyptian State was multiplied by 4.8 (from 818
+to 3,905 billion current EGP) and its revenue by 5.4 (from 491 to 2,644 billion). Three findings
+shape the decade:
 
-- **la charge d'intérêts domine** : de 30 % des dépenses en 2015/16, elle passe à 49 % en
-  2024/25 ; elle absorbe cette année-là 73 % des recettes ;
-- **les impôts portent les recettes** : entre 70 % et 83 % des recettes selon les années, sauf
-  en 2023/24, où les « autres recettes » atteignent 903 milliards et ramènent la part des impôts
-  à 64 % ;
-- **le chapitre des subventions, dons et prestations sociales** (le « [chapitre 4](#g-chapitre-4) », objet du
-  [chapitre suivant](subventions.qmd)) recule de 25-27 % des dépenses (2015/16-2017/18) à 16-21 %
-  ensuite, alors que son montant triple.
+- **the interest bill dominates**: from 30 % of expenditure in 2015/16, it rises to 49 % in
+  2024/25; that year it absorbs 73 % of revenue;
+- **taxes carry revenue**: between 70 % and 83 % of revenue depending on the year, except in
+  2023/24, when "other revenue" reaches 903 billion and brings the share of taxes down to 64 %;
+- **the chapter of subsidies, grants and social benefits** ("[Chapter 4](#g-chapitre-4)", the
+  subject of the [next chapter](subventions.qmd)) falls from 25-27 % of expenditure
+  (2015/16-2017/18) to 16-21 % thereafter, while its amount triples.
 
 
-## Recettes et dépenses, 2015/16-2024/25
+## Revenue and expenditure, 2015/16-2024/25
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-budget
-#| tbl-cap: "Budget de l'État réalisé, par chapitre, 2015/16-2024/25 (milliards d'EGP courants)"
+#| tbl-cap: "Actual State budget, by chapter, 2015/16-2024/25 (billion current EGP)"
 tableau(s.budget())
 ```
 :::
 
-*Source* : lois de règlement du compte définitif [@cd2016-17; @cd2017-18; @cd2018-19;
-@loi12-2021; @loi28-2022; @loi32-2023; @loi16-2025; @loi12-2026]. Les montants publiés à la
-livre près ont été arrondis ; les sous-totaux publiés (recettes, dépenses) sont égaux à la somme
-de leurs chapitres pour chaque exercice. *Note de lecture* : en 2024/25, l'État a encaissé
-2 644 milliards d'EGP de recettes, dont 2 202 milliards d'impôts, et dépensé 3 905 milliards,
-dont 1 919 milliards d'intérêts.
+*Source*: final account laws [@cd2016-17; @cd2017-18; @cd2018-19; @loi12-2021; @loi28-2022;
+@loi32-2023; @loi16-2025; @loi12-2026]. Amounts published to the pound have been rounded; the
+published subtotals (revenue, expenditure) equal the sum of their chapters for each fiscal year.
+*How to read*: in 2024/25, the State collected 2,644 billion EGP in revenue, of which 2,202
+billion in taxes, and spent 3,905 billion, of which 1,919 billion in interest.
 
-Les dépenses ici retenues sont celles des six premiers chapitres (« الاستخدامات » hors
-acquisition d'actifs financiers — chapitre 7 — et remboursement des emprunts — chapitre 8). Les
-recettes excluent les produits des prêts et des cessions d'actifs. L'écart entre les deux n'est
-donc pas le besoin de financement publié par les lois de règlement, qui inclut ces opérations.
+The expenditure shown here is that of the first six chapters ("الاستخدامات" excluding
+acquisition of financial assets — chapter 7 — and repayment of loans — chapter 8). Revenue
+excludes proceeds from loans and from sales of assets. The gap between the two is therefore not
+the financing requirement published in the final account laws, which includes these operations.
 
-## En livres constantes de 2024/25
+## In constant 2024/25 pounds
 
-Les prix urbains ont été multipliés par 4,1 entre 2015/16 et 2024/25 (indice des prix à la
-consommation de CAPMAS, moyenne d'exercice). Une fois les montants exprimés en livres de
-2024/25, la croissance des finances publiques est bien plus modeste : les dépenses augmentent
-de 17 % en dix ans (de 3 328 à 3 905 milliards) et les recettes de 32 % (de 2 000 à
-2 644 milliards). Les intérêts doublent presque (de 992 à 1 919 milliards), les impôts
-progressent de 54 %, tandis que la masse salariale recule d'un tiers (de 870 à 588 milliards) et
-le chapitre 4 d'un cinquième (de 818 à 645 milliards).
+Urban prices were multiplied by 4.1 between 2015/16 and 2024/25 (CAPMAS consumer price index,
+fiscal-year average). Once amounts are expressed in 2024/25 pounds, the growth of public finances
+is far more modest: expenditure rises by 17 % in ten years (from 3,328 to 3,905 billion) and
+revenue by 32 % (from 2,000 to 2,644 billion). Interest almost doubles (from 992 to 1,919
+billion), taxes grow by 54 %, while the wage bill falls by a third (from 870 to 588 billion) and
+Chapter 4 by a fifth (from 818 to 645 billion).
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-budget-constants
-#| tbl-cap: "Budget de l'État réalisé, par chapitre, 2015/16-2024/25 (milliards d'EGP de 2024/25, valeurs calculées)"
+#| tbl-cap: "Actual State budget, by chapter, 2015/16-2024/25 (billion 2024/25 EGP, computed values)"
 tableau(s.en_constants(s.budget()), 0)
 ```
 :::
 
-*Source* : @tbl-budget, déflaté par l'indice des prix à la consommation urbain de CAPMAS en
-moyenne d'exercice (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07;
-@capmas-ipc-2025-12]. **Valeurs calculées** : montant courant × indice 2024/25 / indice de
-l'exercice ; elles ne figurent dans aucune publication. *Note de lecture* : les dépenses de
-2015/16 (818 milliards d'EGP courants) valent 3 328 milliards d'EGP de 2024/25.
+*Source*: @tbl-budget, deflated by the CAPMAS urban consumer price index as a fiscal-year average
+(base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
+**Computed values**: current amount × 2024/25 index / index of the fiscal year; they appear in no
+publication. *How to read*: the expenditure of 2015/16 (818 billion current EGP) is worth 3,328
+billion 2024/25 EGP.
 
-## En part du PIB
+## As a share of GDP
 
-Rapportées au produit intérieur brut, les dépenses de l'État reculent de 30 % du PIB en 2015/16
-à 21,5 % en 2022/23 et s'y maintiennent jusqu'en 2024/25 ; les recettes passent de 18 % à 15 %,
-avec un pic à 18,3 % en 2023/24 dû aux « autres recettes » (6,5 % du PIB). Le repli des dépenses
-vient de la masse salariale (de 7,9 % à 3,2 % du PIB) et du chapitre 4 (de 7,4 % à 3,6 %). Les
-intérêts, entre 7,5 % et 9,5 % du PIB jusqu'en 2022/23, atteignent 9,8 % en 2023/24 et 10,6 % en
-2024/25 ; les impôts restent entre 11,7 % et 13,5 %.
+Relative to gross domestic product, State expenditure falls from 30 % of GDP in 2015/16 to
+21.5 % in 2022/23 and stays there until 2024/25; revenue moves from 18 % to 15 %, with a peak of
+18.3 % in 2023/24 due to "other revenue" (6.5 % of GDP). The decline in expenditure comes from
+the wage bill (from 7.9 % to 3.2 % of GDP) and from Chapter 4 (from 7.4 % to 3.6 %). Interest,
+between 7.5 % and 9.5 % of GDP until 2022/23, reaches 9.8 % in 2023/24 and 10.6 % in 2024/25;
+taxes remain between 11.7 % and 13.5 %.
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-budget-pib
-#| tbl-cap: "Budget de l'État réalisé, par chapitre, 2015/16-2024/25 (% du PIB, valeurs calculées)"
+#| tbl-cap: "Actual State budget, by chapter, 2015/16-2024/25 (% of GDP, computed values)"
 tableau(s.en_part_du_pib(s.budget()).dropna(axis=1, how="all"))
 ```
 :::
 
-*Source* : @tbl-budget, rapporté au PIB aux prix du marché publié par CAPMAS d'après le
-ministère de la Planification (annuaire statistique 2024, tableau 17-2) [@capmas-annuaire-2024] ;
-pour 2023/24 et 2024/25, PIB préliminaire des notes trimestrielles du ministère de la
-Planification (tableau 3) [@mped-pib-2023-24; @mped-pib-2024-25].
-**Valeurs calculées** : montant / PIB de l'exercice. Le PIB de 2022/23 à 2024/25 est en base
-2021/22, les autres en base 2016/17 ; l'annuaire de 2024 révise le PIB de 2016/17 à 2019/20 par rapport à
-celui de 2021 (d'environ 5 %), sans révision des exercices antérieurs : le passage de 2015/16 à
-2016/17 est donc à lire avec prudence. Les PIB de 2023/24 et 2024/25 sont préliminaires et
-pourront être révisés. *Note de lecture* : en 2024/25, les dépenses de l'État représentent
-21,5 % du PIB.
+*Source*: @tbl-budget, divided by GDP at market prices published by CAPMAS on the basis of the
+Ministry of Planning (statistical yearbook 2024, table 17-2) [@capmas-annuaire-2024]; for 2023/24
+and 2024/25, preliminary GDP from the quarterly notes of the Ministry of Planning (table 3)
+[@mped-pib-2023-24; @mped-pib-2024-25]. **Computed values**: amount / GDP of the fiscal year. GDP
+for 2022/23 to 2024/25 is on a 2021/22 base, the others on a 2016/17 base; the 2024 yearbook
+revises GDP for 2016/17 to 2019/20 relative to that of 2021 (by about 5 %), without revising
+earlier fiscal years: the step from 2015/16 to 2016/17 should therefore be read with caution. GDP
+for 2023/24 and 2024/25 is preliminary and may be revised. *How to read*: in 2024/25, State
+expenditure represents 21.5 % of GDP.
 
-## La structure des dépenses
+## The structure of expenditure
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-parts
-#| tbl-cap: "Part de chaque chapitre dans les dépenses réalisées, 2015/16-2024/25 (%)"
+#| tbl-cap: "Share of each chapter in actual expenditure, 2015/16-2024/25 (%)"
 tableau(s.parts_depenses())
 ```
 :::
 
-*Source* : comme le @tbl-budget ; parts calculées.
+*Source*: as for @tbl-budget; computed shares.
 
-La masse salariale recule régulièrement dans les dépenses (de 26 % à 15 %), tandis que
-l'investissement public culmine en 2021/22 (18 %) avant de revenir à 10 %. Les intérêts, après un repli en 2020/21-2021/22 (36 % puis 32 %),
-atteignent 45 % en 2023/24 et 49 % en 2024/25.
+The wage bill declines steadily as a share of expenditure (from 26 % to 15 %), while public
+investment peaks in 2021/22 (18 %) before returning to 10 %. Interest, after a dip in
+2020/21-2021/22 (36 % then 32 %), reaches 45 % in 2023/24 and 49 % in 2024/25.
 
 <!-- TODO (documentaliste) : sourcer l'explication de la hausse des intérêts (rapports de la
 Banque centrale, البيان المالي) et l'origine des « autres recettes » exceptionnelles de
 2023/24 avant de l'écrire. -->
 
-## Remarques sur les sources
+## Notes on the sources
 
-- **2015/16 à 2018/19** : les synthèses des comptes définitifs publiées par le ministère des
-  Finances sont des extraits scannés de la *Gazette officielle* ; chaque montant est contrôlé par
-  les sommes publiées, et 2016/17 et 2017/18 figurent dans deux documents concordants. Pour
-  2015/16, un seul chiffre (les milliers des intérêts) n'est établi que par la somme.
-- **2022/23** : la loi de règlement propre à l'exercice n'a pas été trouvée ; les montants sont
-  ceux de la colonne « exercice précédent » de la loi de règlement de 2023/24.
-- Les couches texte des documents du ministère donnent parfois des dixièmes de millions
-  différents de la *Gazette officielle* (2018/19) : seul le texte publié au journal est retenu.
+- **2015/16 to 2018/19**: the summaries of the final accounts published by the Ministry of
+  Finance are scanned extracts of the *Official Gazette*; each amount is checked against the
+  published sums, and 2016/17 and 2017/18 appear in two concordant documents. For 2015/16, a
+  single figure (the thousands of the interest line) is established only from the sum.
+- **2022/23**: the final account law for that fiscal year has not been found; the amounts are
+  those of the "previous fiscal year" column of the final account law for 2023/24.
+- The digital text of the Ministry's documents sometimes gives tenths of millions that differ
+  from the *Official Gazette* (2018/19): only the text published in the Gazette is retained.

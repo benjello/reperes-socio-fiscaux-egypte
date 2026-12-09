@@ -1,43 +1,42 @@
-# Comment ces repères sont constitués {.unnumbered}
+# How this guide is compiled {.unnumbered}
 
-## Les sources
+## The sources
 
-Les textes de loi sont cités par leur numéro, leur date et leur parution à la *Gazette
-officielle* (الجريدة الرسمية) ou aux *Faits égyptiens* (الوقائع المصرية, pour les décisions
-réglementaires). Quand un texte n'est cité que d'après une reproduction (sites juridiques,
-traductions), la page le dit ; aucun barème n'est publié sur cette seule base.
+Laws are cited by their number, their date and their publication in the *Official Gazette*
+(الجريدة الرسمية) or in the *Waqā'i' Miṣriyya* (الوقائع المصرية, for regulatory decisions). When a
+text is cited only from a reproduction (legal websites, translations), the page says so; no
+schedule is published on that basis alone.
 
-Les chiffres budgétaires viennent de deux familles de documents du ministère des Finances :
+The budget figures come from two families of Ministry of Finance documents:
 
-- les **lois de règlement** du compte définitif, publiées à la *Gazette*, pour les totaux
-  réalisés ;
-- l'**exposé financier** (البيان المالي) joint à chaque projet de budget, pour le détail réalisé
-  des subventions et prestations sociales et pour les montants des prestations.
+- the **final account laws**, published in the *Gazette*, for the actual totals;
+- the **financial statement** (البيان المالي) attached to each draft budget, for the actual
+  detail of subsidies and social benefits and for benefit amounts.
 
-Les versements des prestations sociales viennent des bulletins annuels de l'agence statistique
-(CAPMAS) ; les transferts du programme Takāful et Karāma financés par la Banque mondiale, des états
-audités du projet.
+Payments of social benefits come from the annual bulletins of the statistical agency (CAPMAS);
+the transfers of the Takāful and Karāma programme financed by the World Bank, from the audited
+statements of the project.
 
-## La lecture des documents
+## Reading the documents
 
-Beaucoup de ces documents sont des images (scans, tableaux sans texte). Chaque montant y a été
-lu sur l'image, chiffre par chiffre, et contrôlé par les sommes que le document publie lui-même
-(sous-totaux, totaux) : un chiffre arabe ambigu (٢ et ٣, ٧ et ٨) n'est retenu que si ces sommes
-le confirment. Les montants lus dans plusieurs documents ont été comparés.
+Many of these documents are images (scans, tables without text). Each amount has been read from
+the image, digit by digit, and checked against the sums that the document itself publishes
+(subtotals, totals): an ambiguous Arabic numeral (٢ and ٣, ٧ and ٨) is retained only if these sums
+confirm it. Amounts read in several documents have been compared.
 
-## Les séries chiffrées
+## The statistical series
 
-Les séries ne sont pas saisies dans les pages : elles sont tenues à part, figées et rattachées
-à leur source. Les regroupements (familles de postes du chapitre 4) additionnent des postes
-publiés, sans autre calcul ; les parts sont calculées et signalées comme telles. Une série n'est
-jamais prolongée par une autre source sans que la rupture soit dite.
+Series are not typed into the pages: they are kept separately, frozen and tied to their source.
+Groupings (groups of Chapter 4 items) add up published items, without any other calculation;
+shares are computed and flagged as such. A series is never extended with another source without
+the break being stated.
 
-## L'exercice budgétaire
+## The fiscal year
 
-L'exercice court du 1^er^ juillet au 30 juin. « 2024/25 » désigne l'exercice du 1^er^ juillet
-2024 au 30 juin 2025. Tous les montants sont en livres égyptiennes (EGP) courantes.
+The fiscal year runs from 1 July to 30 June. "2024/25" denotes the fiscal year from 1 July 2024 to
+30 June 2025. All amounts are in current Egyptian pounds (EGP).
 
-## Références {.unnumbered}
+## References {.unnumbered}
 
 ::: {#refs}
 :::

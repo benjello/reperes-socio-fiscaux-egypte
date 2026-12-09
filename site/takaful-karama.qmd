@@ -1,4 +1,4 @@
-# Les transferts monétaires : Takāful et Karāma {#sec-takaful}
+# Cash transfers: Takāful and Karāma {#sec-takaful}
 
 ```{python}
 #| echo: false
@@ -9,172 +9,173 @@ from IPython.display import Markdown
 import series_eg as s
 
 def tableau(t, dec=0):
-    return Markdown(t.map(lambda x: s.fmt(x, dec)).to_markdown())
+    return Markdown(t.map(lambda x: s.fmt(x, dec)).to_markdown(disable_numparse=True))
 ```
 
 ::: {.callout-note appearance="simple"}
-## Sources et datation
+## Sources and dating
 
-Programme créé par la décision du Président du Conseil des ministres n° 540 de 2015
-[@dec540-2015], inscrit dans la loi n° 12 de 2025 sur la sécurité sociale [@loi12-2025]. Montants
-des prestations : section « مخصصات الأمان الاجتماعي » de l'exposé financier du budget
-(البيان المالي), éditions 2022/23 à 2026/27 [@bayan2022; @bayan2023; @bayan2024; @bayan2025;
-@bayan2026]. Versements réalisés : bulletins de CAPMAS sur les services sociaux, d'après le
-rapport du ministère de la Solidarité sociale [@capmas-services-sociaux-2016;
-@capmas-services-sociaux-2022; @capmas-services-sociaux-2023; @capmas-services-sociaux-2024].
-EGP courantes par mois.
+Programme created by Prime Minister's decision No. 540 of 2015 [@dec540-2015], written into Law
+No. 12 of 2025 on social security [@loi12-2025]. Benefit amounts: section "مخصصات الأمان الاجتماعي"
+of the budget financial statement (البيان المالي), editions 2022/23 to 2026/27 [@bayan2022;
+@bayan2023; @bayan2024; @bayan2025; @bayan2026]. Actual payments: CAPMAS bulletins on social
+services, based on the report of the Ministry of Social Solidarity
+[@capmas-services-sociaux-2016; @capmas-services-sociaux-2022; @capmas-services-sociaux-2023;
+@capmas-services-sociaux-2024]. Current EGP per month.
 :::
 
-## Vue d'ensemble
+## Overview
 
-**[Takāful](#g-takaful-karama)** (« solidarité ») est un transfert monétaire mensuel aux ménages pauvres ayant des
-enfants, que la loi de 2025 subordonne à des conditions de scolarité et de santé ; **Karāma** (« dignité ») est une
-allocation individuelle, sans condition de comportement, aux personnes âgées de 65 ans et plus,
-aux personnes handicapées et à d'autres catégories vulnérables. Lancé en 2015, le programme
-remplace progressivement la [pension de sécurité sociale](#g-pension-securite-sociale) (معاش الضمان الاجتماعي), servie en dernier
-lieu sous la loi n° 137 de 2010, que la loi n° 12 de 2025 abroge et fond avec lui.
+**[Takāful](#g-takaful-karama)** ("solidarity") is a monthly cash transfer to poor households with
+children, which the 2025 law makes conditional on schooling and health requirements; **Karāma**
+("dignity") is an individual allowance, without behavioural conditions, for persons aged 65 and
+over, persons with disabilities and other vulnerable categories. Launched in 2015, the programme
+gradually replaces the [social security pension](#g-pension-securite-sociale) (معاش الضمان
+الاجتماعي), last paid under Law No. 137 of 2010, which Law No. 12 of 2025 repeals and merges with
+it.
 
-| Date | Texte | Nature | Ce qui change |
+| Date | Text | Nature | What changes |
 |:------|:--------|:----|:------------------------------|
-| mars 2015 | Décision n° 540 de 2015 | rupture | création de Takāful et de Karāma, à côté de la pension de sécurité sociale |
-| 2023/24 | Budget de l'État | ajustement | hausse d'environ 25 % des trois prestations |
-| 2024/25 | Budget de l'État | ajustement | Takāful porté de 530 à 736 EGP par ménage ; transfert progressif des ménages de la pension vers le programme |
-| avril 2025 | Décision gouvernementale (base juridique non identifiée) | ajustement | hausse de 25 % ; barème par composantes |
-| avril 2025 (vigueur : juillet 2025) | Loi n° 12 de 2025 | rupture | base législative unique : Takāful, Karāma et aide de sécurité sociale ; abrogation de la loi n° 137 de 2010 |
+| March 2015 | Decision No. 540 of 2015 | break | creation of Takāful and Karāma, alongside the social security pension |
+| 2023/24 | State budget | adjustment | increase of about 25 % in the three benefits |
+| 2024/25 | State budget | adjustment | Takāful raised from 530 to 736 EGP per household; gradual transfer of households from the pension to the programme |
+| April 2025 | Government decision (legal basis not identified) | adjustment | increase of 25 %; schedule by components |
+| April 2025 (in force: July 2025) | Law No. 12 of 2025 | break | single legislative basis: Takāful, Karāma and social security aid; repeal of Law No. 137 of 2010 |
 
-: Takāful et Karāma : loi fondatrice et principales étapes {#tbl-etapes}
+: Takāful and Karāma: founding law and main stages {#tbl-etapes}
 
-Sur la décennie, les versements du ministère de la Solidarité au titre du programme passent de
-0,5 milliard d'EGP (2014/15) à 32,6 milliards (2023/24), tandis que l'ancienne pension recule de
-7,1 à 1,6 milliard (@tbl-versements).
+Over the decade, the Ministry of Solidarity's payments under the programme grow from 0.5 billion
+EGP (2014/15) to 32.6 billion (2023/24), while the former pension declines from 7.1 to 1.6
+billion (@tbl-versements).
 
-## Les montants
+## The amounts
 
 ```{=html}
 <div class="table-responsive">
 ```
 
-| EGP par mois | 2015 (décision 540) | 2022/23 | 2023/24 | 2024/25 |
+| EGP per month | 2015 (decision 540) | 2022/23 | 2023/24 | 2024/25 |
 |:------------------------------|-------:|-------:|-------:|-------:|
-| **Takāful** : montant de base par ménage | 325 | 425 | 530 | 736 |
-| + par élève du primaire | 60 | 60 | 75 | 75 |
-| + par élève du cycle moyen (إعدادي) | 80 | 80 | 100 | 100 |
-| + par élève du secondaire | 100 | 100 | 125 | 125 |
-| **Karāma** : par personne | 350 | 450 | 563 | 708 |
-| **Pension de sécurité sociale** : ménage de 1 / 2 / 3 / 4 personnes et plus | – | 323 / 360 / 413 / 450 | 404 / 450 / 516 / 563 | 535 / 595 / 682 / 745 |
+| **Takāful**: basic amount per household | 325 | 425 | 530 | 736 |
+| + per primary school pupil | 60 | 60 | 75 | 75 |
+| + per preparatory school pupil (إعدادي) | 80 | 80 | 100 | 100 |
+| + per secondary school pupil | 100 | 100 | 125 | 125 |
+| **Karāma**: per person | 350 | 450 | 563 | 708 |
+| **Social security pension**: household of 1 / 2 / 3 / 4 persons or more | – | 323 / 360 / 413 / 450 | 404 / 450 / 516 / 563 | 535 / 595 / 682 / 745 |
 
-: Montants mensuels de Takāful, de Karāma et de la pension de sécurité sociale, 2015-2024/25 (EGP courantes) {#tbl-montants}
+: Monthly amounts of Takāful, Karāma and the social security pension, 2015-2024/25 (current EGP) {#tbl-montants}
 
 ```{=html}
 </div>
 ```
 
-*Sources* : 2015 : décision n° 540 de 2015, art. 1 (*Gazette* n° 10 مكرر (د) du 11 mars 2015,
-fac-similé) [@dec540-2015] ; 2022/23 à 2024/25 :
-البيان المالي [@bayan2022; @bayan2023; @bayan2024]. Le supplément par élève vaut pour trois
-enfants au plus (2015, 2022/23) ; Karāma est versé à trois personnes au plus par ménage.
+*Sources*: 2015: decision No. 540 of 2015, art. 1 (*Gazette* No. 10 مكرر (د) of 11 March 2015,
+facsimile) [@dec540-2015]; 2022/23 to 2024/25: البيان المالي [@bayan2022; @bayan2023; @bayan2024].
+The supplement per pupil applies to three children at most (2015, 2022/23); Karāma is paid to
+three persons at most per household.
 
 <!-- TODO (juriste) : décisions de revalorisation 2016-2024, aucune lue au journal ; la
 modification d'août 2023 (Takāful 406,25, Karāma 562,50 EGP) n'est qu'annoncée par la presse. -->
 
-Depuis avril 2025, le barème est décomposé en éléments qui se cumulent par ménage (exposé
-financier 2025/26, repris en 2026/27 [@bayan2025; @bayan2026]) :
+Since April 2025, the schedule has been broken down into components that add up per household
+(financial statement 2025/26, repeated in 2026/27 [@bayan2025; @bayan2026]):
 
-- **Takāful**, montant de base : 584 EGP pour un ménage de trois enfants soutenus, 648 EGP pour
-  un ménage de deux enfants ou dont les enfants ont plus de 18 ans ; + 94 EGP par enfant de moins
-  de 6 ans ; + 125 / 156 / 219 / 375 EGP par élève du primaire, du cycle moyen, du secondaire et
-  par étudiant ;
-- **Karāma et aide de sécurité sociale** : 884 EGP (personne handicapée, personne âgée de 65 ans
-  et plus) ; 705 EGP (orphelin, femme seule de 50 ans et plus, veuve, divorcée ou abandonnée sans
-  enfant) ; 648 EGP (enfants d'une femme divorcée).
+- **Takāful**, basic amount: 584 EGP for a household with three supported children, 648 EGP for a
+  household with two children or whose children are over 18; + 94 EGP per child under 6; + 125 /
+  156 / 219 / 375 EGP per primary, preparatory and secondary school pupil and per university
+  student;
+- **Karāma and social security aid**: 884 EGP (person with a disability, person aged 65 or over);
+  705 EGP (orphan, single woman aged 50 or over, widow, divorced or abandoned woman without
+  children); 648 EGP (children of a divorced woman).
 
-Ces montants valent 1,25 fois le barème antérieur cité par le ministère dans la presse : c'est la hausse de
-25 % annoncée en mars 2025. La lecture « 584 pour trois enfants, 648 pour deux » correspond, selon
-toute vraisemblance, au maintien des droits acquis (loi de 2025, art. 4 de la loi de promulgation)
-à côté du plafond de deux enfants de la loi nouvelle ; elle reste à confirmer par le règlement
-d'application.
+These amounts are 1.25 times the earlier schedule cited by the ministry in the press: this is the
+25 % increase announced in March 2025. The reading "584 for three children, 648 for two" most
+likely corresponds to the preservation of acquired rights (2025 law, art. 4 of the promulgation
+law) alongside the two-child ceiling of the new law; it remains to be confirmed by the
+implementing regulations.
 
 <!-- TODO (juriste) : règlement d'application de la loi 12/2025 (décision du ministre de la
 Solidarité n° 522 de 2026, الوقائع المصرية n° 138 تابع (ب) du 28/6/2026, annoncé par la presse),
 décret des montants (art. 14), base juridique de la hausse d'avril 2025. -->
 
-## La loi de 2025 sur la sécurité sociale
+## The 2025 social security law
 
-La loi n° 12 de 2025 (*Gazette* n° 14 (تابع) du 3 avril 2025, en vigueur trois mois après sa
-publication) donne au programme sa base législative. D'après le texte, lu sur une reproduction
-non officielle :
+Law No. 12 of 2025 (*Gazette* No. 14 (تابع) of 3 April 2025, in force three months after its
+publication) gives the programme its legislative basis. According to the text, read in an
+unofficial reproduction:
 
-- Takāful est versé au titre de **deux enfants** (« أيهما أصغر » : les deux plus jeunes, ou deux au
-  plus — le sens reste à trancher) ; l'enfant à charge a moins de 18 ans, ou moins de 26 ans
-  s'il poursuit des études (art. 1) ;
-- le versement est subordonné à des conditions de santé et à **80 % d'assiduité scolaire**, sous
-  peine de retenues de 30, 60 ou 90 % (art. 8-9) ;
-- Karāma est individuel ; huit catégories y ouvrent droit, la plus favorable seule s'applique
-  (art. 10) ;
-- le montant, son plancher et son plafond sont fixés par décret du Premier ministre et **révisés
-  tous les trois ans** (art. 14) ;
-- les bénéficiaires de la loi de 2010 gardent leurs droits un an après l'entrée en vigueur du
-  règlement d'application, délai prorogeable une fois.
+- Takāful is paid for **two children** ("أيهما أصغر": the two youngest, or two at most — the
+  meaning remains to be settled); a dependent child is under 18, or under 26 if in education
+  (art. 1);
+- payment is conditional on health requirements and **80 % school attendance**, failing which
+  deductions of 30, 60 or 90 % apply (art. 8-9);
+- Karāma is individual; eight categories give entitlement to it, only the most favourable applies
+  (art. 10);
+- the amount, its floor and its ceiling are set by decree of the Prime Minister and **revised
+  every three years** (art. 14);
+- beneficiaries under the 2010 law keep their rights for one year after the implementing
+  regulations come into force, a period that may be extended once.
 
-## Crédits et ménages couverts
+## Appropriations and households covered
 
 | | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27 |
 |:-------------------|---:|---:|---:|---:|---:|
-| Crédits (millions d'EGP) | 22 000 | 31 000 | 40 000 | 54 000 | 55 211 |
-| Ménages (millions) | 4,0 | 5,0 | 5,2 | 5,2 | 4,7 |
+| Appropriations (million EGP) | 22,000 | 31,000 | 40,000 | 54,000 | 55,211 |
+| Households (million) | 4.0 | 5.0 | 5.2 | 5.2 | 4.7 |
 
-: Crédits inscrits au budget pour l'aide de sécurité sociale, Takāful, Karāma et l'éducation communautaire, et ménages couverts, 2022/23-2026/27 (prévisions) {#tbl-credits}
+: Budget appropriations for social security aid, Takāful, Karāma and community education, and households covered, 2022/23-2026/27 (budget estimates) {#tbl-credits}
 
-*Source* : البيان المالي, éditions 2022/23 à 2026/27 [@bayan2022; @bayan2023; @bayan2024;
-@bayan2025; @bayan2026]. Ce sont des **crédits** votés, non des dépenses réalisées.
+*Source*: البيان المالي, editions 2022/23 to 2026/27 [@bayan2022; @bayan2023; @bayan2024;
+@bayan2025; @bayan2026]. These are voted **appropriations**, not actual expenditure.
 
-## Les versements réalisés
+## Actual payments
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-versements
-#| tbl-cap: "Versements du ministère de la Solidarité sociale par prestation, 2009/10-2023/24 (millions d'EGP courants)"
+#| tbl-cap: "Payments by the Ministry of Social Solidarity by benefit, 2009/10-2023/24 (million current EGP)"
 tableau(s.solidarite_tableau())
 ```
 :::
 
-*Source* : CAPMAS, bulletins annuels des statistiques des services sociaux 2016 à 2024, tableaux
-« أهم البيانات » et tableaux par prestation, d'après le rapport du ministère de la Solidarité
+*Source*: CAPMAS, annual bulletins of social services statistics 2016 to 2024, tables
+"أهم البيانات" and tables by benefit, based on the report of the Ministry of Solidarity
 [@capmas-services-sociaux-2016; @capmas-services-sociaux-2022; @capmas-services-sociaux-2023;
-@capmas-services-sociaux-2024]. Les bulletins titrent leurs colonnes par une année (« 2023 ») qui
-désigne l'exercice achevé cette année-là (2022/23) ; la correspondance est établie par les titres
-des tableaux pour 2019/20 à 2023/24 et par recoupement avec le budget pour 2009/10 à 2015/16 ;
-elle est présumée pour 2016/17 à 2018/19.
+@capmas-services-sociaux-2024]. The bulletins head their columns with a year ("2023") that
+denotes the fiscal year ended that year (2022/23); the correspondence is established by the table
+titles for 2019/20 to 2023/24 and by cross-checking with the budget for 2009/10 to 2015/16; it is
+presumed for 2016/17 to 2018/19.
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-beneficiaires
-#| tbl-cap: "Bénéficiaires des prestations du ministère de la Solidarité sociale, 2009/10-2023/24 (nombre)"
+#| tbl-cap: "Beneficiaries of the benefits of the Ministry of Social Solidarity, 2009/10-2023/24 (number)"
 tableau(s.solidarite_tableau("beneficiaires"))
 ```
 :::
 
-*Source* : comme le @tbl-versements.
+*Source*: as for @tbl-versements.
 
-Les transferts payés aux bénéficiaires sur les fonds du projet soutenu par la Banque mondiale
-fournissent un second relevé, audité, de la part propre du programme :
+The transfers paid to beneficiaries from the funds of the project supported by the World Bank
+provide a second, audited record of the programme's own share:
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-transferts-bm
-#| tbl-cap: "Transferts du programme Takāful et Karāma payés aux bénéficiaires, par source de financement, 2014/15-2023/24"
+#| tbl-cap: "Takāful and Karāma transfers paid to beneficiaries, by source of funding, 2014/15-2023/24"
 tableau(s.transferts_bm(), 1)
 ```
 :::
 
-*Source* : états financiers audités du projet P145699 [@worldbank-p145699] ; comptabilité de
-caisse. 2018/19 : aucun état publié, montant déduit des cumuls imprimés dans les états suivants.
-La part financée par le prêt est tenue en dollars ; son taux de conversion n'est pas publié.
+*Source*: audited financial statements of project P145699 [@worldbank-p145699]; cash accounting.
+2018/19: no statement published, amount derived from the cumulative totals printed in the
+following statements. The share financed by the loan is kept in dollars; its conversion rate is
+not published.
 
-Les deux relevés concordent à quelques pour cent près les dernières années (2022/23 : 23,9
-milliards versés selon CAPMAS ; 21,5 milliards sur les fonds du ministère des Finances plus
-129,8 millions de dollars). Dans le budget, la part propre du programme reste fondue dans la ligne
-« pension de sécurité sociale, Takāful et Karāma » du chapitre 4 (@sec-subventions).
+The two records agree to within a few per cent in recent years (2022/23: 23.9 billion paid
+according to CAPMAS; 21.5 billion from Ministry of Finance funds plus 129.8 million dollars). In
+the budget, the programme's own share remains merged in the line "social security pension,
+Takāful and Karāma" of Chapter 4 (@sec-subventions).
 
 <!-- TODO (documentaliste) : compte définitif détaillé ou budget-programme du ministère de la
 Solidarité pour isoler la ligne Takāful-Karāma du budget ; écarts annuels de 0,5 à 2,6 milliards
