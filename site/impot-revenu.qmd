@@ -40,7 +40,7 @@ one of which was never applied; the law itself has not been replaced.
 
 The tax is due on wages, on the profits of commercial, industrial and professional activities and
 on income from real estate. Its schedule is progressive by brackets. Since 2020 it is also
-progressive by *classes* of total income: above 600,000 EGP a year, the taxpayer loses the
+progressive by [*classes*](#g-classes-revenu) of total income: above 600,000 EGP a year, the taxpayer loses the
 lower brackets one by one, and above 1,200,000 EGP pays 25 % from the first pound and 27.5 %
 beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-it-breaks).
 

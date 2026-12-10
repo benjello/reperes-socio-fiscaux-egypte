@@ -50,7 +50,7 @@ the financing by the Treasury (@sec-sc-treasury) and the health insurance contri
 
 ## The contribution wage {#sec-sc-wage}
 
-Contributions are levied on the *contribution wage* (أجر الاشتراك), the monthly wage of the
+Contributions are levied on the [*contribution wage*](#g-salaire-cotisation) (أجر الاشتراك), the monthly wage of the
 insured person within a floor $w_{\min}$ and a ceiling $w_{\max}$. For a monthly wage $w$ and a
 rate $\tau$, the contribution is
 $$C = \tau \cdot \min\bigl(\max(w,\ w_{\min}),\ w_{\max}\bigr).$$

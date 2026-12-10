@@ -35,8 +35,13 @@
       règlement), *financial statement* (البيان المالي), *ration goods*, *National Organization for
       Social Insurance*, *Prime Minister's decision* (رئيس مجلس الوزراء), *Waqā'i' Miṣriyya* laissé
       en translittération ; dates des tableaux en jour/mois/année (signalé en légende).
-- [ ] Glossaire, suite : lier les termes dans `comment-constitue.qmd` et les chapitres impôts/cotisations ; ajouter les
-      termes fiscaux quand le chapitre des impôts sera écrit (IR, TVA, cotisations).
+- [x] 2026-12-10 : 6 termes fiscaux ajoutés (exonération personnelle, tranche à taux zéro,
+      réduction d'impôt 2017-2020, classes de revenu total, tableau de TVA, salaire de cotisation ;
+      12 entrées) ; liens posés sur « classes » (impot-revenu) et « contribution wage » (cotisations).
+      Synonymes arabes seulement quand lus dans les pages.
+- [ ] Glossaire, suite : lier les autres occurrences (comment-constitue.qmd, tva.qmd « table »,
+      impot-revenu « personal exemption », « zero-rate band », « tax reduction ») ; synonymes arabes
+      des termes de l'IR à relever dans les textes (art. 8 et 13 de 91/2005, loi 26/2020).
 - [ ] Ancres de registre `#r-…` pour les dates de réforme (règle 18a), lignée
       `dispositifs/takaful-karama.yml` (socle.dispositif).
 
