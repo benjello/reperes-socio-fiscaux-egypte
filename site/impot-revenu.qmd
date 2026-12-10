@@ -33,7 +33,7 @@ Egyptian pounds (EGP) per year. Revenue: tables of taxes of the
 :::
 
 This chapter covers the tax on the income of natural persons. Law No. 91 of 2005 levies it on the
-annual net income of residents, at the rates of its schedule (art. 8), after a personal exemption
+annual net income of residents, at the rates of its schedule (art. 8), after a [personal exemption](#g-exoneration-personnelle)
 granted to wage earners (art. 13, para. 1). Ten texts have rewritten the schedule since 2011,
 one of which was never applied; the law itself has not been replaced.
 
@@ -56,11 +56,11 @@ beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-
 - **The top rate has moved between 20 % and 27.5 %.** A rate of 25 % appears in 2011 above
   10 million EGP; its threshold falls to 250,000 EGP in 2013; the top rate is 22.5 % from 2017,
   25 % above 400,000 EGP from 2020, and 27.5 % above 1,200,000 EGP of income from 2023.
-- **The zero-rate band has been raised at almost every reform**, from 5,000 EGP (2005-2015) to
+- **The [zero-rate band](#g-tranche-taux-zero) has been raised at almost every reform**, from 5,000 EGP (2005-2015) to
   7,200 EGP (2017), 8,000 EGP (2018), 15,000 EGP (2020), 21,000 EGP (July 2023), 30,000 EGP (October 2023) and 40,000 EGP
   (March 2024).
 - **Since 2017, the advantages of the lower brackets are reserved for modest incomes**, first
-  through the tax reduction, then, from 2020, through the classes of total income.
+  through the [tax reduction](#g-reduction-impot), then, from 2020, through the classes of total income.
 
 All taxes together brought in 2,202 billion EGP in 2024/25, 83 % of State revenue
 (@sec-budget). The personal income tax yields 375 billion of this, 17 % of all taxes and 2.1 % of
@@ -171,8 +171,117 @@ The text of 2005 sets these rules as follows [@loi91-2005, *Gazette* p. 10-13]:
   together are exempt up to 15 % of net income or 3,000 EGP, whichever is greater. Decree-law
   No. 53 of 2014 amended this last paragraph; its text has not been read here.
 
+For **commercial and industrial activities**, net profit is gross profit less all the costs and
+expenses needed to earn it (art. 22) [@loi91-2005, *Gazette* p. 17-19]:
+
+- **Conditions** (art. 22): the charge must be linked to the activity and needed for it, and be
+  real and backed by documents, except charges that custom does not document. Since Law No. 30 of
+  2023, the documents must be electronic invoices from July 2023 and electronic receipts from
+  January 2025; the minister may extend each deadline by up to a year and exempt some charges
+  [@loi30-2023, *Gazette* p. 7].
+- **Deductible in particular** (art. 23): interest on loans used in the activity; depreciation;
+  duties and taxes other than income tax; the employer's social insurance contributions for the
+  workers and for himself; amounts set aside for private pension or savings funds, up to 20 % of
+  the wage bill; the taxpayer's disability, death or annuity insurance premiums, up to 3,000 EGP a
+  year; donations to the State and public bodies, without limit; donations to registered
+  associations, hospitals, schools and research bodies, up to 10 % of net annual profit; and
+  penalties owed under a contract.
+- **Not deductible** (art. 24): provisions and reserves; fines and damages for a felony or an
+  intentional offence; the income tax itself; interest above twice the Central Bank's discount
+  and credit rate at the start of the calendar year; and interest paid to individuals who are not
+  taxed or are exempt.
+- **Depreciation** (art. 25-26): 5 % a year of the cost of buildings, plant, ships and aircraft;
+  10 % of intangible assets, goodwill included; computers and software 50 % and all other assets
+  25 % a year of a pooled *depreciation basis* (book value, plus purchases, less depreciation and
+  disposals). A basis of 10,000 EGP or less is deducted in full. Land, works of art, antiques and
+  jewellery are not depreciated.
+- **Accelerated depreciation** (art. 27): 30 % of the cost of machinery and equipment used for
+  production, new or used, is deducted in the first tax period in which they are used; the
+  depreciation basis of art. 25 is then computed after this 30 %. The taxpayer must keep regular
+  books [@loi91-2005, *Gazette* p. 20].
+- **Bad debts** (art. 28): a debt written off is deducted if a registered accountant certifies
+  that the firm keeps regular accounts, that the debt is linked to the activity and was booked
+  before, and that it was still unpaid 18 months after falling due despite serious steps (a
+  payment order, a first-instance judgement or a claim in bankruptcy). Any amount recovered later
+  is income of the year of recovery. Law No. 151 of 2026 adds a ceiling to this rule
+  [@loi151-2026].
+- **Losses** (art. 29): a loss is set against the profits of the following years, up to the fifth;
+  what remains after that is lost.
+- **Related parties** (art. 30): when their terms differ from those between unrelated parties and
+  reduce the tax, the Authority sets the taxable profit at the *arm's length price*.
+
+These are the rules of 2005, with the 2023 wording of art. 22. In the consolidated text of 2019
+(WIPO Lex, a retyped text, not the *Gazette*), art. 27 has been amended by Law No. 17 of 2015: the
+30 % is deducted only at the taxpayer's request, and the ordinary rates of art. 25-26 apply
+otherwise. Other amendments to art. 23-30 have not been checked here.
+
+The law of 2005 exempted from tax (art. 31) [@loi91-2005, *Gazette* p. 21-22]: the profits of land
+reclamation and of poultry, bee, livestock, fish farming and fishing projects, for ten years from
+the start of the activity; for individuals, the gains on securities listed on the Egyptian
+Exchange (whose losses may be neither deducted nor carried forward), the interest on listed bonds
+and the distributions of companies and investment funds, and the interest on deposits, savings
+accounts and certificates of banks registered in Egypt, of the postal savings funds and of the
+Central Bank; and the profits of new projects financed by the Social Fund for Development, within
+the share of this financing, for five years. In the consolidated text of 2019 (last amendment:
+Decree-law No. 53 of 2014), the exemptions of listed gains and of distributions are repealed, and
+the Social Fund exemption is capped at 50 % of the annual profit and 50,000 EGP, with regular books
+required. The exemption of listed gains returned in 2026 (@sec-it-2026).
+
+For **non-commercial professions**, the tax falls on the net income of liberal and other
+professions practised independently where work is the main element, on income from intellectual
+property, and on any income outside the categories of art. 6 (art. 32) [@loi91-2005, *Gazette*
+p. 22-25]:
+
+- **Net income** (art. 33): page 23 of the *Gazette*, which carries the text of 2005, is missing
+  from the scan used here. In the consolidated text of 2019, net income includes the proceeds of
+  professional assets and goodwill; registration fees and subscriptions, taxes other than income
+  tax, contributions to the professional association's pension scheme, and life and health
+  insurance premiums for the taxpayer, spouse and minor children are deducted, the last two items
+  together up to 3,000 EGP a year. Since Law No. 30 of 2023, this ceiling is 15 % of net taxable
+  income or 10,000 EGP a year, whichever is *less* [@loi30-2023, *Gazette* p. 8].
+- **Donations** (art. 34): to the State, local units and public bodies, up to net annual income;
+  to registered associations, schools, hospitals and research bodies, up to 10 % of net annual
+  income.
+- **Costs** (art. 35): all costs needed to earn the income, backed by regular accounts; a flat
+  10 % of gross income when the taxpayer keeps no regular books. Losses are carried forward as in
+  art. 29 only with regular books.
+- **Exemptions** (art. 36): educational establishments under public supervision; the income of
+  authors and translators of books and articles, except from audio or visual adaptation; course
+  books written by university teachers for their students; works of members of the plastic
+  artists' association; and new members of a professional association, for three years from the
+  start of practice (one year for graduates of more than fifteen years), if they practise alone.
+  In the consolidated text of 2019 (last amendment: Law No. 11 of 2013), the first exemption is
+  repealed and that of new professionals is capped at 50,000 EGP of net income a year.
+
+For **real estate**, the law of 2005 taxed the income of agricultural land, built property and
+furnished units (art. 37) [@loi91-2005, *Gazette* p. 25-29]:
+
+- **Agricultural land** (art. 38): the rental value used for the land tax of Law No. 113 of 1939,
+  less 30 % for all costs; orchards above three feddans and ornamental, medicinal and aromatic
+  plants above one feddan, less 20 %.
+- **Built property** (art. 39): the rental value used for the tax of Law No. 56 of 1954, less
+  40 %, the taxpayer's own home excluded; rents actually received under the Civil Code, less 50 %.
+  Furnished units: actual rent less 50 % (art. 41). The taxpayer could opt for actual income if he
+  kept regular books (art. 40).
+- **Disposals** (art. 42): 2.5 % of the total value of any disposal of built property or of land
+  inside city limits, with no deduction. Inheritance and contributions in kind to the capital of a
+  joint-stock company held for five years are excluded; gifts other than to parents, spouse or
+  children, and usufructs or leases of more than fifty years, are taxed; forced sales and
+  expropriations are not.
+- **Exempt** (art. 43): agricultural income except as above, and desert land for ten years from
+  the date it becomes productive. The real estate taxes paid are deducted from the tax due on this
+  income (art. 45).
+
+In the consolidated text of 2019, art. 38 and 40 are repealed by Law No. 196 of 2008 on the real
+estate tax: only built property let under the Civil Code and furnished units remain, at actual
+rent less 50 % (art. 37, 39 and 41). Art. 42, as amended by Law No. 158 of 2018, excludes villages
+and requires payment within thirty days; Law No. 151 of 2026 rewrote it again (@sec-it-2026).
+
 <!-- TODO (juriste) : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (plafond des
-primes d'assurance), charges déductibles des activités (art. 22-24) et revenus fonciers. -->
+primes d'assurance) ; art. 24 point 6 (coûts de financement des revenus exonérés, texte
+modificatif non trouvé) ; textes au JO des lois 17/2015 (art. 27), 53/2014 (art. 31, 33),
+11/2013 (art. 36), 196/2008 et 158/2018 (art. 37-42), lus ici dans la consolidation WIPO 2019
+seulement ; texte de 2005 de l'art. 33 (JO p. 23 absente du scan ETA). -->
 
 ## The reforms of the schedule {#sec-it-reforms}
 

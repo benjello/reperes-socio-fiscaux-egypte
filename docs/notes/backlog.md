@@ -39,9 +39,12 @@
       réduction d'impôt 2017-2020, classes de revenu total, tableau de TVA, salaire de cotisation ;
       12 entrées) ; liens posés sur « classes » (impot-revenu) et « contribution wage » (cotisations).
       Synonymes arabes seulement quand lus dans les pages.
-- [ ] Glossaire, suite : lier les autres occurrences (comment-constitue.qmd, tva.qmd « table »,
-      impot-revenu « personal exemption », « zero-rate band », « tax reduction ») ; synonymes arabes
-      des termes de l'IR à relever dans les textes (art. 8 et 13 de 91/2005, loi 26/2020).
+- [x] 2026-12-12 : glossaire, suite — liens posés (comment-constitue : final account, financial
+      statement, fiscal year ; tva « table » ; impot-revenu : personal exemption, zero-rate band, tax
+      reduction). Synonymes arabes lus : إعفاء شخصي (art. 13/1, lois 30/2023 et 7/2024, couche
+      texte) ; الشريحة الأولى « معفاة من الضريبة » et خصم من الضريبة المستحقة (loi 82/2017, JO 24
+      مكرر (ج), p. 12, image). Les « classes » n'ont pas de nom dans 26/2020 (en-têtes de colonnes
+      « صافى الدخل الذى يتجاوز … ») : pas de synonyme arabe.
 - [x] 2026-12-11 ter : 3 termes des cotisations (pension complémentaire, assurance santé
       universelle, ticket modérateur ; 15 entrées), liés dans cotisations.qmd. Synonymes arabes :
       seulement ceux lus dans la page (pas de terme arabe relevé pour le ticket modérateur, tableau 3
@@ -209,19 +212,43 @@
       Loi 91/2005 lue en image (p. 10-13) : art. 6 (4 catégories), 9 (salaires), 11 (10 % hors
       employeur principal), 12 (pensions), 13/2-7 (cotisations, primes, avantages collectifs ;
       plafond 15 % ou 3 000 « أيهما أكبر ») ; publié dans § sec-it-calculation ; registre mis à jour.
-- [ ] IR : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (texte à trouver) ; charges
-      déductibles des activités (art. 22-24 de 91/2005) et revenus fonciers ; population couverte.
+- [x] 2026-12-13 : IR — art. 22-26 de 91/2005 lus en image (JO p. 17-19 = PDF p. 16-18) :
+      conditions, charges déductibles et non déductibles, amortissement ; art. 22 point 2 réécrit
+      par 30/2023 (JO p. 7 : factures électroniques 7/2023, reçus 1/2025). Publié dans
+      impot-revenu.qmd § sec-it-calculation. Piège noté : 30/2023 p. 8 « مادة (33/ فقرة رابعة) »
+      est l'art. 33 (professions, 15 % ou 10 000 EGP, le moindre), pas l'art. 13.
+- [x] 2026-12-14 : IR — art. 27-46 et 49 de 91/2005 lus en image (JO p. 20-30) ; état 2019 lu
+      dans la consolidation WIPO (texte recomposé, p. 19-26) ; 30/2023 p. 8 relue (art. 33 al. 4 :
+      15 % ou 10 000 EGP, le moindre). Publié dans impot-revenu.qmd § sec-it-calculation
+      (amortissement accéléré, créances, pertes, prix de pleine concurrence, exonérations art. 31,
+      professions art. 32-36, foncier art. 37-45). Registre mis à jour.
+- [ ] IR, reste : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (texte à trouver) ;
+      art. 24 point 6 (coûts de financement des revenus exonérés : version anglaise Andersen 2025,
+      texte modificatif introuvable au corpus) ; texte de 2005 de l'art. 33 (JO p. 23 absente du
+      scan ETA : essayer le scan nib.gov.eg ou le recueil ETA 2018) ; JO des lois 17/2015
+      (art. 27), 53/2014 (art. 31, 33), 11/2013 (art. 36), 196/2008 et 158/2018 (art. 37-42), lues
+      seulement dans la consolidation WIPO ; autres modifications des art. 23-30 ; art. 29 bis
+      (pertes sur titres, abrogé en 2026) ; impôt des sociétés (art. 49 : 20 % en 2005 ; 40 % et
+      40,55 % pour Canal, EGPC, BCE, pétrole) : page à créer ? ; population couverte.
 - [x] TVA (2026-12-10) : art. 2, 22, 30, 36, 38 de 67/2016 lus sur image ; art. 22/30 modifiés par
       3/2022 et 149/2026 (crédit remboursé après quatre périodes) ; sections I (tableau seul) et II
       (tableau + TVA) du tableau ; note 3 des cigarettes de 157/2025 (12 %/an pendant trois ans dès
       le 5/11/2025) ; exonérations abrogées (52 en 2022, 18 et 48 en 2025), 58 ajoutée. Publié dans
       tva.qmd (§ calculation, table, state of law, chronologie).
+- [x] 2026-12-12 : TVA — lois 208/2017 (JO n° 47 تابع du 23/11/2017) et 13/2020 (JO n° 8 مكرر (ب)
+      du 24/2/2020) lues sur les fac-similés ETA (session) : cigarettes 350/550/650 piastres (bornes
+      18 et 30 EGP) puis 400/650/700 (24 et 35) ; mu'assel 150 % (2016) → 175/150 → 200/165 ;
+      tabac chauffé 1 400 EGP/kg et liquides 2 EGP/ml dès 2020 ; tabac brut minimum 16 → 20 → 30
+      EGP/kg. Publié dans tva.qmd (étapes, `tbl-vat-cigarettes` à cinq colonnes, prose, chronologie).
 - [ ] TVA, reste : bornes des cigarettes au 29/7/2026 (première hausse au 5/11/2025 ou 2026 ?
       arrêté du Conseil des ministres ?) ; texte des postes d'exonération réécrits (2022, 2025,
-      2026) ; lois 3/2017, 208/2017, 13/2020 (citées par ETA, absentes du registre) ; prélèvement
-      de la loi 2/2018 sur les cigarettes (75 piastres + 25 tous les trois ans, art. 40) ;
-      art. 37 (imputation sur l'impôt du tableau) ; arrêtés sur le seuil de 500 000 ; règlement
-      66/2017 (conditions de déduction et de remboursement).
+      2026) ; loi 3/2017 (art. 2 al. 2, JO n° 2 مكرر (ب) du 15/1/2017 ; absente de la page ETA,
+      manshurat injoignable le 2026-12-12) ; prélèvement de la loi 2/2018 sur les cigarettes
+      (75 piastres + 25 tous les trois ans jusqu'à 150, art. 40, cité en note par la version
+      anglaise ETA) ; art. 37 (imputation sur l'impôt du tableau) ; arrêtés sur le seuil de
+      500 000 ; règlement 66/2017 (conditions de déduction et de remboursement) et ses
+      modifications : arrêtés 329/2017 (délais de déclaration, capturé), 24/2023, 417/2025 (sur la
+      page ETA, non lu) ; arrêtés 418 et 420/2025 (contrats de construction, procédures).
 - [x] 2026-12-11 (point 5) : règlement 2437/2021 art. 57, 59-60, 132-133 lus (couche texte) :
       accidents du travail 0,5-1 % selon le risque **sans barème publié**, taux réduit de moitié
       (secteur public, employeurs autorisés) ; hausse d'un point « tous les sept ans à compter du
