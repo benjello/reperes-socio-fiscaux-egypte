@@ -884,12 +884,268 @@
   "issued": {
    "date-parts": [
     [
-     2016
+     2016,
+     9,
+     7
     ]
    ]
   },
-  "note": "Egyptian Tax Authority (ETA).",
-  "URL": "https://www.eta.gov.eg/"
+  "note": "الجريدة الرسمية No. 35 مكرر (ج) of 7 September 2016; in force on 8 September 2016. Text published by the Egyptian Tax Authority (ETA).",
+  "URL": "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.67-2016.pdf"
+ },
+ {
+  "id": "dl51-2011",
+  "type": "legislation",
+  "title": "Decree-law No. 51 of 2011 (State budget 2011/12), art. 12 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     6,
+     28
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 25 مكرر (ب) of 28 June 2011, p. 29-30.",
+  "URL": "https://manshurat.org/node/10800"
+ },
+ {
+  "id": "dl101-2012",
+  "type": "legislation",
+  "title": "Decree-law No. 101 of 2012 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     12,
+     6
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 49 تابع (أ) of 6 December 2012, p. 4-5.",
+  "URL": "https://manshurat.org/node/8114"
+ },
+ {
+  "id": "loi11-2013",
+  "type": "legislation",
+  "title": "Law No. 11 of 2013 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     5,
+     18
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 20 مكرر of 18 May 2013, p. 2-3.",
+  "URL": "https://manshurat.org/node/9134"
+ },
+ {
+  "id": "dl44-2014",
+  "type": "legislation",
+  "title": "Decree-law No. 44 of 2014 imposing a temporary additional income tax",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     6,
+     4
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 22 مكرر (ج) of 4 June 2014, p. 2.",
+  "URL": "https://manshurat.org/node/10316"
+ },
+ {
+  "id": "loi82-2017",
+  "type": "legislation",
+  "title": "Law No. 82 of 2017 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     6,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 24 مكرر (ج) of 21 June 2017, p. 12-13.",
+  "URL": "https://manshurat.org/node/20864"
+ },
+ {
+  "id": "loi97-2018",
+  "type": "legislation",
+  "title": "Law No. 97 of 2018 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     23
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 25 مكرر of 23 June 2018, p. 5-6.",
+  "URL": "https://manshurat.org/node/31519"
+ },
+ {
+  "id": "loi26-2020",
+  "type": "legislation",
+  "title": "Law No. 26 of 2020 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     7
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 19 تابع of 7 May 2020, p. 10-12.",
+  "URL": "https://manshurat.org/node/66856"
+ },
+ {
+  "id": "loi30-2023",
+  "type": "legislation",
+  "title": "Law No. 30 of 2023 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     15
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 24 تابع of 15 June 2023, p. 6-7 and 21. Official electronic version published by the Egyptian Tax Authority.",
+  "URL": "https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf"
+ },
+ {
+  "id": "loi175-2023",
+  "type": "legislation",
+  "title": "Law No. 175 of 2023 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     10,
+     30
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 43 مكرر (ج) of 30 October 2023, p. 2-3.",
+  "URL": "https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-175-lsn-2023"
+ },
+ {
+  "id": "loi7-2024",
+  "type": "legislation",
+  "title": "Law No. 7 of 2024 amending the Income Tax Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 7 مكرر (أ) of 21 February 2024, p. 3-4. Read in a reproduction.",
+  "URL": "https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-7-lsn-2024"
+ },
+ {
+  "id": "loi11-1991",
+  "type": "legislation",
+  "title": "Law No. 11 of 1991 on the general sales tax",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1991,
+     5,
+     2
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 18 تابع (أ) of 2 May 1991. Read in the Amiriya compilation of 2009."
+ },
+ {
+  "id": "loi3-2022",
+  "type": "legislation",
+  "title": "Law No. 3 of 2022 amending the value added tax and stamp duty laws",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     26
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 3 مكرر (هـ) of 26 January 2022; in force the next day.",
+  "URL": "https://manshurat.org/content/tdyl-bd-hkm-qnwny-ldryb-l-lqym-lmdf-wdryb-ldmg-blqnwn-rqm-3-lsn-2022"
+ },
+ {
+  "id": "loi177-2023",
+  "type": "legislation",
+  "title": "Law No. 177 of 2023 amending the value added tax law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     4
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 44 مكرر (أ) of 4 November 2023; in force on 5 November 2023.",
+  "URL": "https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-lqym-lmdf-blqnwn-177-lsn-2023"
+ },
+ {
+  "id": "loi157-2025",
+  "type": "legislation",
+  "title": "Law No. 157 of 2025 amending the value added tax law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     17
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 29 تابع of 17 July 2025; in force the next day.",
+  "URL": "https://eta.gov.eg/sites/default/files/2025-07/vat-law_no.157.of_.2025.pdf"
+ },
+ {
+  "id": "loi149-2026",
+  "type": "legislation",
+  "title": "Law No. 149 of 2026 amending the value added tax law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     28
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 30 مكرر (أ) of 28 July 2026; in force the next day; corrigendum in No. 32 مكرر of 8 August 2026.",
+  "URL": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf"
  },
  {
   "id": "loi206-2020",
@@ -921,6 +1177,147 @@
   },
   "note": "الجريدة الرسمية No. 33 bis (أ) of 19 August 2019.",
   "URL": "https://manshurat.org/node/61247"
+ },
+ {
+  "id": "dec2437-2021",
+  "type": "legislation",
+  "title": "Prime Minister's decree No. 2437 of 2021 issuing the implementing regulations of the Social Insurance and Pensions Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9,
+     28
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 38 مكرر (ب) of 28 September 2021.",
+  "URL": "https://manshurat.org/node/74436"
+ },
+ {
+  "id": "loi8-2024",
+  "type": "legislation",
+  "title": "Law No. 8 of 2024 amending the Social Insurance and Pensions Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 7 مكرر (أ) of 21 February 2024, p. 5. Read in a reproduction.",
+  "URL": "https://manshurat.org/content/tdyl-bd-hkm-qnwn-ltmynt-ljtmy-wlmsht-blqnwn-rqm-8-lsn-2024"
+ },
+ {
+  "id": "loi2-2018",
+  "type": "legislation",
+  "title": "Law No. 2 of 2018 on the comprehensive health insurance system",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     11
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 2 تابع (ب) of 11 January 2018.",
+  "URL": "https://manshurat.org/node/22914"
+ },
+ {
+  "id": "nosi-bornes-2022",
+  "type": "webpage",
+  "title": "Minimum and maximum contribution wage from 1 January 2022 (notice of the Authority)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     4
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     9
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/4-1-2022.aspx"
+ },
+ {
+  "id": "nosi-bornes-2024",
+  "type": "webpage",
+  "title": "Minimum and maximum contribution wage from 1 January 2024 (notice of the Authority)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     17
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     9
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/2023-12-17.aspx"
+ },
+ {
+  "id": "nosi-bornes-2026",
+  "type": "webpage",
+  "title": "Minimum and maximum contribution wage from 1 January 2026 (notice of the Authority)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     30
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     9
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx"
  },
  {
   "id": "worldbank-p145699",

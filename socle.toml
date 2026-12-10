@@ -8,3 +8,7 @@ voisins = ["../socle-socio-fiscal", "../sources-mena"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
+
+# Langue de l'édition principale (lue par `socle-rendre`) : guide anglophone, comme la Jordanie.
+[rendu]
+langue = "en"

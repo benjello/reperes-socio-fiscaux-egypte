@@ -20,9 +20,14 @@
       et notices de `scripts/references.py` en anglais ; `glossaire.yml` : blocs `en:` (fr gardés) ;
       rendu `socle-rendre --lang en` (AGENTS, README, `.github/workflows/pages.yml`). Contrôle :
       cellules des tableaux et nombres du texte identiques avant/après (normalisation des formats).
+- [x] 2026-12-09 : langue de rendu au socle (choix : la langue décide, pas de couche régionale
+      MENA, trop peu de fiscalité commune) : `precis-en.csl` empaquetée et `en` dans
+      `CSL_PAR_LANGUE` ; `[rendu] langue = "en"` dans `socle.toml`, lu par `socle-rendre` ;
+      `site/precis.csl` retiré ; `socle.chiffres_arabes` (٠-٩ → 0-9). Socle non commité : le
+      `pyproject.toml` pointe vers `../socle-socio-fiscal` (path) — revenir au git après push.
 - [ ] À remonter au socle (traduction anglaise) : `glossaire.rendre_qmd` écrit en dur « Glossaire »,
-      « Synonymes : », « Voir aussi : » (restent en français dans l'annexe) ; `precis-en.csl` et `en`
-      dans `CSL_PAR_LANGUE` (socle-rendre écrit encore `site/precis.csl`, inutilisé) ;
+      « Synonymes : », « Voir aussi : » (restent en français dans l'annexe ; glossaire.py en cours
+      de modification par une autre session le 2026-12-09) ;
       `socle-check-jargon` n'a aucun motif anglais (contrôle vide en `--langue en`) ;
       `socle-verifier-liens` plante sur un `references.json` en liste (`'list' object has no
       attribute 'get'`).
@@ -30,7 +35,7 @@
       règlement), *financial statement* (البيان المالي), *ration goods*, *National Organization for
       Social Insurance*, *Prime Minister's decision* (رئيس مجلس الوزراء), *Waqā'i' Miṣriyya* laissé
       en translittération ; dates des tableaux en jour/mois/année (signalé en légende).
-- [ ] Glossaire, suite : lier les termes dans `comment-constitue.qmd` et `textes.qmd` ; ajouter les
+- [ ] Glossaire, suite : lier les termes dans `comment-constitue.qmd` et les chapitres impôts/cotisations ; ajouter les
       termes fiscaux quand le chapitre des impôts sera écrit (IR, TVA, cotisations).
 - [ ] Ancres de registre `#r-…` pour les dates de réforme (règle 18a), lignée
       `dispositifs/takaful-karama.yml` (socle.dispositif).
@@ -124,9 +129,43 @@
       écarts versements CAPMAS / transferts audités (0,5 à 2,6 Md).
 - [ ] Colonnes CAPMAS 2016/17-2018/19 : exercice présumé (bulletins 2017-2019 à relire).
 
-## Impôts et cotisations (textes.qmd)
-- [ ] Barème IR (art. 8 loi 91/2005, chaque rédaction, Gazette), TVA, cotisations de la loi
-      148/2019 ; lois 7/2024 et 8/2024 à lire (manshurat.org refusé au script).
+## Impôts et cotisations (impot-revenu.qmd, tva.qmd, cotisations.qmd)
+- [x] 2026-12-09 : textes réunis et reportés au registre sources-mena (entrées « Impôt sur le
+      revenu » avec `lignee_bareme` 2005-2024, « TVA » avec `lignee` 1991-2026, « Assurance
+      sociale » avec `bornes_salaire_cotisation` 2020-2026, nouvelle « Assurance santé universelle
+      — loi 2/2018 »).
+- [x] 2026-12-10 : plan `docs/notes/impots-cotisations-plan.md` ; `textes.qmd` remplacé par trois
+      chapitres anglais (*Personal income tax*, *Value added tax*, *Social contributions*) ;
+      `scripts/references.py` : 21 références ajoutées (lois modificatives, règlement 2437/2021,
+      loi 2/2018, communiqués NOSI) ; `socle-rendre` sans référence ni renvoi manquant ;
+      `socle-check-jargon` et `socle-check-modele` propres. Index mis à jour.
+- [x] 2026-12-10 : loi IR 30/2023 lue sur la version électronique officielle du JO (ETA,
+      `jo-loi-30-2023-ir-ar.pdf`, filigrane « صورة إلكترونية ») : barème, classes, art. 13/1
+      (15 000) confirmés p. 6-7 ; registre passé à `verifie` ; barème publié.
+- [x] 2026-12-10 : **décision humaine** sur IR 7/2024, loi 8/2024, loi 151/2026 et barème
+      d'origine de 91/2005 : **pas de publication sur reproduction**, on attend le fac-similé. Pages :
+      existence et objet des lois seulement, sans valeur (taux de 151/2026 retirés).
+- [ ] Fac-similés à trouver : IR 7/2024 (tableau prêt en commentaire dans `impot-revenu.qmd`),
+      8/2024, 151/2026 (date de publication exacte), barème d'origine de 91/2005. Pistes : pages 20+
+      de la liste des lois du MF, cc.gov.eg, laweg.net, numéro 7 مكرر (أ) de 2024 auprès d'Amiriya.
+- [ ] Rendement par impôt (IR personnes physiques, TVA et impôt du tableau) et recettes de
+      cotisations : quatrième dépouillement (exposés financiers, comptes définitifs) non lancé ;
+      versements du Trésor à l'Autorité (art. 111) à rapprocher du chapitre 4.
+- [ ] Monnaie constante (r. 8-9) : bornes de cotisation et montants fixes du tabac — il faut un
+      indice des prix calendaire (l'instantané n'a que des moyennes d'exercice, jusqu'à 2024/25).
+- [ ] IR : classes intermédiaires (600 000-1 200 000) de la loi 175/2023 à relever, avec la coquille
+      de l'en-tête « 1 000 000 » ; articles de la loi 91/2005 (catégories, charges, arrondi) ;
+      exonération personnelle avant 2013 ; population couverte.
+- [ ] TVA : articles de déduction et de remboursement ; articulation impôt du tableau / taux
+      général ; bornes de prix des cigarettes en 2026 (+12 %/an de 177/2023) ; liste des
+      exonérations en vigueur ; arrêtés sur le seuil de 500 000.
+- [ ] Cotisations : taux accidents du travail par classe de risque ; date de la première hausse
+      d'un point (art. 19) ; pension complémentaire (règl. art. 59) ; bornes 2021-2026 dans un texte
+      publié ; règlement et calendrier par gouvernorat de la loi 2/2018.
+- [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `socle-engendrer`).
+- [ ] Lacunes documentaires inchangées : décret-loi 96/2015 introuvable (grille 2015-2017) ; JO
+      d'origine des lois 91/2005 et 11/1991 ; fin de l'impôt temporaire de 44/2014.
+- [ ] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) à ajouter.
 
 ## Corrections faites en route
 - 2026-12-08 : registre sources-mena, loi 12/2021 (2019/20) — l'« écart de 10 000 EGP » entre

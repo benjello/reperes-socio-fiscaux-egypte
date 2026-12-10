@@ -1,0 +1,155 @@
+# Value added tax {#sec-vat}
+
+::: {.callout-note appearance="simple"}
+## Sources and dating
+
+Value Added Tax Law No. 67 of 2016, read on the composition of the *Official Gazette*
+(الجريدة الرسمية) published by the Egyptian Tax Authority [@loi67-2016], and the laws that amend
+it, each read in the *Gazette*: Law No. 3 of 2022 [@loi3-2022], Law No. 177 of 2023
+[@loi177-2023], Law No. 157 of 2025 [@loi157-2025] and Law No. 149 of 2026 [@loi149-2026]. The
+general sales tax law it replaced, Law No. 11 of 1991, has been read only in an official
+compilation of 2009 [@loi11-1991]. Rates in % of the taxable value; specific amounts in current
+Egyptian pounds (EGP) or piastres (100 piastres = 1 EGP).
+:::
+
+This chapter covers the value added tax (الضريبة على القيمة المضافة), levied on the supply of
+goods and services in Egypt and on imports. Law No. 67 of 2016, in force since 8 September 2016,
+sets its general rate (art. 3), its registration threshold (art. 16), a table of goods and services
+taxed at their own rates, and a list of exempt goods and services. It replaced the general sales
+tax of Law No. 11 of 1991 (art. 2 of the promulgation law).
+
+## Overview {#sec-vat-overview}
+
+The general rate has been 14 % since the financial year 2017/18. Since 2016 the law has had only
+one break, its own adoption; the later laws adjust the reduced rate, the table and the
+exemptions (@tbl-vat-stages).
+
+| Date | Text | Nature | What changes |
+|:-----|:-----|:-------|:-------------|
+| [8 September 2016](#r-vat-2016) | Law No. 67 of 2016 | break | VAT replaces the general sales tax: 13 % in 2016/17, 14 % from 2017/18; 5 % on production machinery; registration above 500,000 EGP of sales |
+| [27 January 2022](#r-vat-2022) | Law No. 3 of 2022 | adjustment | Industrial machinery: payment suspended for one year, then exempted; advertising taxed at 14 % |
+| [5 November 2023](#r-vat-2023) | Law No. 177 of 2023 | step | Tobacco: higher specific amounts on cigarettes, new rates on water-pipe tobacco, heated tobacco and liquids |
+| [18 July 2025](#r-vat-2025) | Law No. 157 of 2025 | step | Cigarettes and alcoholic drinks raised; crude oil added to the table at 10 %; construction leaves the 5 % rate |
+| [29 July 2026](#r-vat-2026) | Law No. 149 of 2026 | adjustment | 5 % rate extended to medical devices; natural gas added to the table |
+
+: Value added tax: founding law and main stages, 2016-2026 {#tbl-vat-stages}
+
+- **One general rate, 14 %**, of which one point is allocated by the law to social justice
+  programmes (art. 3).
+- **A reduced rate of 5 %**, for machinery and equipment used in production and, since 2026,
+  medical devices; construction was taxed at 5 % until 2025.
+- **A table of goods taxed at their own rates**, where tobacco carries most of the changes: the
+  fixed amount per packet of cigarettes rose from 2.75-5.25 EGP (2016) to 5.00-8.00 EGP (2025),
+  on top of 50 % of the retail price.
+
+All taxes together brought in 2,202 billion EGP in 2024/25, 83 % of State revenue
+(@sec-budget). The share of VAT in this total is not yet set out here.
+
+<!-- TODO (donnees) : rendement de la TVA et de l'impôt du tableau par exercice (exposés financiers,
+comptes définitifs) — quatrième dépouillement. -->
+
+The chapter sets out how the tax is computed (@sec-vat-calculation), its rates
+(@sec-vat-rates), the table and tobacco (@sec-vat-table), and the law in force
+(@sec-vat-state-of-law).
+
+## How the tax is computed {#sec-vat-calculation}
+
+A business registered for VAT charges the tax on its sales and deducts the tax paid on its
+purchases. Let $V$ be the taxable value of its sales over a period, $t$ the rate and $D$ the tax
+paid on its inputs; the tax it remits is $T = t\,V - D$. The final consumer bears $t\,V$ on the
+price.
+
+Registration is compulsory for businesses whose sales reach 500,000 EGP over twelve months
+(art. 16); the threshold may be changed by decree. Exports are taxed at 0 % (art. 3): the
+exporter remits no tax and deducts the tax on its inputs. Exempt goods and services, listed in an
+annex to the law (57 items in 2016: bread, milk, medicines, education…), bear no tax on their
+sale, and their seller deducts nothing.
+
+<!-- TODO (juriste) : articles de la loi 67/2016 sur la déduction de la taxe d'amont et le
+remboursement ; arrêtés modifiant le seuil de 500 000 EGP ; règlement d'exécution (arrêté 66/2017,
+modifié par l'arrêté 24/2023). -->
+
+## The rates {#sec-vat-rates}
+
+Art. 3 of Law No. 67 of 2016 sets the general rate at 13 % for the financial year 2016/17 and
+14 % from 2017/18, of which one point goes to social justice programmes. Machinery and equipment
+used in production, except buses and passenger cars, are taxed at 5 %. Law No. 149 of 2026
+rewrites art. 3 from [29 July 2026](#r-vat-2026): the general rate is unchanged, and the 5 %
+rate is extended to medical devices.
+
+| Rate | 2016 (Law 67/2016) | 2026 (Law 149/2026) |
+|:-----|:-------------------|:--------------------|
+| General | 13 % in 2016/17, 14 % from 2017/18 | 14 % |
+| Reduced | 5 %: production machinery and equipment | 5 %: production machinery and equipment, medical devices |
+| Zero | exports | exports |
+
+: Rates of art. 3 of the VAT law, 2016 and 2026 {#tbl-vat-rates}
+
+Source: Law No. 67 of 2016, art. 3 [@loi67-2016]; Law No. 149 of 2026 [@loi149-2026].
+
+Since [27 January 2022](#r-vat-2022), Law No. 3 of 2022 suspends the payment of the tax on
+industrial machinery for one year, after which the machinery is exempt (art. 28 bis), and taxes
+advertising at 14 %.
+
+## The table: tobacco and other goods {#sec-vat-table}
+
+Goods and services listed in the table annexed to the law are taxed at the rates of that table.
+In 2016 it included cigarettes, construction, biscuits and soaps (5 %) and professional services
+(10 %). Since then it has changed with each amendment: crude oil enters at 10 % and construction
+leaves in 2025 (Law No. 157 of 2025); gypsum and soaps leave and natural gas enters at 20 EGP per
+1,000 cubic feet in 2026 (Law No. 149 of 2026).
+
+<!-- TODO (juriste) : articulation entre l'impôt du tableau et le taux général (cumul ou
+substitution, poste par poste). -->
+
+Cigarettes are taxed at 50 % of the retail price plus a fixed amount per packet, which depends on
+the price band of the packet (@tbl-vat-cigarettes). The three laws that set it have each moved
+the price bands as well as the amounts.
+
+| Retail price of the packet | 2016<br>(Law 67/2016) | From 5 Nov. 2023<br>(Law 177/2023) | From 18 July 2025<br>(Law 157/2025) |
+|:---------------------------|:----:|:----:|:----:|
+| Lowest band | below 13 EGP: 2.75 | up to 31 EGP: 4.50 | up to 48 EGP: 5.00 |
+| Middle band | 13 to 23 EGP: 4.25 | 31 to 45 EGP: 7.00 | 48 to 69 EGP: 7.50 |
+| Highest band | 23 EGP and above: 5.25 | above 45 EGP: 7.50 | above 69 EGP: 8.00 |
+
+: Cigarettes: fixed amount per packet (EGP) by retail price band, on top of 50 % of the retail price, 2016-2025 {#tbl-vat-cigarettes}
+
+Source: Law No. 67 of 2016, table [@loi67-2016]; Law No. 177 of 2023 [@loi177-2023]; Law No. 157
+of 2025 [@loi157-2025]. The amounts are set in piastres by the laws (275, 425, 525; 450, 700, 750;
+500, 750, 800).
+
+Law No. 177 of 2023 also provides that the price bands rise by 12 % a year for five years. It
+taxes water-pipe tobacco (*mu'assel*) at 225 % of the price when imported and 190 % when locally
+produced, heated tobacco at 1,800 EGP per kilogram and liquids for electronic cigarettes at 4 EGP
+per millilitre. Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
+hectolitre.
+
+<!-- TODO (redacteur) : grandeurs en monnaie constante (montants fixes du tabac) une fois l'indice
+des prix calendaire disponible. -->
+
+::: {.chronologie-repliable titre="Value added tax and general sales tax: texts and rates, 1991-2026"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| 1991 []{#r-vat-1991} | break | Law No. 11 of 1991 on the general sales tax [@loi11-1991] | General sales tax on goods and on the services of a table (read in a compilation) |
+| 8 September 2016 []{#r-vat-2016} | break | Law No. 67 of 2016, art. 3, 16, table and exemptions [@loi67-2016] | Sales tax → VAT; 13 % in 2016/17, 14 % from 2017/18; 5 % production machinery; 0 % exports; registration at 500,000 EGP; 57 exempt items |
+| 27 January 2022 []{#r-vat-2022} | adjustment | Law No. 3 of 2022, art. 28 bis, table item 15 [@loi3-2022] | Industrial machinery: payment suspended, then exempt; advertising at 14 % |
+| 5 November 2023 []{#r-vat-2023} | step | Law No. 177 of 2023 [@loi177-2023] | Cigarettes 50 % + 4.50 / 7.00 / 7.50 EGP; water-pipe tobacco 225 % / 190 %; heated tobacco 1,800 EGP/kg; liquids 4 EGP/ml |
+| 18 July 2025 []{#r-vat-2025} | step | Law No. 157 of 2025 [@loi157-2025] | Cigarettes 50 % + 5.00 / 7.50 / 8.00 EGP; alcohol 2,800 / 3,600 / 4,800 EGP/hl; crude oil 10 %; construction (item 9) removed |
+| 29 July 2026 []{#r-vat-2026} | adjustment | Law No. 149 of 2026, art. 3 [@loi149-2026] | 5 % extended to medical devices; natural gas 20 EGP per 1,000 cubic feet; items 8 (gypsum) and 10 (soaps) removed |
+
+: Texts on the value added tax and the general sales tax, 1991-2026 {#tbl-vat-registre}
+
+:::
+
+## The law on 29 July 2026 {#sec-vat-state-of-law}
+
+On 29 July 2026, the day Law No. 149 of 2026 enters into force, VAT is levied at 14 % on goods and
+services that are neither exempt nor listed in the table, at 5 % on production machinery and
+equipment and on medical devices, and at 0 % on exports. Businesses register above 500,000 EGP of
+sales over twelve months. Cigarettes pay 50 % of the retail price plus 5.00, 7.50 or 8.00 EGP per
+packet according to the price band set in 2025, the bands rising by 12 % a year under Law No. 177
+of 2023.
+
+<!-- TODO (juriste) : bornes de prix des cigarettes en 2026 (règle de +12 % par an de 177/2023
+appliquée aux bornes de 157/2025 ?) ; liste des exonérations en vigueur. -->

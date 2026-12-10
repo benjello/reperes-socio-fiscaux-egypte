@@ -23,8 +23,12 @@ its publication in the *Official Gazette* (الجريدة الرسمية) or in 
   assistance.
 - **[Cash transfers: Takāful and Karāma](takaful-karama.qmd)**: laws, amounts, appropriations and
   actual payments since 2015.
-- **[Taxes and contributions: the reference laws](textes.qmd)**: state of the laws, schedules in
-  preparation.
+- **[Personal income tax](impot-revenu.qmd)**: the schedule of Law No. 91 of 2005 and its
+  reforms from 2011 to 2024.
+- **[Value added tax](tva.qmd)**: rates, the table of goods taxed at their own rates (tobacco),
+  2016-2026.
+- **[Social contributions](cotisations.qmd)**: social insurance rates and contribution wage
+  limits since 2020, and the comprehensive health insurance.
 
 ## Scope {.unnumbered}
 

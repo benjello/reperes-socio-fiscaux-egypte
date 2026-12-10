@@ -3,7 +3,7 @@
 Repères socio-fiscaux de l'Égypte, sur le socle `socle-socio-fiscal`. Conventions du socle :
 `../socle-socio-fiscal/docs/conventions/` (rédiger-un-chapitre-court, sources-citations-datation).
 
-- **Toujours `uv run`**. Rendu : `uv run socle-rendre --racine . --site site --lang en`.
+- **Toujours `uv run`**. Rendu : `uv run socle-rendre` (langue `en` lue dans `[rendu]` du `socle.toml`).
 - **Site en anglais** (« Egypt Tax-Benefit Guide », comme `jordan-tax-benefit-guide`) : pages
   rédigées en anglais, nombres à l'anglaise (1,234.5), glossaire lu dans les blocs `en:` de
   `glossaire.yml`, style de citation local `site/precis-en.csl`. Noms de fichiers et ancres

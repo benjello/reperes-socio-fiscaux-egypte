@@ -8,7 +8,9 @@ book:
   - budget.qmd
   - subventions.qmd
   - takaful-karama.qmd
-  - textes.qmd
+  - impot-revenu.qmd
+  - tva.qmd
+  - cotisations.qmd
   appendices:
   - comment-constitue.qmd
   - _glossaire.qmd

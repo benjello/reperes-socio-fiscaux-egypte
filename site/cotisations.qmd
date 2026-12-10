@@ -1,0 +1,168 @@
+# Social contributions {#sec-social-contributions}
+
+::: {.callout-note appearance="simple"}
+## Sources and dating
+
+Social Insurance and Pensions Law No. 148 of 2019 [@loi148-2019] and its implementing regulations
+(Prime Minister's decree No. 2437 of 2021) [@dec2437-2021]; Comprehensive Health Insurance Law
+No. 2 of 2018 [@loi2-2018]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
+wage limits after 2020: annual notices of the National Organization for Social Insurance
+[@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Law No. 8 of 2024 [@loi8-2024] has so
+far been read only in a reproduction. Rates in % of the contribution wage; amounts in current
+Egyptian pounds (EGP) per month.
+:::
+
+This chapter covers the contributions levied on wages and other incomes to finance social
+insurance — pensions, end-of-service gratuity, work injury, sickness and unemployment — and the
+comprehensive health insurance. Law No. 148 of 2019, in force since 1 January 2020, sets the
+rates of social insurance (art. 19, 36, 46, 70 and 86); its regulations set the limits of the
+wage on which they are levied (art. 53). Law No. 2 of 2018 sets the contributions to the new
+health insurance, introduced governorate by governorate (art. 40).
+
+## Overview {#sec-sc-overview}
+
+An employee and their employer pay together 21 % of the contribution wage for old-age,
+disability and death insurance, plus smaller contributions for the other risks. The wage on which
+they are levied lies between a floor and a ceiling, 2,700 and 16,700 EGP a month in 2026. Two
+laws have rebuilt the system since 2018 (@tbl-sc-breaks).
+
+| Date and text | Before → after | What it creates |
+|:--------------|:---------------|:----------------|
+| [January 2018](#r-sc-2018), Law No. 2 of 2018 | Health insurance under the social insurance laws → a comprehensive health insurance, extended governorate by governorate | Contributions of employees (1 %, more for dependants), employers (4 %), the self-employed (5 %) and pensioners (2 %); a contribution of 0.25 % of firms' turnover; levies on tobacco |
+| [1 January 2020](#r-sc-2020), Law No. 148 of 2019 | Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980 → one law | Old-age contribution of 21 % rising by one point every seven years up to 26 %; contribution wage between a floor and a ceiling raised each year; an annual payment of the Treasury for fifty years |
+
+: The two breaks of social contributions, 2018-2020 {#tbl-sc-breaks}
+
+- **The old-age contribution is set to rise**: 21 % of the wage in 2020, one more point every
+  seven years, shared equally between employer and employee, up to 26 % (art. 19).
+- **The limits of the contribution wage rise by 15 % a year** from 1,000 and 7,000 EGP a month in
+  2020, for seven years, then with inflation (regulations, art. 53).
+- **The Treasury pays the Authority a fixed annuity**, 160.5 billion EGP in the first year,
+  increased by 5.7 % a year for fifty years (art. 111).
+
+<!-- TODO (donnees) : recettes de cotisations de l'Autorité (الهيئة القومية للتأمين الاجتماعي) et
+de l'assurance santé universelle — comptes hors du champ du volume (budget de l'État), à
+réunir. -->
+
+The chapter sets out the contribution wage (@sec-sc-wage), the rates by risk (@sec-sc-rates),
+the financing by the Treasury (@sec-sc-treasury) and the health insurance contributions
+(@sec-sc-uhi).
+
+## The contribution wage {#sec-sc-wage}
+
+Contributions are levied on the *contribution wage* (أجر الاشتراك), the monthly wage of the
+insured person within a floor $w_{\min}$ and a ceiling $w_{\max}$. For a monthly wage $w$ and a
+rate $\tau$, the contribution is
+$$C = \tau \cdot \min\bigl(\max(w,\ w_{\min}),\ w_{\max}\bigr).$$
+Art. 53 of the regulations sets $w_{\min} = 1{,}000$ EGP and $w_{\max} = 7{,}000$ EGP on 1 January
+2020, raised by 15 % each 1 January for seven years, then according to inflation, and rounded to
+the hundred pounds. The Authority publishes the limits each year (@tbl-sc-limits).
+
+| 1 January | Floor (EGP per month) | Ceiling (EGP per month) |
+|:---------:|------:|-------:|
+| 2020 | 1,000 | 7,000 |
+| 2021 | 1,200 | 8,100 |
+| 2022 | 1,400 | 9,400 |
+| 2023 | 1,700 | 10,900 |
+| 2024 | 2,000 | 12,600 |
+| 2025 | 2,300 | 14,500 |
+| 2026 | 2,700 | 16,700 |
+
+: Limits of the monthly contribution wage, 2020-2026 {#tbl-sc-limits}
+
+Source: 2020, regulations of Law No. 148 of 2019, art. 53 [@dec2437-2021]; 2021-2026, notices of
+the National Organization for Social Insurance [@nosi-bornes-2022; @nosi-bornes-2024;
+@nosi-bornes-2026]. Each year's limits equal those of the previous year raised by 15 % and
+rounded up to the hundred pounds.
+
+For a wage of 20,000 EGP a month in 2026, the old-age contribution is levied on the ceiling:
+$C = 21\,\% \times 16{,}700 = 3{,}507$ EGP, of which 2,004 EGP by the employer (12 %) and
+1,503 EGP by the employee (9 %).
+
+<!-- TODO (redacteur) : bornes en monnaie constante (indice des prix calendaire à réunir) ;
+bornes de 2021-2026 à lire dans un texte publié (arrêté ou JO), les communiqués étant de la
+doctrine administrative. -->
+
+## The rates by risk {#sec-sc-rates}
+
+For employees (first category of art. 2), Law No. 148 of 2019 sets the following rates, levied on
+the contribution wage.
+
+| Risk | Employer | Employee | Article |
+|:-----|-------:|-------:|:-------:|
+| Old age, disability and death | 12 % | 9 % | 19 |
+| End-of-service gratuity | 1 % | 1 % | 36 |
+| Work injury: medical care (employees outside the comprehensive health insurance) | 1 % | – | 46 |
+| Work injury: cash benefits | 0.5 % to 1 % | – | 46 |
+| Sickness: medical care (outside the comprehensive health insurance) | 3 % or 3.25 % | 1 % | 70 |
+| Unemployment | 1 % | – | 86 |
+
+: Social insurance contribution rates for employees, from 1 January 2020 {#tbl-sc-rates}
+
+Source: Law No. 148 of 2019 [@loi148-2019]. The work injury rate rises from 0.5 % up to 1 %
+according to the risk of the activity, set by the regulations; the sickness rate of the employer
+is 3 % or 3.25 % according to the category of employee. Where the comprehensive health insurance
+applies, its own contributions replace the medical care contributions (@sec-sc-uhi). The
+gratuity contributions are paid into a personal account of the insured person.
+
+The old-age rate rises by one point every seven years, half for the employer and half for the
+employee, up to 26 % (art. 19). Self-employed persons and employers (second category) and
+Egyptian workers abroad (third category) pay 21 % of the income they choose from a schedule
+annexed to the regulations. For irregular workers (fourth category), the contribution is 9 % of
+the minimum contribution wage, and the Treasury adds 12 %.
+
+<!-- TODO (juriste) : taux par classe de risque des accidents du travail (règlement) ; date de la
+première hausse d'un point de l'art. 19 ; pension complémentaire (règlement art. 59, 10 %). -->
+
+::: {.chronologie-repliable titre="Social contributions: texts, rates and limits, 2018-2026"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| January 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, art. 40 and tables 1-2 [@loi2-2018] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
+| 20 August 2019 []{#r-sc-2019} | step | Law No. 148 of 2019, art. 111-114 [@loi148-2019] | Annual payment of the Treasury: 160.5 billion EGP, +5.7 % a year for fifty years |
+| 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
+| 28 September 2021 []{#r-sc-2021} | step | Decree No. 2437 of 2021, art. 53 [@dec2437-2021] | Contribution wage between 1,000 and 7,000 EGP on 1 January 2020, +15 % a year |
+| 2021-2026 []{#r-sc-limits} | adjustment | Notices of the Authority [@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026] | Limits raised each 1 January (@tbl-sc-limits) |
+| February 2024 []{#r-sc-2024} | adjustment | Law No. 8 of 2024, art. 112 [@loi8-2024] | Review of the Treasury payment (read in a reproduction) |
+
+: Texts on social contributions, 2018-2026 {#tbl-sc-registre}
+
+:::
+
+## The financing by the Treasury {#sec-sc-treasury}
+
+Art. 111 of Law No. 148 of 2019, in force the day after its publication, obliges the State
+Treasury to pay the National Organization for Social Insurance 160.5 billion EGP a year, increased
+by 5.7 % a year compounded, for fifty years. Law No. 8 of 2024 amends the rule for reviewing this
+payment (art. 112); its text has so far been read only in a reproduction, and the contributions
+are unchanged.
+
+<!-- TODO (donnees) : versements effectifs du Trésor à l'Autorité (chapitre 4 du budget,
+@sec-subventions) à rapprocher de l'art. 111. -->
+
+## Comprehensive health insurance {#sec-sc-uhi}
+
+Law No. 2 of 2018 creates a comprehensive health insurance (التأمين الصحي الشامل), applied
+gradually, governorate by governorate. Its contributions are set by art. 40 and tables 1-2.
+
+| Contributor | Rate | Base |
+|:------------|-----:|:-----|
+| Employee | 1 % | wage |
+| — for a spouse without income | + 3 % | wage |
+| — for each child or other dependant | + 1 % | wage |
+| Employer | 4 % (3 % sickness, 1 % work injury), at least 50 EGP a month | wage |
+| Employers, self-employed, liberal professions | 5 % | income |
+| Pensioner | 2 % | pension |
+| Treasury, for persons unable to pay | 5 % | national minimum wage |
+| Firms (solidarity contribution) | 0.25 % | annual turnover |
+
+: Contributions to the comprehensive health insurance, Law No. 2 of 2018 {#tbl-sc-uhi}
+
+Source: Law No. 2 of 2018, art. 40 and tables 1-2 [@loi2-2018].
+
+The law also allocates to the insurance a levy of 75 piastres on each packet of cigarettes, raised
+by 25 piastres every three years up to 1.50 EGP. The solidarity contribution of firms was not
+deductible from income tax; Law No. 151 of 2026 makes it deductible (@sec-it-2026).
+
+<!-- TODO (documentaliste) : règlement d'exécution de la loi 2/2018, tableaux 3-5 (calendrier par
+gouvernorat), gouvernorats couverts par année ; modifications de la loi. -->
