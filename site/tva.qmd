@@ -144,9 +144,21 @@ exporter remits no tax and deducts the tax on its inputs. Exempt goods and servi
 annex to the law (57 items in 2016: bread, milk, medicines, education…), bear no tax on their
 sale, and their seller deducts nothing.
 
-<!-- TODO (juriste) : articles de la loi 67/2016 sur la déduction de la taxe d'amont et le
-remboursement ; arrêtés modifiant le seuil de 500 000 EGP ; règlement d'exécution (arrêté 66/2017,
-modifié par l'arrêté 24/2023). -->
+The deduction is set by art. 22. Tax paid on inputs is deducted from the tax due on sales; what
+cannot be deducted in a period is carried over to the following periods. Three amounts are never
+deducted: the table tax (@sec-vat-table), input tax included in the cost, and tax on exempt goods
+and services. Since 2022, businesses under the simplified registration of art. 17 deduct nothing
+either.
+
+Art. 30 lists the cases in which the tax is refunded, within 45 days of a documented request:
+tax on exports, tax collected by mistake, and a credit balance carried over for more than six
+consecutive tax periods. In 2016 the tax paid on production machinery was also refunded; Law
+No. 3 of 2022 moves that machinery to the suspension of art. 28 bis. Law No. 149 of 2026 shortens
+the credit-balance period to four tax periods, and to three months for businesses with an annual
+turnover of at most 20 million EGP.
+
+<!-- TODO (juriste) : arrêtés modifiant le seuil de 500 000 EGP ; règlement d'exécution (arrêté
+66/2017, modifié par l'arrêté 24/2023) : conditions de la déduction et du remboursement. -->
 
 ## The rates {#sec-vat-rates}
 
@@ -178,8 +190,12 @@ In 2016 it included cigarettes, construction, biscuits and soaps (5 %) and profe
 leaves in 2025 (Law No. 157 of 2025); gypsum and soaps leave and natural gas enters at 20 EGP per
 1,000 cubic feet in 2026 (Law No. 149 of 2026).
 
-<!-- TODO (juriste) : articulation entre l'impôt du tableau et le taux général (cumul ou
-substitution, poste par poste). -->
+The table has two sections, and the section decides whether VAT is also due. Goods and services of
+the first section bear the table tax only: tobacco, petroleum products, the 5 % items and
+professional services. Those of the second section bear the table tax on top of VAT: in 2016,
+soft drinks, cosmetics, television sets, air conditioners and mobile telephony at 8 %, alcoholic
+drinks, and cars at 1 %, 15 % or 30 %. The table tax is due once, at the first sale or at import
+(art. 38). It is not deductible (art. 22), so it stays in the price at every later stage.
 
 Cigarettes are taxed at 50 % of the retail price plus a fixed amount per packet, which depends on
 the price band of the packet (@tbl-vat-cigarettes). The three laws that set it have each moved
@@ -197,8 +213,9 @@ Source: Law No. 67 of 2016, table [@loi67-2016]; Law No. 177 of 2023 [@loi177-20
 of 2025 [@loi157-2025]. The amounts are set in piastres by the laws (275, 425, 525; 450, 700, 750;
 500, 750, 800).
 
-Law No. 177 of 2023 also provides that the price bands rise by 12 % a year for five years. It
-taxes water-pipe tobacco (*mu'assel*) at 225 % of the price when imported and 190 % when locally
+Law No. 177 of 2023 also provides that the limits of the price bands rise by 12 % a year for five
+years. Law No. 157 of 2025 replaces that rule: the limits rise by 12 % a year for three years
+from 5 November 2025, and the Council of Ministers may lower the rate. Law No. 177 of 2023 taxes water-pipe tobacco (*mu'assel*) at 225 % of the price when imported and 190 % when locally
 produced, heated tobacco at 1,800 EGP per kilogram and liquids for electronic cigarettes at 4 EGP
 per millilitre. Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
 hectolitre.
@@ -212,10 +229,10 @@ des prix calendaire disponible. -->
 |:-------|:------|:------------------|:---------------|
 | 1991 []{#r-vat-1991} | break | Law No. 11 of 1991 on the general sales tax [@loi11-1991] | General sales tax on goods and on the services of a table (read in a compilation) |
 | 8 September 2016 []{#r-vat-2016} | break | Law No. 67 of 2016, art. 3, 16, table and exemptions [@loi67-2016] | Sales tax → VAT; 13 % in 2016/17, 14 % from 2017/18; 5 % production machinery; 0 % exports; registration at 500,000 EGP; 57 exempt items |
-| 27 January 2022 []{#r-vat-2022} | adjustment | Law No. 3 of 2022, art. 28 bis, table item 15 [@loi3-2022] | Industrial machinery: payment suspended, then exempt; advertising at 14 % |
+| 27 January 2022 []{#r-vat-2022} | adjustment | Law No. 3 of 2022, art. 22, 28 bis, 30, table item 15, exemptions [@loi3-2022] | Industrial machinery: payment suspended, then exempt; advertising at 14 %; refund of art. 30 rewritten; exempt item 52 repealed, item 58 added |
 | 5 November 2023 []{#r-vat-2023} | step | Law No. 177 of 2023 [@loi177-2023] | Cigarettes 50 % + 4.50 / 7.00 / 7.50 EGP; water-pipe tobacco 225 % / 190 %; heated tobacco 1,800 EGP/kg; liquids 4 EGP/ml |
-| 18 July 2025 []{#r-vat-2025} | step | Law No. 157 of 2025 [@loi157-2025] | Cigarettes 50 % + 5.00 / 7.50 / 8.00 EGP; alcohol 2,800 / 3,600 / 4,800 EGP/hl; crude oil 10 %; construction (item 9) removed |
-| 29 July 2026 []{#r-vat-2026} | adjustment | Law No. 149 of 2026, art. 3 [@loi149-2026] | 5 % extended to medical devices; natural gas 20 EGP per 1,000 cubic feet; items 8 (gypsum) and 10 (soaps) removed |
+| 18 July 2025 []{#r-vat-2025} | step | Law No. 157 of 2025, table and exemptions [@loi157-2025] | Cigarettes 50 % + 5.00 / 7.50 / 8.00 EGP; alcohol 2,800 / 3,600 / 4,800 EGP/hl; crude oil 10 %; construction (item 9) removed; price limits +12 % a year for three years from 5 Nov. 2025; exempt items 18 and 48 repealed |
+| 29 July 2026 []{#r-vat-2026} | adjustment | Law No. 149 of 2026, art. 3, 22, 30 [@loi149-2026] | 5 % extended to medical devices; natural gas 20 EGP per 1,000 cubic feet; items 8 (gypsum) and 10 (soaps) removed; refund of a credit balance after four tax periods instead of six |
 
 : Texts on the value added tax and the general sales tax, 1991-2026 {#tbl-vat-registre}
 
@@ -227,8 +244,13 @@ On 29 July 2026, the day Law No. 149 of 2026 enters into force, VAT is levied at
 services that are neither exempt nor listed in the table, at 5 % on production machinery and
 equipment and on medical devices, and at 0 % on exports. Businesses register above 500,000 EGP of
 sales over twelve months. Cigarettes pay 50 % of the retail price plus 5.00, 7.50 or 8.00 EGP per
-packet according to the price band set in 2025, the bands rising by 12 % a year under Law No. 177
-of 2023.
+packet according to the price band set in 2025, the limits of the bands rising by 12 % a year from
+5 November 2025 under Law No. 157 of 2025. Of the 57 exempt items of 2016, Law No. 3 of 2022
+repeals item 52 (medical vehicles for people with disabilities) and adds item 58 (Suez Canal
+Authority services to ships in transit); Law No. 157 of 2025 repeals items 18 (crude oil) and 48
+(news agencies). These laws and Law No. 149 of 2026 also rewrite other items.
 
-<!-- TODO (juriste) : bornes de prix des cigarettes en 2026 (règle de +12 % par an de 177/2023
-appliquée aux bornes de 157/2025 ?) ; liste des exonérations en vigueur. -->
+<!-- TODO (juriste) : bornes de prix des cigarettes au 29/7/2026 (première hausse de 12 % au
+5/11/2025 ou au 5/11/2026 ? arrêté du Conseil des ministres réduisant le taux ?) ; texte des
+postes d'exonération réécrits en 2022, 2025 et 2026 ; lois 3/2017, 208/2017 et 13/2020 non lues
+(peuvent modifier le tableau ou les exonérations). -->

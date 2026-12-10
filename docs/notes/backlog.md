@@ -205,9 +205,17 @@
       plafond 15 % ou 3 000 « أيهما أكبر ») ; publié dans § sec-it-calculation ; registre mis à jour.
 - [ ] IR : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (texte à trouver) ; charges
       déductibles des activités (art. 22-24 de 91/2005) et revenus fonciers ; population couverte.
-- [ ] TVA : articles de déduction et de remboursement ; articulation impôt du tableau / taux
-      général ; bornes de prix des cigarettes en 2026 (+12 %/an de 177/2023) ; liste des
-      exonérations en vigueur ; arrêtés sur le seuil de 500 000.
+- [x] TVA (2026-12-10) : art. 2, 22, 30, 36, 38 de 67/2016 lus sur image ; art. 22/30 modifiés par
+      3/2022 et 149/2026 (crédit remboursé après quatre périodes) ; sections I (tableau seul) et II
+      (tableau + TVA) du tableau ; note 3 des cigarettes de 157/2025 (12 %/an pendant trois ans dès
+      le 5/11/2025) ; exonérations abrogées (52 en 2022, 18 et 48 en 2025), 58 ajoutée. Publié dans
+      tva.qmd (§ calculation, table, state of law, chronologie).
+- [ ] TVA, reste : bornes des cigarettes au 29/7/2026 (première hausse au 5/11/2025 ou 2026 ?
+      arrêté du Conseil des ministres ?) ; texte des postes d'exonération réécrits (2022, 2025,
+      2026) ; lois 3/2017, 208/2017, 13/2020 (citées par ETA, absentes du registre) ; prélèvement
+      de la loi 2/2018 sur les cigarettes (75 piastres + 25 tous les trois ans, art. 40) ;
+      art. 37 (imputation sur l'impôt du tableau) ; arrêtés sur le seuil de 500 000 ; règlement
+      66/2017 (conditions de déduction et de remboursement).
 - [ ] Cotisations : taux accidents du travail par classe de risque ; date de la première hausse
       d'un point (art. 19) ; pension complémentaire (règl. art. 59) ; bornes 2021-2026 dans un texte
       publié ; règlement et calendrier par gouvernorat de la loi 2/2018.
