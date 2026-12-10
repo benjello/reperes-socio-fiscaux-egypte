@@ -68,7 +68,7 @@ Period covered by the Egyptian State budget: from 1 July to 30 June. "2024/25" d
 
 Annual amount deducted from the net income of wage earners before the income tax schedule applies (art. 13, para. 1 of Law No. 91 of 2005): 4,000 EGP in 2005, 9,000 EGP from 8 May 2020.
 
-*Synonymes :* exemption, art. 13.
+*Synonymes :* إعفاء شخصي, exemption, art. 13.
 
 *Voir aussi :* [Zero-rate band](#g-tranche-taux-zero).
 
@@ -108,7 +108,7 @@ Cash transfer programme created by decision No. 540 of 2015 and written into Law
 
 Reduction of the income tax created by Law No. 82 of 2017, whose rate depends on the highest bracket the income reaches: 80 %, 40 % or 5 % of the tax (85 %, 45 %, 7.5 % in 2018), none in the top bracket. Replaced in 2020 by the classes of total income.
 
-*Synonymes :* tax discount.
+*Synonymes :* خصم من الضريبة المستحقة, tax discount.
 
 *Voir aussi :* [Classes of total income](#g-classes-revenu).
 
@@ -116,6 +116,6 @@ Reduction of the income tax created by Law No. 82 of 2017, whose rate depends on
 
 First bracket of the income tax schedule (art. 8 of Law No. 91 of 2005), taxed at 0 %: 5,000 EGP from 2005 to 2015, 7,200 EGP in 2017, 15,000 EGP in 2020, 30,000 EGP in October 2023, 40,000 EGP in March 2024.
 
-*Synonymes :* tax-free band.
+*Synonymes :* الشريحة الأولى, tax-free band.
 
 *Voir aussi :* [Personal exemption](#g-exoneration-personnelle), [Classes of total income](#g-classes-revenu).

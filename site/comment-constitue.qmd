@@ -9,8 +9,8 @@ schedule is published on that basis alone.
 
 The budget figures come from two families of Ministry of Finance documents:
 
-- the **final account laws**, published in the *Gazette*, for the actual totals;
-- the **financial statement** (البيان المالي) attached to each draft budget, for the actual
+- the **[final account](#g-compte-definitif) laws**, published in the *Gazette*, for the actual totals;
+- the **[financial statement](#g-expose-financier)** (البيان المالي) attached to each draft budget, for the actual
   detail of subsidies and social benefits and for benefit amounts.
 
 Payments of social benefits come from the annual bulletins of the statistical agency (CAPMAS);
@@ -33,7 +33,7 @@ the break being stated.
 
 ## The fiscal year
 
-The fiscal year runs from 1 July to 30 June. "2024/25" denotes the fiscal year from 1 July 2024 to
+The [fiscal year](#g-exercice-budgetaire) runs from 1 July to 30 June. "2024/25" denotes the fiscal year from 1 July 2024 to
 30 June 2025. All amounts are in current Egyptian pounds (EGP).
 
 ## References {.unnumbered}
