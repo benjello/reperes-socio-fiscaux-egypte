@@ -7,8 +7,8 @@ Social Insurance and Pensions Law No. 148 of 2019 [@loi148-2019] and its impleme
 (Prime Minister's decree No. 2437 of 2021) [@dec2437-2021]; Comprehensive Health Insurance Law
 No. 2 of 2018 [@loi2-2018]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
 wage limits after 2020: annual notices of the National Organization for Social Insurance
-[@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Law No. 8 of 2024 [@loi8-2024] has so
-far been read only in a reproduction. Rates in % of the contribution wage; amounts in current
+[@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Law No. 8 of 2024 [@loi8-2024] is read
+in a retyped copy with the pagination of the *Gazette*; no image of the *Gazette* was found. Rates in % of the contribution wage; amounts in current
 Egyptian pounds (EGP) per month.
 :::
 
@@ -123,7 +123,7 @@ première hausse d'un point de l'art. 19 ; pension complémentaire (règlement a
 | 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
 | 28 September 2021 []{#r-sc-2021} | step | Decree No. 2437 of 2021, art. 53 [@dec2437-2021] | Contribution wage between 1,000 and 7,000 EGP on 1 January 2020, +15 % a year |
 | 2021-2026 []{#r-sc-limits} | adjustment | Notices of the Authority [@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026] | Limits raised each 1 January (@tbl-sc-limits) |
-| February 2024 []{#r-sc-2024} | adjustment | Law No. 8 of 2024, art. 112 [@loi8-2024] | Review of the Treasury payment (read in a reproduction) |
+| February 2024 []{#r-sc-2024} | adjustment | Law No. 8 of 2024, art. 112 [@loi8-2024] | Review of the Treasury payment every fifteen years instead of twenty |
 
 : Texts on social contributions, 2018-2026 {#tbl-sc-registre}
 
@@ -134,8 +134,12 @@ première hausse d'un point de l'art. 19 ; pension complémentaire (règlement a
 Art. 111 of Law No. 148 of 2019, in force the day after its publication, obliges the State
 Treasury to pay the National Organization for Social Insurance 160.5 billion EGP a year, increased
 by 5.7 % a year compounded, for fifty years. Law No. 8 of 2024 amends the rule for reviewing this
-payment (art. 112); its text has so far been read only in a reproduction, and the contributions
-are unchanged.
+payment (art. 112): the adequacy of the payment is reviewed every fifteen years instead of every
+twenty. In 2019, art. 112 provided for a single review after thirty years; the text that
+introduced the twenty-year review has not been identified. The contributions are unchanged.
+
+<!-- TODO (juriste) : texte qui a remplacé « بعد ثلاثين عاماً » (2019) par « كل عشرين عاماً »
+(art. 112), avant la loi 8/2024. -->
 
 The budget does not pay this annuity in a single line. According to the financial statement for
 2026/27, the Treasury bears 254,232 million EGP under art. 111 in the draft budget: 169,211 million

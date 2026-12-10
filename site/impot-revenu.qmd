@@ -24,7 +24,8 @@ Income Tax Law No. 91 of 2005 [@loi91-2005] and the laws that have rewritten its
 [@dl101-2012], Law No. 11 of 2013 [@loi11-2013], Decree-law No. 44 of 2014 [@dl44-2014], Law
 No. 82 of 2017 [@loi82-2017], Law No. 97 of 2018 [@loi97-2018], Law No. 26 of 2020
 [@loi26-2020], Law No. 30 of 2023 [@loi30-2023] and Law No. 175 of 2023 [@loi175-2023]. Law
-No. 7 of 2024 [@loi7-2024] has so far been read only in a reproduction. Amounts in current
+No. 7 of 2024 [@loi7-2024] is read in the copy published by the Egyptian Tax Authority, a retyped
+text with the pagination of the *Gazette*; no image of the *Gazette* was found. Amounts in current
 Egyptian pounds (EGP) per year. Revenue: tables of taxes of the
 [financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2015/16,
 2017/18 and 2018/19 to 2026/27 [@bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024;
@@ -56,8 +57,8 @@ beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-
   10 million EGP; its threshold falls to 250,000 EGP in 2013; the top rate is 22.5 % from 2017,
   25 % above 400,000 EGP from 2020, and 27.5 % above 1,200,000 EGP of income from 2023.
 - **The zero-rate band has been raised at almost every reform**, from 5,000 EGP (2005-2015) to
-  7,200 EGP (2017), 8,000 EGP (2018), 15,000 EGP (2020), 21,000 EGP (July 2023) and 30,000 EGP (October 2023), and again
-  in 2024.
+  7,200 EGP (2017), 8,000 EGP (2018), 15,000 EGP (2020), 21,000 EGP (July 2023), 30,000 EGP (October 2023) and 40,000 EGP
+  (March 2024).
 - **Since 2017, the advantages of the lower brackets are reserved for modest incomes**, first
   through the tax reduction, then, from 2020, through the classes of total income.
 
@@ -134,7 +135,8 @@ The tax of a resident individual results from four steps.
 1. *Net income* is computed for each category of income (wages, commercial and industrial
    activities, non-commercial professions, real estate), after the charges the law allows.
 2. For wage earners, the *personal exemption* of art. 13, para. 1 is deducted: 4,000 EGP a year
-   from July 2005, 7,000 EGP from September 2013, 9,000 EGP from May 2020, 15,000 EGP from July 2023.
+   from July 2005, 7,000 EGP from September 2013, 9,000 EGP from May 2020, 15,000 EGP from July 2023
+   and 20,000 EGP from March 2024.
 3. Total net income is rounded down to the nearest ten pounds.
 4. The *schedule* of art. 8 is applied to this income.
 
@@ -170,8 +172,7 @@ The text of 2005 sets these rules as follows [@loi91-2005, *Gazette* p. 10-13]:
   No. 53 of 2014 amended this last paragraph; its text has not been read here.
 
 <!-- TODO (juriste) : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (plafond des
-primes d'assurance), charges déductibles des activités (art. 22-24) et revenus fonciers ;
-20 000 EGP en 2024 (loi 7/2024, lue sur reproduction). -->
+primes d'assurance), charges déductibles des activités (art. 22-24) et revenus fonciers. -->
 
 ## The reforms of the schedule {#sec-it-reforms}
 
@@ -273,7 +274,7 @@ the class beginning at 900,000 EGP now ends there and starts at 20 %. Above 1,20
 income, a new class is taxed at 25 % from the first pound up to 1,200,000 EGP and 27.5 % beyond.
 The personal exemption of wage earners rises to 15,000 EGP. Law No. 175 of 2023, in force on
 [31 October 2023](#r-ir-2023), keeps this top class, removes the 2.5 % bracket and raises the
-zero-rate band to 30,000 EGP (@tbl-it-2023). Law No. 7 of 2024 rewrites the schedule again for
+zero-rate band to 30,000 EGP (@tbl-it-2023). Law No. 7 of 2024 raises the thresholds again for
 wages from March 2024 (@sec-it-state-of-law).
 
 | Total annual net income (EGP) | Taxed from the first pound at | then |
@@ -304,7 +305,7 @@ Source: Law No. 30 of 2023, art. 8 and 13 as replaced (*Gazette* p. 6-7) [@loi30
 | 1 July 2020 (wages) []{#r-ir-2020} | break | Law No. 26 of 2020 [@loi26-2020] | Classes of total income; six rates 2.5 % to 25 %; zero-rate band 15,000 EGP; personal exemption 9,000 EGP from 8 May 2020 |
 | 1 July 2023 (wages) []{#r-ir-2023a} | adjustment | Law No. 30 of 2023 [@loi30-2023] | Zero-rate band 21,000 EGP; classes up to 1,200,000 EGP; 27.5 % above 1,200,000 EGP; personal exemption 15,000 EGP |
 | 31 October 2023 []{#r-ir-2023} | adjustment | Law No. 175 of 2023 [@loi175-2023] | 2.5 % bracket removed; zero-rate band 30,000 EGP |
-| 1 March 2024 (wages) []{#r-ir-2024} | adjustment | Law No. 7 of 2024 [@loi7-2024] | Thresholds raised (read in a reproduction) |
+| 1 March 2024 (wages) []{#r-ir-2024} | adjustment | Law No. 7 of 2024 [@loi7-2024] | Zero-rate band 40,000 EGP; 10 % to 55,000; 15 % to 70,000; personal exemption 20,000 EGP |
 
 : Texts amending the schedule of the income tax, 2005-2024 {#tbl-it-registre}
 
@@ -313,10 +314,11 @@ publication. Texts that amended Law No. 91 of 2005 without touching art. 8 are n
 
 :::
 
-## The law from 31 October 2023 {#sec-it-state-of-law}
+## The law in force {#sec-it-state-of-law}
 
 From 31 October 2023, the tax follows the schedule of art. 8 of Law No. 91 of 2005 as replaced
-by Law No. 175 of 2023, the last schedule read in the *Gazette* (@tbl-it-2023).
+by Law No. 175 of 2023, the last schedule read on an image of the *Gazette* (@tbl-it-2023). Law
+No. 7 of 2024 replaces it for wages from 1 March 2024 (@tbl-it-2024).
 
 | Bracket of net income (EGP) | Rate |
 |:----------------------------|----:|
@@ -353,25 +355,29 @@ between 1,000,000 and 1,200,000 EGP without a column. We read it, like the 2023 
 replaces and Law No. 7 of 2024, as a class ending at 1,200,000 EGP. Total annual net income is
 rounded down to the nearest ten pounds.
 
-Law No. 7 of 2024 (*Gazette* No. 7 bis (أ) of 21 February 2024) replaces this schedule for
-wages from 1 March 2024. Its text has so far been read only in a reproduction; its schedule will
-be given here once checked against the *Gazette*.
+Law No. 7 of 2024 (*Gazette* No. 7 bis (أ) of 21 February 2024) replaces art. 8 and art. 13,
+para. 1 for wages from 1 March 2024, the first day of the month after its publication, and for
+other income from the tax period ending after its publication. It raises the zero-rate band to
+40,000 EGP and moves the 10 % and 15 % brackets up by 10,000 EGP; the classes of total income and
+the rates are unchanged (@tbl-it-2024). The personal exemption of wage earners rises to
+20,000 EGP.
 
-<!-- TODO (humain) : décision sur la loi 7/2024 — fac-similé à chercher, ou publication avec la
-mention « read in a reproduction ». Tableau prêt (valeurs du registre, statut reproduction) :
+| Total annual net income (EGP) | Taxed from the first pound at | then |
+|:------------------------------|:------------------------------|:-----|
+| up to 600,000 | 0 % to 40,000 | 10 % to 55,000; 15 % to 70,000; 20 % to 200,000; 22.5 % to 400,000; 25 % above |
+| 600,000 to 700,000 | 10 % to 55,000 | the same brackets from 55,000 |
+| 700,000 to 800,000 | 15 % to 70,000 | the same brackets from 70,000 |
+| 800,000 to 900,000 | 20 % to 200,000 | the same brackets from 200,000 |
+| 900,000 to 1,200,000 | 22.5 % to 400,000 | 25 % above |
+| above 1,200,000 | 25 % to 1,200,000 | 27.5 % above |
 
-| Bracket of net income (EGP) | Rate |
-|:----------------------------|----:|
-| up to 40,000 | 0 % |
-| 40,000 to 55,000 | 10 % |
-| 55,000 to 70,000 | 15 % |
-| 70,000 to 200,000 | 20 % |
-| 200,000 to 400,000 | 22.5 % |
-| above 400,000 | 25 % |
+: Schedule of art. 8 by class of total income, wages from 1 March 2024 {#tbl-it-2024}
 
-Classes : 600-700 000 commence à 10 % ; 700-800 000 à 15 % ; 800-900 000 à 20 % ;
-900 000-1 200 000 à 22,5 % ; au-delà de 1 200 000 : 25 % jusqu'à 1 200 000, 27,5 % au-delà.
-Exonération personnelle (art. 13/1) : 20 000 EGP. -->
+Source: Law No. 7 of 2024, art. 1-2 (*Gazette* No. 7 bis (أ) of 21 February 2024, p. 3-4)
+[@loi7-2024], read in the copy published by the Egyptian Tax Authority, a retyped text with the
+pagination of the *Gazette*; no image of the *Gazette* was found. The heading of the fifth class
+reads "not exceeding 1,200,000 EGP". Total annual net income is rounded down to the nearest ten
+pounds.
 
 <!-- TODO (donnees) : population couverte (contribuables salariés, part exonérée) : source à trouver. -->
 

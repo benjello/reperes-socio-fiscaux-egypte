@@ -155,13 +155,21 @@
       du 8/8/2026 (art. 42 et non 43 ; exercices 2023 et non 2022 ; art. 29 bis et non 39 bis) ;
       registre `verifie` ; § `sec-it-2026` publié (taux, forfaits, incitation de cotation) ;
       référence `loi151-2026` → JO.
-- [ ] **Question humaine** : le PDF d'ETA pour 7/2024 est le même fichier que la copie manshurat
+- [x] 2026-12-10 : **décision humaine** (réponse à la question ci-dessous) : « le mieux est
+      d'avoir une source officielle, mais on fait avec ce que l'on a et on le note ». Loi 7/2024
+      publiée (`tbl-it-2024` : 0 % jusqu'à 40 000, 10 % -55 000, 15 % -70 000 ; classes inchangées ;
+      exonération 20 000 au 1/3/2024), relue sur la couche texte ; loi 8/2024 : art. 112 publié —
+      réexamen du versement du Trésor **tous les quinze ans au lieu de vingt** (le registre disait
+      l'inverse ; texte de 2019 : « après trente ans », amendement intermédiaire non identifié).
+      Mentions « copie ETA, pas d'image du JO » dans les pages et `references.json`. Liste des
+      sources introuvables : `docs/notes/introuvables.md` (à tenir à jour).
+- [x] ~~**Question humaine**~~ (tranchée le 2026-12-10, voir ci-dessus) : le PDF d'ETA pour 7/2024 est le même fichier que la copie manshurat
       (Wondershare, sans image ; idem investinegypt.gov.eg). 149/2026 et 151/2026 (doPDF, sans
       image, publiés par ETA) sont acceptés comme `verifie`. Accepter aussi la copie ETA de 7/2024
       (et la copie manshurat de 8/2024, même numéro 7 مكرر (أ)), ou exiger une image du JO ? Image
       du numéro complet : dspace.id.com.eg, handle 123456789/3772 (Amiriya), téléchargement soumis
       à compte (401) — à ouvrir à la main si l'humain a un accès.
-- [ ] Fac-similés à trouver : IR 7/2024 (tableau prêt en commentaire dans `impot-revenu.qmd`),
+- [ ] Fac-similés à trouver (publiés sur copie, voir `introuvables.md`) : IR 7/2024,
       8/2024 (barème d'origine de 91/2005 : trouvé le 2026-12-10, voir ci-dessous). Pistes : pages 20+
       de la liste des lois du MF, cc.gov.eg, laweg.net, numéro 7 مكرر (أ) de 2024 auprès d'Amiriya.
 - [x] 2026-12-11 : rendement par impôt — série `data/series/impots-realise.csv` (instantané de
