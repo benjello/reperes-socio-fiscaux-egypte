@@ -1,0 +1,1234 @@
+annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
+2014/15,douanes,commerce_int_total,407,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
+2014/15,douanes,douanes,21867,2018/19,119,couche texte,إجمالى الضرائب الجمركية
+2014/15,douanes,douanes_ad_valorem,20955,2018/19,119,couche texte,الضرائب الجمركية القيمية
+2014/15,douanes,douanes_ad_valorem_total,20955,2018/19,119,couche texte,جملة
+2014/15,douanes,douanes_amendes,193,2018/19,119,couche texte,إيرادات الغرامات
+2014/15,douanes,douanes_exportations,180,2018/19,119,couche texte,الضرائب على الصادر
+2014/15,douanes,douanes_saisies,33,2018/19,119,couche texte,إيرادات المضبوطات
+2014/15,douanes,douanes_tabac,506,2018/19,119,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2014/15,douanes,importations_total,21460,2018/19,119,couche texte,جملة الضرائب على الواردات
+2014/15,revenu,divers_autres,465,2018/19,117,couche texte,أخرى
+2014/15,revenu,divers_bons_obligations,16682,2018/19,117,couche texte,الضرائب على األذون والسندات
+2014/15,revenu,divers_plus_values,0,2018/19,117,couche texte,ضرائب االرباح الرأسمالية
+2014/15,revenu,divers_solidarite,304,2018/19,117,couche texte,ضريبة التضامن اإلجتماعى
+2014/15,revenu,divers_total,17450,2018/19,117,couche texte,جملة
+2014/15,revenu,impots_generaux,165223,2018/19,117,couche texte,إجمالى الضرائب العامة
+2014/15,revenu,ir_commercial_industriel,10589,2018/19,117,couche texte,ضريبة النشاط التجارى والصناعى
+2014/15,revenu,ir_fonciere,279,2018/19,117,couche texte,ضريبة الثروة العقارية
+2014/15,revenu,ir_pp_total,35215,2018/19,117,couche texte,جملة
+2014/15,revenu,ir_professions,544,2018/19,117,couche texte,ضريبة النشاط المهنى غير التجارى
+2014/15,revenu,ir_salaires,23803,2018/19,117,couche texte,ضريبة المرتبات وما فى حكمها
+2014/15,revenu,is_autres_societes,38512,2018/19,117,couche texte,ضرائب باقى الشركات
+2014/15,revenu,is_banque_centrale,3691,2018/19,117,couche texte,ضرائب البنك المركزى
+2014/15,revenu,is_petrole,36000,2018/19,117,couche texte,ضرائب البترول
+2014/15,revenu,is_suez,13400,2018/19,117,couche texte,ضرائب قناة السويس
+2014/15,revenu,is_total,91603,2018/19,117,couche texte,جملة
+2014/15,revenu,rcm_banque_centrale,10228,2018/19,117,couche texte,من البنك المركزى
+2014/15,revenu,rcm_banques_commerciales,8,2018/19,117,couche texte,من البنوك التجارية
+2014/15,revenu,rcm_total,10235,2018/19,117,couche texte,جملة
+2014/15,revenu,timbre_salaires,2998,2018/19,117,couche texte,الدمغة على المرتبات
+2014/15,revenu,timbre_specifique,7721,2018/19,117,couche texte,الدمغة النوعية
+2014/15,revenu,timbre_total,10719,2018/19,117,couche texte,جملة
+2014/15,synthese,autres_impots,13335,2018/19,115,couche texte,باقى الضرائب
+2014/15,synthese,douanes,21867,2018/19,115,couche texte,الضرائب الجمركية
+2014/15,synthese,impots_generaux,165223,2018/19,115,couche texte,الضرائب العامة
+2014/15,synthese,total_impots,305957,2018/19,115,couche texte,اإلجمالى
+2014/15,synthese,tva,105532,2018/19,115,couche texte,الضريبة على القيمة المضافة
+2014/15,tva,services_autres,527,2018/19,118,couche texte,خدمات أخرى
+2014/15,tva,services_hotels,2334,2018/19,118,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2014/15,tva,services_sous_traitance,4844,2018/19,118,couche texte,خدمات التشغيل للغير
+2014/15,tva,services_telecom,4393,2018/19,118,couche texte,خدمات االتصاالت الدولية والمحلية
+2014/15,tva,services_total,12098,2018/19,118,couche texte,جملة
+2014/15,tva,tableau_autres,1543,2018/19,118,couche texte,أخـرى
+2014/15,tva,tableau_petrole,12004,2018/19,118,couche texte,المنتجات البترولية
+2014/15,tva,tableau_tabac,26463,2018/19,118,couche texte,السجائر والتبغ
+2014/15,tva,tableau_total,40009,2018/19,118,couche texte,جملة
+2014/15,tva,tva,105532,2018/19,118,couche texte,إجمالى الضريبة على القيمة المضافة
+2014/15,tva,tva_biens_importes,35010,2018/19,118,couche texte,الضريبة على السلع المستوردة
+2014/15,tva,tva_biens_locaux,18415,2018/19,118,couche texte,الضريبة على السلع المحلية
+2014/15,tva,tva_biens_total,53425,2018/19,118,couche texte,جملة
+2015/16,douanes,commerce_int_total,557,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
+2015/16,douanes,douanes,28091,2018/19,119,couche texte,إجمالى الضرائب الجمركية
+2015/16,douanes,douanes_ad_valorem,26933,2018/19,119,couche texte,الضرائب الجمركية القيمية
+2015/16,douanes,douanes_ad_valorem_total,26933,2018/19,119,couche texte,جملة
+2015/16,douanes,douanes_amendes,302,2018/19,119,couche texte,إيرادات الغرامات
+2015/16,douanes,douanes_exportations,216,2018/19,119,couche texte,الضرائب على الصادر
+2015/16,douanes,douanes_saisies,40,2018/19,119,couche texte,إيرادات المضبوطات
+2015/16,douanes,douanes_tabac,601,2018/19,119,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2015/16,douanes,importations_total,27534,2018/19,119,couche texte,جملة الضرائب على الواردات
+2015/16,revenu,divers_autres,927,2018/19,117,couche texte,أخرى
+2015/16,revenu,divers_bons_obligations,23069,2018/19,117,couche texte,الضرائب على األذون والسندات
+2015/16,revenu,divers_plus_values,0,2018/19,117,couche texte,ضرائب االرباح الرأسمالية
+2015/16,revenu,divers_solidarite,648,2018/19,117,couche texte,ضريبة التضامن اإلجتماعى
+2015/16,revenu,divers_total,24644,2018/19,117,couche texte,جملة
+2015/16,revenu,impots_generaux,190056,2018/19,117,couche texte,إجمالى الضرائب العامة
+2015/16,revenu,ir_commercial_industriel,9247,2018/19,117,couche texte,ضريبة النشاط التجارى والصناعى
+2015/16,revenu,ir_fonciere,343,2018/19,117,couche texte,ضريبة الثروة العقارية
+2015/16,revenu,ir_pp_total,38419,2018/19,117,couche texte,جملة
+2015/16,revenu,ir_professions,731,2018/19,117,couche texte,ضريبة النشاط المهنى غير التجارى
+2015/16,revenu,ir_salaires,28098,2018/19,117,couche texte,ضريبة المرتبات وما فى حكمها
+2015/16,revenu,is_autres_societes,36926,2018/19,117,couche texte,ضرائب باقى الشركات
+2015/16,revenu,is_banque_centrale,13245,2018/19,117,couche texte,ضرائب البنك المركزى
+2015/16,revenu,is_petrole,37313,2018/19,117,couche texte,ضرائب البترول
+2015/16,revenu,is_suez,14903,2018/19,117,couche texte,ضرائب قناة السويس
+2015/16,revenu,is_total,102387,2018/19,117,couche texte,جملة
+2015/16,revenu,rcm_banque_centrale,10965,2018/19,117,couche texte,من البنك المركزى
+2015/16,revenu,rcm_banques_commerciales,1,2018/19,117,couche texte,من البنوك التجارية
+2015/16,revenu,rcm_total,10966,2018/19,117,couche texte,جملة
+2015/16,revenu,timbre_salaires,3933,2018/19,117,couche texte,الدمغة على المرتبات
+2015/16,revenu,timbre_specifique,9707,2018/19,117,couche texte,الدمغة النوعية
+2015/16,revenu,timbre_total,13640,2018/19,117,couche texte,جملة
+2015/16,synthese,autres_impots,14120,2018/19,115,couche texte,باقى الضرائب
+2015/16,synthese,douanes,28091,2018/19,115,couche texte,الضرائب الجمركية
+2015/16,synthese,impots_generaux,190056,2018/19,115,couche texte,الضرائب العامة
+2015/16,synthese,total_impots,352314,2018/19,115,couche texte,اإلجمالى
+2015/16,synthese,tva,120048,2018/19,115,couche texte,الضريبة على القيمة المضافة
+2015/16,tva,services_autres,512,2018/19,118,couche texte,خدمات أخرى
+2015/16,tva,services_hotels,2157,2018/19,118,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2015/16,tva,services_sous_traitance,6845,2018/19,118,couche texte,خدمات التشغيل للغير
+2015/16,tva,services_telecom,4559,2018/19,118,couche texte,خدمات االتصاالت الدولية والمحلية
+2015/16,tva,services_total,14072,2018/19,118,couche texte,جملة
+2015/16,tva,tableau_autres,1756,2018/19,118,couche texte,أخـرى
+2015/16,tva,tableau_petrole,13181,2018/19,118,couche texte,المنتجات البترولية
+2015/16,tva,tableau_tabac,33584,2018/19,118,couche texte,السجائر والتبغ
+2015/16,tva,tableau_total,48521,2018/19,118,couche texte,جملة
+2015/16,tva,tva,120048,2018/19,118,couche texte,إجمالى الضريبة على القيمة المضافة
+2015/16,tva,tva_biens_importes,36352,2018/19,118,couche texte,الضريبة على السلع المستوردة
+2015/16,tva,tva_biens_locaux,21102,2018/19,118,couche texte,الضريبة على السلع المحلية
+2015/16,tva,tva_biens_total,57454,2018/19,118,couche texte,جملة
+2015/16,douanes,commerce_int_total,557,2019/20,96,couche texte,جملة الضرائب على التجارة الدولية
+2015/16,douanes,douanes,28091,2019/20,96,couche texte,إجمالى الضرائب الجمركية
+2015/16,douanes,douanes_ad_valorem,26933,2019/20,96,couche texte,الضرائب الجمركية القيمية
+2015/16,douanes,douanes_ad_valorem_total,26933,2019/20,96,couche texte,جملة
+2015/16,douanes,douanes_amendes,302,2019/20,96,couche texte,إيرادات الغرامات
+2015/16,douanes,douanes_exportations,216,2019/20,96,couche texte,الضرائب على الصادر
+2015/16,douanes,douanes_saisies,40,2019/20,96,couche texte,إيرادات المضبوطات
+2015/16,douanes,douanes_tabac,601,2019/20,96,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2015/16,douanes,importations_total,27534,2019/20,96,couche texte,جملة الضرائب على الواردات
+2015/16,revenu,divers_autres,927,2019/20,94,couche texte,أخرى
+2015/16,revenu,divers_bons_obligations,23069,2019/20,94,couche texte,الضرائب على الأذون والسندات
+2015/16,revenu,divers_plus_values,0,2019/20,94,couche texte,ضرائب الارباح الرأسمالية
+2015/16,revenu,divers_solidarite,648,2019/20,94,couche texte,ضريبة التضامن الإجتماعى
+2015/16,revenu,divers_total,24644,2019/20,94,couche texte,جملة
+2015/16,revenu,impots_generaux,190056,2019/20,94,couche texte,إجمالى الضرائب العامة
+2015/16,revenu,ir_commercial_industriel,9247,2019/20,94,couche texte,ضريبة النشاط التجارى والصناعى
+2015/16,revenu,ir_fonciere,343,2019/20,94,couche texte,ضريبة الثروة العقارية
+2015/16,revenu,ir_pp_total,38419,2019/20,94,couche texte,جملة
+2015/16,revenu,ir_professions,731,2019/20,94,couche texte,ضريبة النشاط المهنى غير التجارى
+2015/16,revenu,ir_salaires,28098,2019/20,94,couche texte,ضريبة المرتبات وما فى حكمها
+2015/16,revenu,is_autres_societes,36926,2019/20,94,couche texte,ضرائب باقى الشركات
+2015/16,revenu,is_banque_centrale,13245,2019/20,94,couche texte,ضرائب البنك المركزى
+2015/16,revenu,is_petrole,37313,2019/20,94,couche texte,ضرائب البترول
+2015/16,revenu,is_suez,14903,2019/20,94,couche texte,ضرائب قناة السويس
+2015/16,revenu,is_total,102387,2019/20,94,couche texte,جملة
+2015/16,revenu,rcm_banque_centrale,10965,2019/20,94,couche texte,من البنك المركزى
+2015/16,revenu,rcm_banques_commerciales,1,2019/20,94,couche texte,من البنوك التجارية
+2015/16,revenu,rcm_total,10966,2019/20,94,couche texte,جملة
+2015/16,revenu,timbre_salaires,3933,2019/20,94,couche texte,الدمغة على المرتبات
+2015/16,revenu,timbre_specifique,9707,2019/20,94,couche texte,الدمغة النوعية
+2015/16,revenu,timbre_total,13640,2019/20,94,couche texte,جملة
+2015/16,synthese,autres_impots,14121,2019/20,92,couche texte,باقى الضرائب
+2015/16,synthese,douanes,28091,2019/20,92,couche texte,الضرائب الجمركية
+2015/16,synthese,impots_generaux,190056,2019/20,92,couche texte,الضرائب العامة
+2015/16,synthese,total_impots,352315,2019/20,92,couche texte,الإجمالى
+2015/16,synthese,tva,120048,2019/20,92,couche texte,الضريبة على القيمة المضافة
+2015/16,tva,services_autres,512,2019/20,95,couche texte,خدمات أخرى
+2015/16,tva,services_hotels,2157,2019/20,95,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2015/16,tva,services_sous_traitance,6845,2019/20,95,couche texte,خدمات التشغيل للغير
+2015/16,tva,services_telecom,4559,2019/20,95,couche texte,خدمات الاتصالات الدولية والمحلية
+2015/16,tva,services_total,14072,2019/20,95,couche texte,جملة
+2015/16,tva,tableau_autres,1756,2019/20,95,couche texte,أخـرى
+2015/16,tva,tableau_petrole,13181,2019/20,95,couche texte,المنتجات البترولية
+2015/16,tva,tableau_tabac,33584,2019/20,95,couche texte,السجائر والتبغ
+2015/16,tva,tableau_total,48521,2019/20,95,couche texte,جملة
+2015/16,tva,tva,120048,2019/20,95,couche texte,إجمالى الضريبة على القيمة المضافة
+2015/16,tva,tva_biens_importes,36352,2019/20,95,couche texte,الضريبة على السلع المستوردة
+2015/16,tva,tva_biens_locaux,21102,2019/20,95,couche texte,الضريبة على السلع المحلية
+2015/16,tva,tva_biens_total,57454,2019/20,95,couche texte,جملة
+2016/17,douanes,commerce_int_total,844,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
+2016/17,douanes,douanes,34255,2018/19,119,couche texte,إجمالى الضرائب الجمركية
+2016/17,douanes,douanes_ad_valorem,32777,2018/19,119,couche texte,الضرائب الجمركية القيمية
+2016/17,douanes,douanes_ad_valorem_total,32777,2018/19,119,couche texte,جملة
+2016/17,douanes,douanes_amendes,426,2018/19,119,couche texte,إيرادات الغرامات
+2016/17,douanes,douanes_exportations,258,2018/19,119,couche texte,الضرائب على الصادر
+2016/17,douanes,douanes_saisies,160,2018/19,119,couche texte,إيرادات المضبوطات
+2016/17,douanes,douanes_tabac,634,2018/19,119,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2016/17,douanes,importations_total,33411,2018/19,119,couche texte,جملة الضرائب على الواردات
+2016/17,revenu,divers_autres,509,2018/19,117,couche texte,أخرى
+2016/17,revenu,divers_bons_obligations,30864,2018/19,117,couche texte,الضرائب على األذون والسندات
+2016/17,revenu,divers_plus_values,0,2018/19,117,couche texte,ضرائب االرباح الرأسمالية
+2016/17,revenu,divers_solidarite,680,2018/19,117,couche texte,ضريبة التضامن اإلجتماعى
+2016/17,revenu,divers_total,32053,2018/19,117,couche texte,جملة
+2016/17,revenu,impots_generaux,225655,2018/19,117,couche texte,إجمالى الضرائب العامة
+2016/17,revenu,ir_commercial_industriel,11508,2018/19,117,couche texte,ضريبة النشاط التجارى والصناعى
+2016/17,revenu,ir_fonciere,384,2018/19,117,couche texte,ضريبة الثروة العقارية
+2016/17,revenu,ir_pp_total,47235,2018/19,117,couche texte,جملة
+2016/17,revenu,ir_professions,1154,2018/19,117,couche texte,ضريبة النشاط المهنى غير التجارى
+2016/17,revenu,ir_salaires,34189,2018/19,117,couche texte,ضريبة المرتبات وما فى حكمها
+2016/17,revenu,is_autres_societes,47259,2018/19,117,couche texte,ضرائب باقى الشركات
+2016/17,revenu,is_banque_centrale,3860,2018/19,117,couche texte,ضرائب البنك المركزى
+2016/17,revenu,is_petrole,42464,2018/19,117,couche texte,ضرائب البترول
+2016/17,revenu,is_suez,22300,2018/19,117,couche texte,ضرائب قناة السويس
+2016/17,revenu,is_total,115883,2018/19,117,couche texte,جملة
+2016/17,revenu,rcm_banque_centrale,15691,2018/19,117,couche texte,من البنك المركزى
+2016/17,revenu,rcm_banques_commerciales,0,2018/19,117,couche texte,من البنوك التجارية
+2016/17,revenu,rcm_total,15691,2018/19,117,couche texte,جملة
+2016/17,revenu,timbre_salaires,3776,2018/19,117,couche texte,الدمغة على المرتبات
+2016/17,revenu,timbre_specifique,11017,2018/19,117,couche texte,الدمغة النوعية
+2016/17,revenu,timbre_total,14792,2018/19,117,couche texte,جملة
+2016/17,synthese,autres_impots,18625,2018/19,115,couche texte,باقى الضرائب
+2016/17,synthese,douanes,34255,2018/19,115,couche texte,الضرائب الجمركية
+2016/17,synthese,impots_generaux,225655,2018/19,115,couche texte,الضرائب العامة
+2016/17,synthese,total_impots,462007,2018/19,115,couche texte,اإلجمالى
+2016/17,synthese,tva,183471,2018/19,115,couche texte,الضريبة على القيمة المضافة
+2016/17,tva,services_autres,916,2018/19,118,couche texte,خدمات أخرى
+2016/17,tva,services_hotels,3061,2018/19,118,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2016/17,tva,services_sous_traitance,9563,2018/19,118,couche texte,خدمات التشغيل للغير
+2016/17,tva,services_telecom,4599,2018/19,118,couche texte,خدمات االتصاالت الدولية والمحلية
+2016/17,tva,services_total,18139,2018/19,118,couche texte,جملة
+2016/17,tva,tableau_autres,2465,2018/19,118,couche texte,أخـرى
+2016/17,tva,tableau_petrole,33072,2018/19,118,couche texte,المنتجات البترولية
+2016/17,tva,tableau_tabac,35412,2018/19,118,couche texte,السجائر والتبغ
+2016/17,tva,tableau_total,70948,2018/19,118,couche texte,جملة
+2016/17,tva,tva,183471,2018/19,118,couche texte,إجمالى الضريبة على القيمة المضافة
+2016/17,tva,tva_biens_importes,61694,2018/19,118,couche texte,الضريبة على السلع المستوردة
+2016/17,tva,tva_biens_locaux,32690,2018/19,118,couche texte,الضريبة على السلع المحلية
+2016/17,tva,tva_biens_total,94384,2018/19,118,couche texte,جملة
+2016/17,douanes,commerce_int_total,844,2019/20,96,couche texte,جملة الضرائب على التجارة الدولية
+2016/17,douanes,douanes,34255,2019/20,96,couche texte,إجمالى الضرائب الجمركية
+2016/17,douanes,douanes_ad_valorem,32777,2019/20,96,couche texte,الضرائب الجمركية القيمية
+2016/17,douanes,douanes_ad_valorem_total,32777,2019/20,96,couche texte,جملة
+2016/17,douanes,douanes_amendes,426,2019/20,96,couche texte,إيرادات الغرامات
+2016/17,douanes,douanes_exportations,258,2019/20,96,couche texte,الضرائب على الصادر
+2016/17,douanes,douanes_saisies,160,2019/20,96,couche texte,إيرادات المضبوطات
+2016/17,douanes,douanes_tabac,634,2019/20,96,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2016/17,douanes,importations_total,33411,2019/20,96,couche texte,جملة الضرائب على الواردات
+2016/17,revenu,divers_autres,509,2019/20,94,couche texte,أخرى
+2016/17,revenu,divers_bons_obligations,30864,2019/20,94,couche texte,الضرائب على الأذون والسندات
+2016/17,revenu,divers_plus_values,0,2019/20,94,couche texte,ضرائب الارباح الرأسمالية
+2016/17,revenu,divers_solidarite,680,2019/20,94,couche texte,ضريبة التضامن الإجتماعى
+2016/17,revenu,divers_total,32053,2019/20,94,couche texte,جملة
+2016/17,revenu,impots_generaux,225655,2019/20,94,couche texte,إجمالى الضرائب العامة
+2016/17,revenu,ir_commercial_industriel,11508,2019/20,94,couche texte,ضريبة النشاط التجارى والصناعى
+2016/17,revenu,ir_fonciere,384,2019/20,94,couche texte,ضريبة الثروة العقارية
+2016/17,revenu,ir_pp_total,47235,2019/20,94,couche texte,جملة
+2016/17,revenu,ir_professions,1154,2019/20,94,couche texte,ضريبة النشاط المهنى غير التجارى
+2016/17,revenu,ir_salaires,34189,2019/20,94,couche texte,ضريبة المرتبات وما فى حكمها
+2016/17,revenu,is_autres_societes,47259,2019/20,94,couche texte,ضرائب باقى الشركات
+2016/17,revenu,is_banque_centrale,3860,2019/20,94,couche texte,ضرائب البنك المركزى
+2016/17,revenu,is_petrole,42464,2019/20,94,couche texte,ضرائب البترول
+2016/17,revenu,is_suez,22300,2019/20,94,couche texte,ضرائب قناة السويس
+2016/17,revenu,is_total,115883,2019/20,94,couche texte,جملة
+2016/17,revenu,rcm_banque_centrale,15691,2019/20,94,couche texte,من البنك المركزى
+2016/17,revenu,rcm_banques_commerciales,0,2019/20,94,couche texte,من البنوك التجارية
+2016/17,revenu,rcm_total,15691,2019/20,94,couche texte,جملة
+2016/17,revenu,timbre_salaires,3776,2019/20,94,couche texte,الدمغة على المرتبات
+2016/17,revenu,timbre_specifique,11017,2019/20,94,couche texte,الدمغة النوعية
+2016/17,revenu,timbre_total,14792,2019/20,94,couche texte,جملة
+2016/17,synthese,autres_impots,18625,2019/20,92,couche texte,باقى الضرائب
+2016/17,synthese,douanes,34255,2019/20,92,couche texte,الضرائب الجمركية
+2016/17,synthese,impots_generaux,225655,2019/20,92,couche texte,الضرائب العامة
+2016/17,synthese,total_impots,462007,2019/20,92,couche texte,الإجمالى
+2016/17,synthese,tva,183471,2019/20,92,couche texte,الضريبة على القيمة المضافة
+2016/17,tva,services_autres,916,2019/20,95,couche texte,خدمات أخرى
+2016/17,tva,services_hotels,3061,2019/20,95,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2016/17,tva,services_sous_traitance,9563,2019/20,95,couche texte,خدمات التشغيل للغير
+2016/17,tva,services_telecom,4599,2019/20,95,couche texte,خدمات الاتصالات الدولية والمحلية
+2016/17,tva,services_total,18139,2019/20,95,couche texte,جملة
+2016/17,tva,tableau_autres,2465,2019/20,95,couche texte,أخـرى
+2016/17,tva,tableau_petrole,33072,2019/20,95,couche texte,المنتجات البترولية
+2016/17,tva,tableau_tabac,35412,2019/20,95,couche texte,السجائر والتبغ
+2016/17,tva,tableau_total,70948,2019/20,95,couche texte,جملة
+2016/17,tva,tva,183471,2019/20,95,couche texte,إجمالى الضريبة على القيمة المضافة
+2016/17,tva,tva_biens_importes,61694,2019/20,95,couche texte,الضريبة على السلع المستوردة
+2016/17,tva,tva_biens_locaux,32690,2019/20,95,couche texte,الضريبة على السلع المحلية
+2016/17,tva,tva_biens_total,94384,2019/20,95,couche texte,جملة
+2016/17,douanes,commerce_int_total,844,2020/21,115,couche texte,جملة الضرائب على التجارة الدولية
+2016/17,douanes,douanes,34255,2020/21,115,couche texte,إجمالى الضرائب الجمركية
+2016/17,douanes,douanes_ad_valorem,32777,2020/21,115,couche texte,الضرائب الجمركية القيمية
+2016/17,douanes,douanes_ad_valorem_total,32777,2020/21,115,couche texte,جملة
+2016/17,douanes,douanes_amendes,426,2020/21,115,couche texte,إيرادات الغرامات
+2016/17,douanes,douanes_exportations,258,2020/21,115,couche texte,الضرائب على الصادر
+2016/17,douanes,douanes_saisies,160,2020/21,115,couche texte,إيرادات المضبوطات
+2016/17,douanes,douanes_tabac,634,2020/21,115,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2016/17,douanes,importations_total,33411,2020/21,115,couche texte,جملة الضرائب على الواردات
+2016/17,revenu,divers_autres,509,2020/21,113,couche texte,أخرى
+2016/17,revenu,divers_bons_obligations,30864,2020/21,113,couche texte,الضرائب على الأذون والسندات
+2016/17,revenu,divers_contrepartie_exonerations,0,2020/21,113,couche texte,المحصل مقابل الإعفاءات الضريبية
+2016/17,revenu,divers_plus_values,0,2020/21,113,couche texte,ضرائب الارباح الرأسمالية
+2016/17,revenu,divers_solidarite,680,2020/21,113,couche texte,ضريبة التضامن الإجتماعى
+2016/17,revenu,divers_total,32053,2020/21,113,couche texte,جملة
+2016/17,revenu,impots_generaux,225655,2020/21,113,couche texte,إجمالى الضرائب العامة
+2016/17,revenu,ir_commercial_industriel,11508,2020/21,113,couche texte,ضريبة النشاط التجارى والصناعى
+2016/17,revenu,ir_fonciere,384,2020/21,113,couche texte,ضريبة الثروة العقارية
+2016/17,revenu,ir_pp_total,47235,2020/21,113,couche texte,جملة
+2016/17,revenu,ir_professions,1154,2020/21,113,couche texte,ضريبة النشاط المهنى غير التجارى
+2016/17,revenu,ir_salaires,34189,2020/21,113,couche texte,ضريبة المرتبات وما فى حكمها
+2016/17,revenu,is_autres_societes,47259,2020/21,113,"couche texte éclatée, relue sur la page",
+2016/17,revenu,is_banque_centrale,3860,2020/21,113,couche texte,ضرائب البنك المركزى
+2016/17,revenu,is_petrole,42464,2020/21,113,couche texte,ضرائب البترول
+2016/17,revenu,is_suez,22300,2020/21,113,couche texte,ضرائب قناة السويس
+2016/17,revenu,is_total,115883,2020/21,113,couche texte,جملة
+2016/17,revenu,rcm_banque_centrale,15691,2020/21,113,couche texte,من البنك المركزى
+2016/17,revenu,rcm_banques_commerciales,0,2020/21,113,couche texte,من البنوك التجارية
+2016/17,revenu,rcm_total,15691,2020/21,113,couche texte,جملة
+2016/17,revenu,timbre_salaires,3776,2020/21,113,couche texte,الدمغة على المرتبات
+2016/17,revenu,timbre_specifique,11017,2020/21,113,couche texte,الدمغة النوعية
+2016/17,revenu,timbre_total,14792,2020/21,113,couche texte,جملة
+2016/17,synthese,autres_impots,18626,2020/21,111,couche texte,باقى الضرائب
+2016/17,synthese,douanes,34255,2020/21,111,couche texte,الضرائب الجمركية
+2016/17,synthese,impots_generaux,225655,2020/21,111,couche texte,الضرائب العامة
+2016/17,synthese,total_impots,462008,2020/21,111,couche texte,الإجمالى
+2016/17,synthese,tva,183471,2020/21,111,couche texte,الضريبة على القيمة المضافة
+2016/17,tva,services_autres,916,2020/21,114,couche texte,خدمات أخرى
+2016/17,tva,services_hotels,3061,2020/21,114,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2016/17,tva,services_sous_traitance,9563,2020/21,114,couche texte,خدمات التشغيل للغير
+2016/17,tva,services_telecom,4599,2020/21,114,couche texte,خدمات الاتصالات الدولية والمحلية
+2016/17,tva,services_total,18139,2020/21,114,couche texte,جملة
+2016/17,tva,tableau_autres,2465,2020/21,114,couche texte,أخـرى
+2016/17,tva,tableau_petrole,33072,2020/21,114,couche texte,المنتجات البترولية
+2016/17,tva,tableau_tabac,35412,2020/21,114,couche texte,السجائر والتبغ
+2016/17,tva,tableau_total,70948,2020/21,114,couche texte,جملة
+2016/17,tva,tva,183471,2020/21,114,couche texte,إجمالى الضريبة على القيمة المضافة
+2016/17,tva,tva_biens_importes,61694,2020/21,114,couche texte,الضريبة على السلع المستوردة
+2016/17,tva,tva_biens_locaux,32690,2020/21,114,couche texte,الضريبة على السلع المحلية
+2016/17,tva,tva_biens_total,94384,2020/21,114,couche texte,جملة
+2017/18,douanes,commerce_int_total,1059,2019/20,96,couche texte,جملة الضرائب على التجارة الدولية
+2017/18,douanes,douanes,37908,2019/20,96,couche texte,إجمالى الضرائب الجمركية
+2017/18,douanes,douanes_ad_valorem,36246,2019/20,96,couche texte,الضرائب الجمركية القيمية
+2017/18,douanes,douanes_ad_valorem_total,36246,2019/20,96,couche texte,جملة
+2017/18,douanes,douanes_amendes,558,2019/20,96,couche texte,إيرادات الغرامات
+2017/18,douanes,douanes_exportations,429,2019/20,96,couche texte,الضرائب على الصادر
+2017/18,douanes,douanes_saisies,73,2019/20,96,couche texte,إيرادات المضبوطات
+2017/18,douanes,douanes_tabac,603,2019/20,96,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2017/18,douanes,importations_total,36848,2019/20,96,couche texte,جملة الضرائب على الواردات
+2017/18,revenu,divers_autres,662,2019/20,94,couche texte,أخرى
+2017/18,revenu,divers_bons_obligations,43722,2019/20,94,couche texte,الضرائب على الأذون والسندات
+2017/18,revenu,divers_plus_values,51,2019/20,94,couche texte,ضرائب الارباح الرأسمالية
+2017/18,revenu,divers_solidarite,800,2019/20,94,couche texte,ضريبة التضامن الإجتماعى
+2017/18,revenu,divers_total,45234,2019/20,94,couche texte,جملة
+2017/18,revenu,impots_generaux,304367,2019/20,94,couche texte,إجمالى الضرائب العامة
+2017/18,revenu,ir_commercial_industriel,16815,2019/20,94,couche texte,ضريبة النشاط التجارى والصناعى
+2017/18,revenu,ir_fonciere,399,2019/20,94,couche texte,ضريبة الثروة العقارية
+2017/18,revenu,ir_pp_total,59841,2019/20,94,couche texte,جملة
+2017/18,revenu,ir_professions,1650,2019/20,94,couche texte,ضريبة النشاط المهنى غير التجارى
+2017/18,revenu,ir_salaires,40976,2019/20,94,couche texte,ضريبة المرتبات وما فى حكمها
+2017/18,revenu,is_autres_societes,60776,2019/20,94,couche texte,ضرائب باقى الشركات
+2017/18,revenu,is_banque_centrale,0,2019/20,94,couche texte,ضرائب البنك المركزى
+2017/18,revenu,is_petrole,51976,2019/20,94,couche texte,ضرائب البترول
+2017/18,revenu,is_suez,29900,2019/20,94,couche texte,ضرائب قناة السويس
+2017/18,revenu,is_total,142652,2019/20,94,couche texte,جملة
+2017/18,revenu,rcm_banque_centrale,38497,2019/20,94,couche texte,من البنك المركزى
+2017/18,revenu,rcm_banques_commerciales,0,2019/20,94,couche texte,من البنوك التجارية
+2017/18,revenu,rcm_total,38497,2019/20,94,couche texte,جملة
+2017/18,revenu,timbre_salaires,4683,2019/20,94,couche texte,الدمغة على المرتبات
+2017/18,revenu,timbre_specifique,13459,2019/20,94,couche texte,الدمغة النوعية
+2017/18,revenu,timbre_total,18142,2019/20,94,couche texte,جملة
+2017/18,synthese,autres_impots,25518,2019/20,92,couche texte,باقى الضرائب
+2017/18,synthese,douanes,37908,2019/20,92,couche texte,الضرائب الجمركية
+2017/18,synthese,impots_generaux,304367,2019/20,92,couche texte,الضرائب العامة
+2017/18,synthese,total_impots,629302,2019/20,92,couche texte,الإجمالى
+2017/18,synthese,tva,261510,2019/20,92,couche texte,الضريبة على القيمة المضافة
+2017/18,tva,services_autres,1460,2019/20,95,couche texte,خدمات أخرى
+2017/18,tva,services_hotels,5894,2019/20,95,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2017/18,tva,services_sous_traitance,15819,2019/20,95,couche texte,خدمات التشغيل للغير
+2017/18,tva,services_telecom,6065,2019/20,95,couche texte,خدمات الاتصالات الدولية والمحلية
+2017/18,tva,services_total,29238,2019/20,95,couche texte,جملة
+2017/18,tva,tableau_autres,13109,2019/20,95,couche texte,أخـرى
+2017/18,tva,tableau_petrole,40470,2019/20,95,couche texte,المنتجات البترولية
+2017/18,tva,tableau_tabac,51654,2019/20,95,couche texte,السجائر والتبغ
+2017/18,tva,tableau_total,105234,2019/20,95,couche texte,جملة
+2017/18,tva,tva,261510,2019/20,95,couche texte,إجمالى الضريبة على القيمة المضافة
+2017/18,tva,tva_biens_importes,83939,2019/20,95,couche texte,الضريبة على السلع المستوردة
+2017/18,tva,tva_biens_locaux,43099,2019/20,95,couche texte,الضريبة على السلع المحلية
+2017/18,tva,tva_biens_total,127038,2019/20,95,couche texte,جملة
+2017/18,douanes,commerce_int_total,1059,2020/21,115,couche texte,جملة الضرائب على التجارة الدولية
+2017/18,douanes,douanes,37908,2020/21,115,couche texte,إجمالى الضرائب الجمركية
+2017/18,douanes,douanes_ad_valorem,36246,2020/21,115,couche texte,الضرائب الجمركية القيمية
+2017/18,douanes,douanes_ad_valorem_total,36246,2020/21,115,couche texte,جملة
+2017/18,douanes,douanes_amendes,558,2020/21,115,couche texte,إيرادات الغرامات
+2017/18,douanes,douanes_exportations,429,2020/21,115,couche texte,الضرائب على الصادر
+2017/18,douanes,douanes_saisies,73,2020/21,115,couche texte,إيرادات المضبوطات
+2017/18,douanes,douanes_tabac,603,2020/21,115,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2017/18,douanes,importations_total,36848,2020/21,115,couche texte,جملة الضرائب على الواردات
+2017/18,revenu,divers_autres,662,2020/21,113,couche texte,أخرى
+2017/18,revenu,divers_bons_obligations,43722,2020/21,113,couche texte,الضرائب على الأذون والسندات
+2017/18,revenu,divers_contrepartie_exonerations,0,2020/21,113,couche texte,المحصل مقابل الإعفاءات الضريبية
+2017/18,revenu,divers_plus_values,51,2020/21,113,couche texte,ضرائب الارباح الرأسمالية
+2017/18,revenu,divers_solidarite,800,2020/21,113,couche texte,ضريبة التضامن الإجتماعى
+2017/18,revenu,divers_total,45234,2020/21,113,couche texte,جملة
+2017/18,revenu,impots_generaux,304367,2020/21,113,couche texte,إجمالى الضرائب العامة
+2017/18,revenu,ir_commercial_industriel,16815,2020/21,113,couche texte,ضريبة النشاط التجارى والصناعى
+2017/18,revenu,ir_fonciere,399,2020/21,113,couche texte,ضريبة الثروة العقارية
+2017/18,revenu,ir_pp_total,59841,2020/21,113,couche texte,جملة
+2017/18,revenu,ir_professions,1650,2020/21,113,couche texte,ضريبة النشاط المهنى غير التجارى
+2017/18,revenu,ir_salaires,40976,2020/21,113,couche texte,ضريبة المرتبات وما فى حكمها
+2017/18,revenu,is_autres_societes,60776,2020/21,113,"couche texte éclatée, relue sur la page",
+2017/18,revenu,is_banque_centrale,0,2020/21,113,couche texte,ضرائب البنك المركزى
+2017/18,revenu,is_petrole,51976,2020/21,113,couche texte,ضرائب البترول
+2017/18,revenu,is_suez,29900,2020/21,113,couche texte,ضرائب قناة السويس
+2017/18,revenu,is_total,142652,2020/21,113,couche texte,جملة
+2017/18,revenu,rcm_banque_centrale,38497,2020/21,113,couche texte,من البنك المركزى
+2017/18,revenu,rcm_banques_commerciales,0,2020/21,113,couche texte,من البنوك التجارية
+2017/18,revenu,rcm_total,38497,2020/21,113,couche texte,جملة
+2017/18,revenu,timbre_salaires,4683,2020/21,113,couche texte,الدمغة على المرتبات
+2017/18,revenu,timbre_specifique,13459,2020/21,113,couche texte,الدمغة النوعية
+2017/18,revenu,timbre_total,18142,2020/21,113,couche texte,جملة
+2017/18,synthese,autres_impots,25518,2020/21,111,couche texte,باقى الضرائب
+2017/18,synthese,douanes,37908,2020/21,111,couche texte,الضرائب الجمركية
+2017/18,synthese,impots_generaux,304367,2020/21,111,couche texte,الضرائب العامة
+2017/18,synthese,total_impots,629302,2020/21,111,couche texte,الإجمالى
+2017/18,synthese,tva,261510,2020/21,111,couche texte,الضريبة على القيمة المضافة
+2017/18,tva,services_autres,1460,2020/21,114,couche texte,خدمات أخرى
+2017/18,tva,services_hotels,5894,2020/21,114,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2017/18,tva,services_sous_traitance,15819,2020/21,114,couche texte,خدمات التشغيل للغير
+2017/18,tva,services_telecom,6065,2020/21,114,couche texte,خدمات الاتصالات الدولية والمحلية
+2017/18,tva,services_total,29238,2020/21,114,couche texte,جملة
+2017/18,tva,tableau_autres,13109,2020/21,114,couche texte,أخـرى
+2017/18,tva,tableau_petrole,40470,2020/21,114,couche texte,المنتجات البترولية
+2017/18,tva,tableau_tabac,51654,2020/21,114,couche texte,السجائر والتبغ
+2017/18,tva,tableau_total,105234,2020/21,114,couche texte,جملة
+2017/18,tva,tva,261510,2020/21,114,couche texte,إجمالى الضريبة على القيمة المضافة
+2017/18,tva,tva_biens_importes,83939,2020/21,114,couche texte,الضريبة على السلع المستوردة
+2017/18,tva,tva_biens_locaux,43099,2020/21,114,couche texte,الضريبة على السلع المحلية
+2017/18,tva,tva_biens_total,127038,2020/21,114,couche texte,جملة
+2017/18,douanes,commerce_int_total,1059,2021/22,140,couche texte,جملة الضرائب على التجارة الدولية
+2017/18,douanes,douanes,37908,2021/22,140,couche texte,إجمالى الضرائب الجمركية
+2017/18,douanes,douanes_ad_valorem,36246,2021/22,140,couche texte,الضرائب الجمركية القيمية
+2017/18,douanes,douanes_ad_valorem_total,36246,2021/22,140,couche texte,جملة
+2017/18,douanes,douanes_amendes,558,2021/22,140,couche texte,إيرادات الغرامات
+2017/18,douanes,douanes_exportations,429,2021/22,140,couche texte,الضرائب على الصادر
+2017/18,douanes,douanes_saisies,73,2021/22,140,couche texte,إيرادات المضبوطات
+2017/18,douanes,douanes_tabac,603,2021/22,140,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2017/18,douanes,importations_total,36848,2021/22,140,couche texte,جملة الضرائب على الواردات
+2017/18,revenu,divers_autres,662,2021/22,138,couche texte,أخرى
+2017/18,revenu,divers_bons_obligations,43722,2021/22,138,couche texte,الضرائب على الأذون والسندات
+2017/18,revenu,divers_plus_values,51,2021/22,138,couche texte,ضرائب الارباح الرأسمالية
+2017/18,revenu,divers_solidarite,800,2021/22,138,couche texte,ضريبة التضامن الإجتماعى
+2017/18,revenu,divers_total,45234,2021/22,138,couche texte,جملة
+2017/18,revenu,impots_generaux,304367,2021/22,138,couche texte,إجمالى الضرائب العامة
+2017/18,revenu,ir_commercial_industriel,16815,2021/22,138,couche texte,ضريبة النشاط التجارى والصناعى
+2017/18,revenu,ir_fonciere,399,2021/22,138,couche texte,ضريبة الثروة العقارية
+2017/18,revenu,ir_pp_total,59841,2021/22,138,couche texte,جملة
+2017/18,revenu,ir_professions,1650,2021/22,138,couche texte,ضريبة النشاط المهنى غير التجارى
+2017/18,revenu,ir_salaires,40976,2021/22,138,couche texte,ضريبة المرتبات وما فى حكمها
+2017/18,revenu,is_autres_societes,60776,2021/22,138,couche texte,ضرائب باقى الشركات
+2017/18,revenu,is_banque_centrale,0,2021/22,138,couche texte,ضرائب البنك المركزى
+2017/18,revenu,is_petrole,51976,2021/22,138,couche texte,ضرائب البترول
+2017/18,revenu,is_suez,29900,2021/22,138,couche texte,ضرائب قناة السويس
+2017/18,revenu,is_total,142652,2021/22,138,couche texte,جملة
+2017/18,revenu,rcm_banque_centrale,38497,2021/22,138,couche texte,من البنك المركزى
+2017/18,revenu,rcm_banques_commerciales,0,2021/22,138,couche texte,من البنوك التجارية
+2017/18,revenu,rcm_total,38497,2021/22,138,couche texte,جملة
+2017/18,revenu,timbre_salaires,4683,2021/22,138,couche texte,الدمغة على المرتبات
+2017/18,revenu,timbre_specifique,13459,2021/22,138,couche texte,الدمغة النوعية
+2017/18,revenu,timbre_total,18142,2021/22,138,couche texte,جملة
+2017/18,synthese,autres_impots,25518,2021/22,135,couche texte,باقى الضرائب
+2017/18,synthese,douanes,37908,2021/22,135,couche texte,الضرائب الجمركية
+2017/18,synthese,impots_generaux,304367,2021/22,135,couche texte,الضرائب العامة
+2017/18,synthese,total_impots,629302,2021/22,135,couche texte,الإجمالى
+2017/18,synthese,tva,261510,2021/22,135,couche texte,الضريبة على القيمة المضافة
+2017/18,tva,services_autres,1460,2021/22,139,couche texte,خدمات أخرى
+2017/18,tva,services_hotels,5894,2021/22,139,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2017/18,tva,services_sous_traitance,15819,2021/22,139,couche texte,خدمات التشغيل للغير
+2017/18,tva,services_telecom,6065,2021/22,139,couche texte,خدمات الاتصالات الدولية والمحلية
+2017/18,tva,services_total,29238,2021/22,139,couche texte,جملة
+2017/18,tva,tableau_autres,13109,2021/22,139,couche texte,أخـرى
+2017/18,tva,tableau_petrole,40470,2021/22,139,couche texte,المنتجات البترولية
+2017/18,tva,tableau_tabac,51654,2021/22,139,couche texte,السجائر والتبغ
+2017/18,tva,tableau_total,105234,2021/22,139,couche texte,جملة
+2017/18,tva,tva,261510,2021/22,139,couche texte,إجمالى الضريبة على القيمة المضافة
+2017/18,tva,tva_biens_importes,83939,2021/22,139,couche texte,الضريبة على السلع المستوردة
+2017/18,tva,tva_biens_locaux,43099,2021/22,139,couche texte,الضريبة على السلع المحلية
+2017/18,tva,tva_biens_total,127038,2021/22,139,couche texte,جملة
+2018/19,douanes,commerce_int_total,1025,2020/21,115,couche texte,جملة الضرائب على التجارة الدولية
+2018/19,douanes,douanes,42020,2020/21,115,couche texte,إجمالى الضرائب الجمركية
+2018/19,douanes,douanes_ad_valorem,40344,2020/21,115,couche texte,الضرائب الجمركية القيمية
+2018/19,douanes,douanes_ad_valorem_total,40344,2020/21,115,couche texte,جملة
+2018/19,douanes,douanes_amendes,525,2020/21,115,couche texte,إيرادات الغرامات
+2018/19,douanes,douanes_exportations,427,2020/21,115,couche texte,الضرائب على الصادر
+2018/19,douanes,douanes_saisies,73,2020/21,115,couche texte,إيرادات المضبوطات
+2018/19,douanes,douanes_tabac,651,2020/21,115,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2018/19,douanes,importations_total,40995,2020/21,115,couche texte,جملة الضرائب على الواردات
+2018/19,revenu,divers_autres,1170,2020/21,113,couche texte,أخرى
+2018/19,revenu,divers_bons_obligations,46928,2020/21,113,couche texte,الضرائب على الأذون والسندات
+2018/19,revenu,divers_contrepartie_exonerations,0,2020/21,113,couche texte,المحصل مقابل الإعفاءات الضريبية
+2018/19,revenu,divers_plus_values,57,2020/21,113,couche texte,ضرائب الارباح الرأسمالية
+2018/19,revenu,divers_solidarite,625,2020/21,113,couche texte,ضريبة التضامن الإجتماعى
+2018/19,revenu,divers_total,48780,2020/21,113,couche texte,جملة
+2018/19,revenu,impots_generaux,350938,2020/21,113,couche texte,إجمالى الضرائب العامة
+2018/19,revenu,ir_commercial_industriel,24657,2020/21,113,couche texte,ضريبة النشاط التجارى والصناعى
+2018/19,revenu,ir_fonciere,867,2020/21,113,couche texte,ضريبة الثروة العقارية
+2018/19,revenu,ir_pp_total,84968,2020/21,113,couche texte,جملة
+2018/19,revenu,ir_professions,2506,2020/21,113,couche texte,ضريبة النشاط المهنى غير التجارى
+2018/19,revenu,ir_salaires,56938,2020/21,113,couche texte,ضريبة المرتبات وما فى حكمها
+2018/19,revenu,is_autres_societes,85763,2020/21,113,"couche texte éclatée, relue sur la page",
+2018/19,revenu,is_banque_centrale,0,2020/21,113,couche texte,ضرائب البنك المركزى
+2018/19,revenu,is_petrole,42532,2020/21,113,couche texte,ضرائب البترول
+2018/19,revenu,is_suez,34480,2020/21,113,couche texte,ضرائب قناة السويس
+2018/19,revenu,is_total,162775,2020/21,113,couche texte,جملة
+2018/19,revenu,rcm_banque_centrale,34526,2020/21,113,couche texte,من البنك المركزى
+2018/19,revenu,rcm_banques_commerciales,12,2020/21,113,couche texte,من البنوك التجارية
+2018/19,revenu,rcm_total,34538,2020/21,113,couche texte,جملة
+2018/19,revenu,timbre_salaires,2243,2020/21,113,couche texte,الدمغة على المرتبات
+2018/19,revenu,timbre_specifique,17634,2020/21,113,couche texte,الدمغة النوعية
+2018/19,revenu,timbre_total,19878,2020/21,113,couche texte,جملة
+2018/19,synthese,autres_impots,34194,2020/21,111,couche texte,باقى الضرائب
+2018/19,synthese,douanes,42020,2020/21,111,couche texte,الضرائب الجمركية
+2018/19,synthese,impots_generaux,350938,2020/21,111,couche texte,الضرائب العامة
+2018/19,synthese,total_impots,736121,2020/21,111,couche texte,الإجمالى
+2018/19,synthese,tva,308969,2020/21,111,couche texte,الضريبة على القيمة المضافة
+2018/19,tva,services_autres,2238,2020/21,114,couche texte,خدمات أخرى
+2018/19,tva,services_hotels,7127,2020/21,114,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2018/19,tva,services_sous_traitance,24048,2020/21,114,couche texte,خدمات التشغيل للغير
+2018/19,tva,services_telecom,8915,2020/21,114,couche texte,خدمات الاتصالات الدولية والمحلية
+2018/19,tva,services_total,42328,2020/21,114,couche texte,جملة
+2018/19,tva,tableau_autres,13417,2020/21,114,couche texte,أخـرى
+2018/19,tva,tableau_petrole,41484,2020/21,114,couche texte,المنتجات البترولية
+2018/19,tva,tableau_tabac,56389,2020/21,114,couche texte,السجائر والتبغ
+2018/19,tva,tableau_total,111290,2020/21,114,couche texte,جملة
+2018/19,tva,tva,308969,2020/21,114,couche texte,إجمالى الضريبة على القيمة المضافة
+2018/19,tva,tva_biens_importes,105000,2020/21,114,couche texte,الضريبة على السلع المستوردة
+2018/19,tva,tva_biens_locaux,50351,2020/21,114,couche texte,الضريبة على السلع المحلية
+2018/19,tva,tva_biens_total,155351,2020/21,114,couche texte,جملة
+2018/19,douanes,commerce_int_total,1025,2021/22,140,couche texte,جملة الضرائب على التجارة الدولية
+2018/19,douanes,douanes,42020,2021/22,140,couche texte,إجمالى الضرائب الجمركية
+2018/19,douanes,douanes_ad_valorem,40344,2021/22,140,couche texte,الضرائب الجمركية القيمية
+2018/19,douanes,douanes_ad_valorem_total,40344,2021/22,140,couche texte,جملة
+2018/19,douanes,douanes_amendes,525,2021/22,140,couche texte,إيرادات الغرامات
+2018/19,douanes,douanes_exportations,427,2021/22,140,couche texte,الضرائب على الصادر
+2018/19,douanes,douanes_saisies,73,2021/22,140,couche texte,إيرادات المضبوطات
+2018/19,douanes,douanes_tabac,651,2021/22,140,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2018/19,douanes,importations_total,40995,2021/22,140,couche texte,جملة الضرائب على الواردات
+2018/19,revenu,divers_autres,1170,2021/22,138,couche texte,أخرى
+2018/19,revenu,divers_bons_obligations,46928,2021/22,138,couche texte,الضرائب على الأذون والسندات
+2018/19,revenu,divers_plus_values,57,2021/22,138,couche texte,ضرائب الارباح الرأسمالية
+2018/19,revenu,divers_solidarite,625,2021/22,138,couche texte,ضريبة التضامن الإجتماعى
+2018/19,revenu,divers_total,48780,2021/22,138,couche texte,جملة
+2018/19,revenu,impots_generaux,350938,2021/22,138,couche texte,إجمالى الضرائب العامة
+2018/19,revenu,ir_commercial_industriel,24657,2021/22,138,couche texte,ضريبة النشاط التجارى والصناعى
+2018/19,revenu,ir_fonciere,867,2021/22,138,couche texte,ضريبة الثروة العقارية
+2018/19,revenu,ir_pp_total,84968,2021/22,138,couche texte,جملة
+2018/19,revenu,ir_professions,2506,2021/22,138,couche texte,ضريبة النشاط المهنى غير التجارى
+2018/19,revenu,ir_salaires,56938,2021/22,138,couche texte,ضريبة المرتبات وما فى حكمها
+2018/19,revenu,is_autres_societes,85763,2021/22,138,couche texte,ضرائب باقى الشركات
+2018/19,revenu,is_banque_centrale,0,2021/22,138,couche texte,ضرائب البنك المركزى
+2018/19,revenu,is_petrole,42532,2021/22,138,couche texte,ضرائب البترول
+2018/19,revenu,is_suez,34480,2021/22,138,couche texte,ضرائب قناة السويس
+2018/19,revenu,is_total,162775,2021/22,138,couche texte,جملة
+2018/19,revenu,rcm_banque_centrale,34526,2021/22,138,couche texte,من البنك المركزى
+2018/19,revenu,rcm_banques_commerciales,12,2021/22,138,couche texte,من البنوك التجارية
+2018/19,revenu,rcm_total,34538,2021/22,138,couche texte,جملة
+2018/19,revenu,timbre_salaires,2243,2021/22,138,couche texte,الدمغة على المرتبات
+2018/19,revenu,timbre_specifique,17634,2021/22,138,couche texte,الدمغة النوعية
+2018/19,revenu,timbre_total,19878,2021/22,138,couche texte,جملة
+2018/19,synthese,autres_impots,34194,2021/22,135,couche texte,باقى الضرائب
+2018/19,synthese,douanes,42020,2021/22,135,couche texte,الضرائب الجمركية
+2018/19,synthese,impots_generaux,350938,2021/22,135,couche texte,الضرائب العامة
+2018/19,synthese,total_impots,736121,2021/22,135,couche texte,الإجمالى
+2018/19,synthese,tva,308969,2021/22,135,couche texte,الضريبة على القيمة المضافة
+2018/19,tva,services_autres,2238,2021/22,139,couche texte,خدمات أخرى
+2018/19,tva,services_hotels,7127,2021/22,139,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2018/19,tva,services_sous_traitance,24048,2021/22,139,couche texte,خدمات التشغيل للغير
+2018/19,tva,services_telecom,8915,2021/22,139,couche texte,خدمات الاتصالات الدولية والمحلية
+2018/19,tva,services_total,42328,2021/22,139,couche texte,جملة
+2018/19,tva,tableau_autres,13417,2021/22,139,couche texte,أخـرى
+2018/19,tva,tableau_petrole,41484,2021/22,139,couche texte,المنتجات البترولية
+2018/19,tva,tableau_tabac,56389,2021/22,139,couche texte,السجائر والتبغ
+2018/19,tva,tableau_total,111290,2021/22,139,couche texte,جملة
+2018/19,tva,tva,308969,2021/22,139,couche texte,إجمالى الضريبة على القيمة المضافة
+2018/19,tva,tva_biens_importes,105000,2021/22,139,couche texte,الضريبة على السلع المستوردة
+2018/19,tva,tva_biens_locaux,50351,2021/22,139,couche texte,الضريبة على السلع المحلية
+2018/19,tva,tva_biens_total,155351,2021/22,139,couche texte,جملة
+2018/19,douanes,commerce_int_total,1025,2022/23,133,couche texte,جملة الضرائب على التجارة الدولية
+2018/19,douanes,douanes,42020,2022/23,133,couche texte,إجمالى الضرائب الجمركية
+2018/19,douanes,douanes_ad_valorem,40344,2022/23,133,couche texte,الضرائب الجمركية القيمية
+2018/19,douanes,douanes_ad_valorem_total,40344,2022/23,133,couche texte,جملة
+2018/19,douanes,douanes_amendes,525,2022/23,133,couche texte,إيرادات الغرامات
+2018/19,douanes,douanes_exportations,427,2022/23,133,couche texte,الضرائب على الصادر
+2018/19,douanes,douanes_saisies,73,2022/23,133,couche texte,إيرادات المضبوطات
+2018/19,douanes,douanes_tabac,651,2022/23,133,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2018/19,douanes,importations_total,40995,2022/23,133,couche texte,جملة الضرائب على الواردات
+2018/19,revenu,divers_autres,1170,2022/23,131,couche texte,أخرى
+2018/19,revenu,divers_bons_obligations,46928,2022/23,131,couche texte,الضرائب على األذون والسندات
+2018/19,revenu,divers_plus_values,57,2022/23,131,couche texte,ضرائب االرباح الرأسمالية
+2018/19,revenu,divers_solidarite,625,2022/23,131,couche texte,ضريبة التضامن اإلجتماعى
+2018/19,revenu,divers_total,48780,2022/23,131,couche texte,جملة
+2018/19,revenu,impots_generaux,350938,2022/23,131,couche texte,إجمالى الضرائب العامة
+2018/19,revenu,ir_commercial_industriel,24657,2022/23,131,couche texte,ضريبة النشاط التجارى والصناعى
+2018/19,revenu,ir_fonciere,867,2022/23,131,couche texte,ضريبة الثروة العقارية
+2018/19,revenu,ir_pp_total,84968,2022/23,131,couche texte,جملة
+2018/19,revenu,ir_professions,2506,2022/23,131,couche texte,ضريبة النشاط المهنى غير التجارى
+2018/19,revenu,ir_salaires,56938,2022/23,131,couche texte,ضريبة المرتبات وما فى حكمها
+2018/19,revenu,is_autres_societes,85763,2022/23,131,couche texte,ضرائب باقى الشركات
+2018/19,revenu,is_petrole,42532,2022/23,131,couche texte,ضرائب البترول
+2018/19,revenu,is_suez,34480,2022/23,131,couche texte,ضرائب قناة السويس
+2018/19,revenu,is_total,162775,2022/23,131,couche texte,جملة
+2018/19,revenu,rcm_banque_centrale,34526,2022/23,131,couche texte,من البنك المركزى
+2018/19,revenu,rcm_banques_commerciales,12,2022/23,131,couche texte,من البنوك التجارية
+2018/19,revenu,rcm_total,34538,2022/23,131,couche texte,جملة
+2018/19,revenu,timbre_salaires,2243,2022/23,131,couche texte,الدمغة على المرتبات
+2018/19,revenu,timbre_specifique,17634,2022/23,131,couche texte,الدمغة النوعية
+2018/19,revenu,timbre_total,19878,2022/23,131,couche texte,جملة
+2018/19,synthese,autres_impots,34194,2022/23,129,couche texte,باقى الضرائب
+2018/19,synthese,douanes,42020,2022/23,129,couche texte,الضرائب الجمركية
+2018/19,synthese,impots_generaux,350938,2022/23,129,couche texte,الضرائب العامة
+2018/19,synthese,total_impots,736121,2022/23,129,couche texte,اإلجمالى
+2018/19,synthese,tva,308969,2022/23,129,couche texte,الضريبة على القيمة المضافة
+2018/19,tva,services_autres,2238,2022/23,132,couche texte,خدمات أخرى
+2018/19,tva,services_hotels,7127,2022/23,132,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2018/19,tva,services_sous_traitance,24048,2022/23,132,couche texte,خدمات التشغيل للغير
+2018/19,tva,services_telecom,8915,2022/23,132,couche texte,خدمات االتصاالت الدولية والمحلية
+2018/19,tva,services_total,42328,2022/23,132,couche texte,جملة
+2018/19,tva,tableau_autres,13417,2022/23,132,couche texte,أخـرى
+2018/19,tva,tableau_petrole,41484,2022/23,132,couche texte,المنتجات البترولية
+2018/19,tva,tableau_tabac,56389,2022/23,132,couche texte,السجائر والتبغ
+2018/19,tva,tableau_total,111290,2022/23,132,couche texte,جملة
+2018/19,tva,tva,308969,2022/23,132,couche texte,إجمالى الضريبة على القيمة المضافة
+2018/19,tva,tva_biens_importes,105000,2022/23,132,couche texte,الضريبة على السلع المستوردة
+2018/19,tva,tva_biens_locaux,50351,2022/23,132,couche texte,الضريبة على السلع المحلية
+2018/19,tva,tva_biens_total,155351,2022/23,132,couche texte,جملة
+2019/20,douanes,commerce_int_total,928,2021/22,140,couche texte,جملة الضرائب على التجارة الدولية
+2019/20,douanes,douanes,32572,2021/22,140,couche texte,إجمالى الضرائب الجمركية
+2019/20,douanes,douanes_ad_valorem,31106,2021/22,140,couche texte,الضرائب الجمركية القيمية
+2019/20,douanes,douanes_ad_valorem_total,31106,2021/22,140,couche texte,جملة
+2019/20,douanes,douanes_amendes,491,2021/22,140,couche texte,إيرادات الغرامات
+2019/20,douanes,douanes_exportations,354,2021/22,140,couche texte,الضرائب على الصادر
+2019/20,douanes,douanes_saisies,82,2021/22,140,couche texte,إيرادات المضبوطات
+2019/20,douanes,douanes_tabac,538,2021/22,140,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2019/20,douanes,importations_total,31644,2021/22,140,couche texte,جملة الضرائب على الواردات
+2019/20,revenu,divers_autres,607,2021/22,138,couche texte,أخرى
+2019/20,revenu,divers_bons_obligations,48972,2021/22,138,couche texte,الضرائب على الأذون والسندات
+2019/20,revenu,divers_plus_values,10,2021/22,138,couche texte,ضرائب الارباح الرأسمالية
+2019/20,revenu,divers_solidarite,675,2021/22,138,couche texte,ضريبة التضامن الإجتماعى
+2019/20,revenu,divers_total,50264,2021/22,138,couche texte,جملة
+2019/20,revenu,impots_generaux,382758,2021/22,138,couche texte,إجمالى الضرائب العامة
+2019/20,revenu,ir_commercial_industriel,28672,2021/22,138,couche texte,ضريبة النشاط التجارى والصناعى
+2019/20,revenu,ir_fonciere,1044,2021/22,138,couche texte,ضريبة الثروة العقارية
+2019/20,revenu,ir_pp_total,96536,2021/22,138,couche texte,جملة
+2019/20,revenu,ir_professions,2798,2021/22,138,couche texte,ضريبة النشاط المهنى غير التجارى
+2019/20,revenu,ir_salaires,64022,2021/22,138,couche texte,ضريبة المرتبات وما فى حكمها
+2019/20,revenu,is_autres_societes,119625,2021/22,138,couche texte,ضرائب باقى الشركات
+2019/20,revenu,is_banque_centrale,0,2021/22,138,couche texte,ضرائب البنك المركزى
+2019/20,revenu,is_petrole,26337,2021/22,138,couche texte,ضرائب البترول
+2019/20,revenu,is_suez,42913,2021/22,138,couche texte,ضرائب قناة السويس
+2019/20,revenu,is_total,188875,2021/22,138,couche texte,جملة
+2019/20,revenu,rcm_banque_centrale,30579,2021/22,138,couche texte,من البنك المركزى
+2019/20,revenu,rcm_banques_commerciales,0,2021/22,138,couche texte,من البنوك التجارية
+2019/20,revenu,rcm_total,30579,2021/22,138,couche texte,جملة
+2019/20,revenu,timbre_salaires,1486,2021/22,138,couche texte,الدمغة على المرتبات
+2019/20,revenu,timbre_specifique,15018,2021/22,138,couche texte,الدمغة النوعية
+2019/20,revenu,timbre_total,16504,2021/22,138,couche texte,جملة
+2019/20,synthese,autres_impots,30289,2021/22,135,couche texte,باقى الضرائب
+2019/20,synthese,douanes,32572,2021/22,135,couche texte,الضرائب الجمركية
+2019/20,synthese,impots_generaux,382758,2021/22,135,couche texte,الضرائب العامة
+2019/20,synthese,total_impots,739633,2021/22,135,couche texte,الإجمالى
+2019/20,synthese,tva,294013,2021/22,135,couche texte,الضريبة على القيمة المضافة
+2019/20,tva,services_autres,1403,2021/22,139,couche texte,خدمات أخرى
+2019/20,tva,services_hotels,5478,2021/22,139,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2019/20,tva,services_sous_traitance,28190,2021/22,139,couche texte,خدمات التشغيل للغير
+2019/20,tva,services_telecom,10393,2021/22,139,couche texte,خدمات الاتصالات الدولية والمحلية
+2019/20,tva,services_total,45464,2021/22,139,couche texte,جملة
+2019/20,tva,tableau_autres,11544,2021/22,139,couche texte,أخـرى
+2019/20,tva,tableau_petrole,27599,2021/22,139,couche texte,المنتجات البترولية
+2019/20,tva,tableau_tabac,61141,2021/22,139,couche texte,السجائر والتبغ
+2019/20,tva,tableau_total,100283,2021/22,139,couche texte,جملة
+2019/20,tva,tva,294013,2021/22,139,couche texte,إجمالى الضريبة على القيمة المضافة
+2019/20,tva,tva_biens_importes,95249,2021/22,139,couche texte,الضريبة على السلع المستوردة
+2019/20,tva,tva_biens_locaux,53017,2021/22,139,couche texte,الضريبة على السلع المحلية
+2019/20,tva,tva_biens_total,148266,2021/22,139,couche texte,جملة
+2019/20,douanes,commerce_int_total,928,2022/23,133,couche texte,جملة الضرائب على التجارة الدولية
+2019/20,douanes,douanes,32572,2022/23,133,couche texte,إجمالى الضرائب الجمركية
+2019/20,douanes,douanes_ad_valorem,31106,2022/23,133,couche texte,الضرائب الجمركية القيمية
+2019/20,douanes,douanes_ad_valorem_total,31106,2022/23,133,couche texte,جملة
+2019/20,douanes,douanes_amendes,491,2022/23,133,couche texte,إيرادات الغرامات
+2019/20,douanes,douanes_exportations,354,2022/23,133,couche texte,الضرائب على الصادر
+2019/20,douanes,douanes_saisies,82,2022/23,133,couche texte,إيرادات المضبوطات
+2019/20,douanes,douanes_tabac,538,2022/23,133,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2019/20,douanes,importations_total,31644,2022/23,133,couche texte,جملة الضرائب على الواردات
+2019/20,revenu,divers_autres,607,2022/23,131,couche texte,أخرى
+2019/20,revenu,divers_bons_obligations,48972,2022/23,131,couche texte,الضرائب على األذون والسندات
+2019/20,revenu,divers_plus_values,10,2022/23,131,couche texte,ضرائب االرباح الرأسمالية
+2019/20,revenu,divers_solidarite,675,2022/23,131,couche texte,ضريبة التضامن اإلجتماعى
+2019/20,revenu,divers_total,50264,2022/23,131,couche texte,جملة
+2019/20,revenu,impots_generaux,382758,2022/23,131,couche texte,إجمالى الضرائب العامة
+2019/20,revenu,ir_commercial_industriel,28672,2022/23,131,couche texte,ضريبة النشاط التجارى والصناعى
+2019/20,revenu,ir_fonciere,1044,2022/23,131,couche texte,ضريبة الثروة العقارية
+2019/20,revenu,ir_pp_total,96536,2022/23,131,couche texte,جملة
+2019/20,revenu,ir_professions,2798,2022/23,131,couche texte,ضريبة النشاط المهنى غير التجارى
+2019/20,revenu,ir_salaires,64022,2022/23,131,couche texte,ضريبة المرتبات وما فى حكمها
+2019/20,revenu,is_autres_societes,119625,2022/23,131,couche texte,ضرائب باقى الشركات
+2019/20,revenu,is_petrole,26337,2022/23,131,couche texte,ضرائب البترول
+2019/20,revenu,is_suez,42913,2022/23,131,couche texte,ضرائب قناة السويس
+2019/20,revenu,is_total,188875,2022/23,131,couche texte,جملة
+2019/20,revenu,rcm_banque_centrale,30579,2022/23,131,couche texte,من البنك المركزى
+2019/20,revenu,rcm_banques_commerciales,0,2022/23,131,couche texte,من البنوك التجارية
+2019/20,revenu,rcm_total,30579,2022/23,131,couche texte,جملة
+2019/20,revenu,timbre_salaires,1486,2022/23,131,couche texte,الدمغة على المرتبات
+2019/20,revenu,timbre_specifique,15018,2022/23,131,couche texte,الدمغة النوعية
+2019/20,revenu,timbre_total,16504,2022/23,131,couche texte,جملة
+2019/20,synthese,autres_impots,30099,2022/23,129,couche texte,باقى الضرائب
+2019/20,synthese,douanes,32572,2022/23,129,couche texte,الضرائب الجمركية
+2019/20,synthese,impots_generaux,382758,2022/23,129,couche texte,الضرائب العامة
+2019/20,synthese,total_impots,739443,2022/23,129,couche texte,اإلجمالى
+2019/20,synthese,tva,294013,2022/23,129,couche texte,الضريبة على القيمة المضافة
+2019/20,tva,services_autres,1403,2022/23,132,couche texte,خدمات أخرى
+2019/20,tva,services_hotels,5478,2022/23,132,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2019/20,tva,services_sous_traitance,28190,2022/23,132,couche texte,خدمات التشغيل للغير
+2019/20,tva,services_telecom,10393,2022/23,132,couche texte,خدمات االتصاالت الدولية والمحلية
+2019/20,tva,services_total,45464,2022/23,132,couche texte,جملة
+2019/20,tva,tableau_autres,11544,2022/23,132,couche texte,أخـرى
+2019/20,tva,tableau_petrole,27599,2022/23,132,couche texte,المنتجات البترولية
+2019/20,tva,tableau_tabac,61141,2022/23,132,couche texte,السجائر والتبغ
+2019/20,tva,tableau_total,100283,2022/23,132,couche texte,جملة
+2019/20,tva,tva,294013,2022/23,132,couche texte,إجمالى الضريبة على القيمة المضافة
+2019/20,tva,tva_biens_importes,95249,2022/23,132,couche texte,الضريبة على السلع المستوردة
+2019/20,tva,tva_biens_locaux,53017,2022/23,132,couche texte,الضريبة على السلع المحلية
+2019/20,tva,tva_biens_total,148266,2022/23,132,couche texte,جملة
+2019/20,douanes,commerce_int_total,928,2023/24,141,couche texte,جملة الضرائب على التجارة الدولية
+2019/20,douanes,douanes,32572,2023/24,141,couche texte,إجمالى الضرائب الجمركية
+2019/20,douanes,douanes_ad_valorem,31106,2023/24,141,couche texte,الضرائب الجمركية القيمية
+2019/20,douanes,douanes_ad_valorem_total,31106,2023/24,141,couche texte,جملة
+2019/20,douanes,douanes_amendes,491,2023/24,141,couche texte,إيرادات الغرامات
+2019/20,douanes,douanes_exportations,354,2023/24,141,couche texte,الضرائب على الصادر
+2019/20,douanes,douanes_saisies,82,2023/24,141,couche texte,إيرادات المضبوطات
+2019/20,douanes,douanes_tabac,538,2023/24,141,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2019/20,douanes,importations_total,31644,2023/24,141,couche texte,جملة الضرائب على الواردات
+2019/20,revenu,divers_autres,607,2023/24,139,couche texte,أخرى
+2019/20,revenu,divers_bons_obligations,48972,2023/24,139,couche texte,الضرائب على الأذون والسندات
+2019/20,revenu,divers_plus_values,10,2023/24,139,couche texte,ضرائب الارباح الرأسمالية
+2019/20,revenu,divers_solidarite,675,2023/24,139,couche texte,ضريبة التضامن الإجتماعى
+2019/20,revenu,divers_total,50264,2023/24,139,couche texte,جملة
+2019/20,revenu,impots_generaux,382758,2023/24,139,couche texte,إجمالى الضرائب العامة
+2019/20,revenu,ir_commercial_industriel,28672,2023/24,139,couche texte,ضريبة النشاط التجارى والصناعى
+2019/20,revenu,ir_fonciere,1044,2023/24,139,couche texte,ضريبة الثروة العقارية
+2019/20,revenu,ir_pp_total,96536,2023/24,139,couche texte,جملة
+2019/20,revenu,ir_professions,2798,2023/24,139,couche texte,ضريبة النشاط المهنى غير التجارى
+2019/20,revenu,ir_salaires,64022,2023/24,139,couche texte,ضريبة المرتبات وما فى حكمها
+2019/20,revenu,is_autres_societes,119625,2023/24,139,couche texte,ضرائب باقى الشركات
+2019/20,revenu,is_petrole,26337,2023/24,139,couche texte,ضرائب البترول
+2019/20,revenu,is_suez,42913,2023/24,139,couche texte,ضرائب قناة السويس
+2019/20,revenu,is_total,188875,2023/24,139,couche texte,جملة
+2019/20,revenu,rcm_banque_centrale,30579,2023/24,139,couche texte,من البنك المركزى
+2019/20,revenu,rcm_banques_commerciales,0,2023/24,139,couche texte,من البنوك التجارية
+2019/20,revenu,rcm_total,30579,2023/24,139,couche texte,جملة
+2019/20,revenu,timbre_salaires,1486,2023/24,139,couche texte,الدمغة على المرتبات
+2019/20,revenu,timbre_specifique,15018,2023/24,139,couche texte,الدمغة النوعية
+2019/20,revenu,timbre_total,16504,2023/24,139,couche texte,جملة
+2019/20,synthese,autres_impots,30289,2023/24,137,couche texte,باقى الضرائب
+2019/20,synthese,douanes,32572,2023/24,137,couche texte,الضرائب الجمركية
+2019/20,synthese,impots_generaux,382758,2023/24,137,couche texte,الضرائب العامة
+2019/20,synthese,total_impots,739633,2023/24,137,couche texte,الإجمالى
+2019/20,synthese,tva,294013,2023/24,137,couche texte,الضريبة على القيمة المضافة
+2019/20,tva,services_autres,1403,2023/24,140,couche texte,خدمات أخرى
+2019/20,tva,services_hotels,5478,2023/24,140,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2019/20,tva,services_sous_traitance,28190,2023/24,140,couche texte,خدمات التشغيل للغير
+2019/20,tva,services_telecom,10393,2023/24,140,couche texte,خدمات الاتصالات الدولية والمحلية
+2019/20,tva,services_total,45464,2023/24,140,couche texte,جملة
+2019/20,tva,tableau_autres,11544,2023/24,140,couche texte,أخـرى
+2019/20,tva,tableau_petrole,27599,2023/24,140,couche texte,المنتجات البترولية
+2019/20,tva,tableau_tabac,61141,2023/24,140,couche texte,السجائر والتبغ
+2019/20,tva,tableau_total,100283,2023/24,140,couche texte,جملة
+2019/20,tva,tva,294013,2023/24,140,couche texte,إجمالى الضريبة على القيمة المضافة
+2019/20,tva,tva_biens_importes,95249,2023/24,140,couche texte,الضريبة على السلع المستوردة
+2019/20,tva,tva_biens_locaux,53017,2023/24,140,couche texte,الضريبة على السلع المحلية
+2019/20,tva,tva_biens_total,148266,2023/24,140,couche texte,جملة
+2020/21,douanes,commerce_int_total,599,2022/23,133,couche texte,جملة الضرائب على التجارة الدولية
+2020/21,douanes,douanes,36130,2022/23,133,couche texte,إجمالى الضرائب الجمركية
+2020/21,douanes,douanes_ad_valorem,35039,2022/23,133,couche texte,الضرائب الجمركية القيمية
+2020/21,douanes,douanes_ad_valorem_total,35039,2022/23,133,couche texte,جملة
+2020/21,douanes,douanes_amendes,506,2022/23,133,couche texte,إيرادات الغرامات
+2020/21,douanes,douanes_exportations,0,2022/23,133,couche texte,الضرائب على الصادر
+2020/21,douanes,douanes_saisies,93,2022/23,133,couche texte,إيرادات المضبوطات
+2020/21,douanes,douanes_tabac,491,2022/23,133,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2020/21,douanes,importations_total,35530,2022/23,133,couche texte,جملة الضرائب على الواردات
+2020/21,revenu,divers_autres,1145,2022/23,131,couche texte,أخرى
+2020/21,revenu,divers_bons_obligations,57161,2022/23,131,couche texte,الضرائب على األذون والسندات
+2020/21,revenu,divers_plus_values,63,2022/23,131,couche texte,ضرائب االرباح الرأسمالية
+2020/21,revenu,divers_solidarite,307,2022/23,131,couche texte,ضريبة التضامن اإلجتماعى
+2020/21,revenu,divers_total,58676,2022/23,131,couche texte,جملة
+2020/21,revenu,impots_generaux,418533,2022/23,131,couche texte,إجمالى الضرائب العامة
+2020/21,revenu,ir_commercial_industriel,39997,2022/23,131,couche texte,ضريبة النشاط التجارى والصناعى
+2020/21,revenu,ir_fonciere,1135,2022/23,131,couche texte,ضريبة الثروة العقارية
+2020/21,revenu,ir_pp_total,120864,2022/23,131,couche texte,جملة
+2020/21,revenu,ir_professions,4170,2022/23,131,couche texte,ضريبة النشاط المهنى غير التجارى
+2020/21,revenu,ir_salaires,75562,2022/23,131,couche texte,ضريبة المرتبات وما فى حكمها
+2020/21,revenu,is_autres_societes,125268,2022/23,131,couche texte,ضرائب باقى الشركات
+2020/21,revenu,is_petrole,39817,2022/23,131,couche texte,ضرائب البترول
+2020/21,revenu,is_suez,32450,2022/23,131,couche texte,ضرائب قناة السويس
+2020/21,revenu,is_total,197535,2022/23,131,couche texte,جملة
+2020/21,revenu,rcm_banque_centrale,19300,2022/23,131,couche texte,من البنك المركزى
+2020/21,revenu,rcm_banques_commerciales,0,2022/23,131,couche texte,من البنوك التجارية
+2020/21,revenu,rcm_total,19300,2022/23,131,couche texte,جملة
+2020/21,revenu,timbre_salaires,2511,2022/23,131,couche texte,الدمغة على المرتبات
+2020/21,revenu,timbre_specifique,19647,2022/23,131,couche texte,الدمغة النوعية
+2020/21,revenu,timbre_total,22158,2022/23,131,couche texte,جملة
+2020/21,synthese,autres_impots,39619,2022/23,129,couche texte,باقى الضرائب
+2020/21,synthese,douanes,36130,2022/23,129,couche texte,الضرائب الجمركية
+2020/21,synthese,impots_generaux,418533,2022/23,129,couche texte,الضرائب العامة
+2020/21,synthese,total_impots,833993,2022/23,129,couche texte,اإلجمالى
+2020/21,synthese,tva,339711,2022/23,129,couche texte,الضريبة على القيمة المضافة
+2020/21,tva,services_autres,2475,2022/23,132,couche texte,خدمات أخرى
+2020/21,tva,services_hotels,2792,2022/23,132,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2020/21,tva,services_sous_traitance,36706,2022/23,132,couche texte,خدمات التشغيل للغير
+2020/21,tva,services_telecom,11338,2022/23,132,couche texte,خدمات االتصاالت الدولية والمحلية
+2020/21,tva,services_total,53310,2022/23,132,couche texte,جملة
+2020/21,tva,tableau_autres,9273,2022/23,132,couche texte,أخـرى
+2020/21,tva,tableau_petrole,23345,2022/23,132,couche texte,المنتجات البترولية
+2020/21,tva,tableau_tabac,73390,2022/23,132,couche texte,السجائر والتبغ
+2020/21,tva,tableau_total,106007,2022/23,132,couche texte,جملة
+2020/21,tva,tva,339711,2022/23,132,couche texte,إجمالى الضريبة على القيمة المضافة
+2020/21,tva,tva_biens_importes,112849,2022/23,132,couche texte,الضريبة على السلع المستوردة
+2020/21,tva,tva_biens_locaux,67544,2022/23,132,couche texte,الضريبة على السلع المحلية
+2020/21,tva,tva_biens_total,180393,2022/23,132,couche texte,جملة
+2020/21,douanes,commerce_int_total,599,2023/24,141,couche texte,جملة الضرائب على التجارة الدولية
+2020/21,douanes,douanes,36130,2023/24,141,couche texte,إجمالى الضرائب الجمركية
+2020/21,douanes,douanes_ad_valorem,35039,2023/24,141,couche texte,الضرائب الجمركية القيمية
+2020/21,douanes,douanes_ad_valorem_total,35039,2023/24,141,couche texte,جملة
+2020/21,douanes,douanes_amendes,506,2023/24,141,couche texte,إيرادات الغرامات
+2020/21,douanes,douanes_exportations,0,2023/24,141,couche texte,الضرائب على الصادر
+2020/21,douanes,douanes_saisies,93,2023/24,141,couche texte,إيرادات المضبوطات
+2020/21,douanes,douanes_tabac,491,2023/24,141,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2020/21,douanes,importations_total,35530,2023/24,141,couche texte,جملة الضرائب على الواردات
+2020/21,revenu,divers_autres,1145,2023/24,139,couche texte,أخرى
+2020/21,revenu,divers_bons_obligations,57161,2023/24,139,couche texte,الضرائب على الأذون والسندات
+2020/21,revenu,divers_plus_values,63,2023/24,139,couche texte,ضرائب الارباح الرأسمالية
+2020/21,revenu,divers_solidarite,307,2023/24,139,couche texte,ضريبة التضامن الإجتماعى
+2020/21,revenu,divers_total,58676,2023/24,139,couche texte,جملة
+2020/21,revenu,impots_generaux,418533,2023/24,139,couche texte,إجمالى الضرائب العامة
+2020/21,revenu,ir_commercial_industriel,39997,2023/24,139,couche texte,ضريبة النشاط التجارى والصناعى
+2020/21,revenu,ir_fonciere,1135,2023/24,139,couche texte,ضريبة الثروة العقارية
+2020/21,revenu,ir_pp_total,120864,2023/24,139,couche texte,جملة
+2020/21,revenu,ir_professions,4170,2023/24,139,couche texte,ضريبة النشاط المهنى غير التجارى
+2020/21,revenu,ir_salaires,75562,2023/24,139,couche texte,ضريبة المرتبات وما فى حكمها
+2020/21,revenu,is_autres_societes,125268,2023/24,139,couche texte,ضرائب باقى الشركات
+2020/21,revenu,is_petrole,39817,2023/24,139,couche texte,ضرائب البترول
+2020/21,revenu,is_suez,32450,2023/24,139,couche texte,ضرائب قناة السويس
+2020/21,revenu,is_total,197535,2023/24,139,couche texte,جملة
+2020/21,revenu,rcm_banque_centrale,19300,2023/24,139,couche texte,من البنك المركزى
+2020/21,revenu,rcm_banques_commerciales,0,2023/24,139,couche texte,من البنوك التجارية
+2020/21,revenu,rcm_total,19300,2023/24,139,couche texte,جملة
+2020/21,revenu,timbre_salaires,2511,2023/24,139,couche texte,الدمغة على المرتبات
+2020/21,revenu,timbre_specifique,19647,2023/24,139,couche texte,الدمغة النوعية
+2020/21,revenu,timbre_total,22158,2023/24,139,couche texte,جملة
+2020/21,synthese,autres_impots,39619,2023/24,137,couche texte,باقى الضرائب
+2020/21,synthese,douanes,36130,2023/24,137,couche texte,الضرائب الجمركية
+2020/21,synthese,impots_generaux,418533,2023/24,137,couche texte,الضرائب العامة
+2020/21,synthese,total_impots,833993,2023/24,137,couche texte,الإجمالى
+2020/21,synthese,tva,339711,2023/24,137,couche texte,الضريبة على القيمة المضافة
+2020/21,tva,services_autres,2475,2023/24,140,couche texte,خدمات أخرى
+2020/21,tva,services_hotels,2792,2023/24,140,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2020/21,tva,services_sous_traitance,36706,2023/24,140,couche texte,خدمات التشغيل للغير
+2020/21,tva,services_telecom,11338,2023/24,140,couche texte,خدمات الاتصالات الدولية والمحلية
+2020/21,tva,services_total,53310,2023/24,140,couche texte,جملة
+2020/21,tva,tableau_autres,9273,2023/24,140,couche texte,أخـرى
+2020/21,tva,tableau_petrole,23345,2023/24,140,couche texte,المنتجات البترولية
+2020/21,tva,tableau_tabac,73390,2023/24,140,couche texte,السجائر والتبغ
+2020/21,tva,tableau_total,106007,2023/24,140,couche texte,جملة
+2020/21,tva,tva,339711,2023/24,140,couche texte,إجمالى الضريبة على القيمة المضافة
+2020/21,tva,tva_biens_importes,112849,2023/24,140,couche texte,الضريبة على السلع المستوردة
+2020/21,tva,tva_biens_locaux,67544,2023/24,140,couche texte,الضريبة على السلع المحلية
+2020/21,tva,tva_biens_total,180393,2023/24,140,couche texte,جملة
+2020/21,douanes,commerce_int_total,599,2024/25,144,couche texte,جملة الضرائب على التجارة الدولية
+2020/21,douanes,douanes,36130,2024/25,144,couche texte,إجمالى الضرائب الجمركية
+2020/21,douanes,douanes_ad_valorem,35039,2024/25,144,couche texte,الضرائب الجمركية القيمية
+2020/21,douanes,douanes_ad_valorem_total,35039,2024/25,144,couche texte,جملة
+2020/21,douanes,douanes_amendes,506,2024/25,144,couche texte,إيرادات الغرامات
+2020/21,douanes,douanes_saisies,93,2024/25,144,couche texte,إيرادات المضبوطات
+2020/21,douanes,douanes_tabac,491,2024/25,144,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2020/21,douanes,importations_total,35530,2024/25,144,couche texte,جملة الضرائب على الواردات
+2020/21,revenu,divers_autres,1145,2024/25,142,couche texte,أخرى
+2020/21,revenu,divers_bons_obligations,57161,2024/25,142,couche texte,الضرائب على الأذون والسندات
+2020/21,revenu,divers_plus_values,63,2024/25,142,couche texte,ضرائب الارباح الرأسمالية
+2020/21,revenu,divers_solidarite,307,2024/25,142,couche texte,ضريبة التضامن الإجتماعى
+2020/21,revenu,divers_total,58676,2024/25,142,couche texte,جملة
+2020/21,revenu,impots_generaux,418533,2024/25,142,couche texte,إجمالى الضرائب العامة
+2020/21,revenu,ir_commercial_industriel,39997,2024/25,142,couche texte,ضريبة النشاط التجارى والصناعى
+2020/21,revenu,ir_fonciere,1135,2024/25,142,couche texte,ضريبة الثروة العقارية
+2020/21,revenu,ir_pp_total,120864,2024/25,142,couche texte,جملة
+2020/21,revenu,ir_professions,4170,2024/25,142,couche texte,ضريبة النشاط المهنى غير التجارى
+2020/21,revenu,ir_salaires,75562,2024/25,142,couche texte,ضريبة المرتبات وما فى حكمها
+2020/21,revenu,is_autres_societes,125268,2024/25,142,couche texte,ضرائب باقى الشركات
+2020/21,revenu,is_petrole,39817,2024/25,142,couche texte,ضرائب البترول
+2020/21,revenu,is_suez,32450,2024/25,142,couche texte,ضرائب قناة السويس
+2020/21,revenu,is_total,197535,2024/25,142,couche texte,جملة
+2020/21,revenu,rcm_total,19300,2024/25,142,couche texte,جملة
+2020/21,revenu,timbre_salaires,2511,2024/25,142,couche texte,الدمغة على المرتبات
+2020/21,revenu,timbre_specifique,19647,2024/25,142,couche texte,الدمغة النوعية
+2020/21,revenu,timbre_total,22158,2024/25,142,couche texte,جملة
+2020/21,synthese,autres_impots,39619,2024/25,140,couche texte,باقى الضرائب
+2020/21,synthese,douanes,36130,2024/25,140,couche texte,الضرائب الجمركية
+2020/21,synthese,impots_generaux,418533,2024/25,140,couche texte,الضرائب العامة
+2020/21,synthese,total_impots,833993,2024/25,140,couche texte,الإجمالى
+2020/21,synthese,tva,339711,2024/25,140,couche texte,الضريبة على القيمة المضافة
+2020/21,tva,services_autres,2475,2024/25,143,couche texte,خدمات أخرى
+2020/21,tva,services_hotels,2792,2024/25,143,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2020/21,tva,services_sous_traitance,36706,2024/25,143,couche texte,خدمات التشغيل للغير
+2020/21,tva,services_telecom,11338,2024/25,143,couche texte,خدمات الاتصالات الدولية والمحلية
+2020/21,tva,services_total,53310,2024/25,143,couche texte,جملة
+2020/21,tva,tableau_autres,9273,2024/25,143,couche texte,أخـرى
+2020/21,tva,tableau_petrole,23345,2024/25,143,couche texte,المنتجات البترولية
+2020/21,tva,tableau_tabac,73390,2024/25,143,couche texte,السجائر والتبغ
+2020/21,tva,tableau_total,106007,2024/25,143,couche texte,جملة
+2020/21,tva,tva,339711,2024/25,143,couche texte,إجمالى الضريبة على القيمة المضافة
+2020/21,tva,tva_biens_importes,112849,2024/25,143,couche texte,الضريبة على السلع المستوردة
+2020/21,tva,tva_biens_locaux,67544,2024/25,143,couche texte,الضريبة على السلع المحلية
+2020/21,tva,tva_biens_total,180393,2024/25,143,couche texte,جملة
+2021/22,douanes,commerce_int_total,777,2023/24,141,couche texte,جملة الضرائب على التجارة الدولية
+2021/22,douanes,douanes,42956,2023/24,141,couche texte,إجمالى الضرائب الجمركية
+2021/22,douanes,douanes_ad_valorem,41979,2023/24,141,couche texte,الضرائب الجمركية القيمية
+2021/22,douanes,douanes_ad_valorem_total,41979,2023/24,141,couche texte,جملة
+2021/22,douanes,douanes_amendes,654,2023/24,141,couche texte,إيرادات الغرامات
+2021/22,douanes,douanes_exportations,0,2023/24,141,couche texte,الضرائب على الصادر
+2021/22,douanes,douanes_saisies,123,2023/24,141,couche texte,إيرادات المضبوطات
+2021/22,douanes,douanes_tabac,201,2023/24,141,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2021/22,douanes,importations_total,42179,2023/24,141,couche texte,جملة الضرائب على الواردات
+2021/22,revenu,divers_autres,1242,2023/24,139,couche texte,أخرى
+2021/22,revenu,divers_bons_obligations,75081,2023/24,139,couche texte,الضرائب على الأذون والسندات
+2021/22,revenu,divers_plus_values,102,2023/24,139,couche texte,ضرائب الارباح الرأسمالية
+2021/22,revenu,divers_solidarite,997,2023/24,139,couche texte,ضريبة التضامن الإجتماعى
+2021/22,revenu,divers_total,77422,2023/24,139,couche texte,جملة
+2021/22,revenu,impots_generaux,505869,2023/24,139,couche texte,إجمالى الضرائب العامة
+2021/22,revenu,ir_commercial_industriel,52396,2023/24,139,couche texte,ضريبة النشاط التجارى والصناعى
+2021/22,revenu,ir_fonciere,1843,2023/24,139,couche texte,ضريبة الثروة العقارية
+2021/22,revenu,ir_pp_total,149031,2023/24,139,couche texte,جملة
+2021/22,revenu,ir_professions,5629,2023/24,139,couche texte,ضريبة النشاط المهنى غير التجارى
+2021/22,revenu,ir_salaires,89163,2023/24,139,couche texte,ضريبة المرتبات وما فى حكمها
+2021/22,revenu,is_autres_societes,164971,2023/24,139,couche texte,ضرائب باقى الشركات
+2021/22,revenu,is_petrole,30552,2023/24,139,couche texte,ضرائب البترول
+2021/22,revenu,is_suez,38952,2023/24,139,couche texte,ضرائب قناة السويس
+2021/22,revenu,is_total,234475,2023/24,139,couche texte,جملة
+2021/22,revenu,rcm_banque_centrale,17621,2023/24,139,couche texte,من البنك المركزى
+2021/22,revenu,rcm_banques_commerciales,0,2023/24,139,couche texte,من البنوك التجارية
+2021/22,revenu,rcm_total,17621,2023/24,139,couche texte,جملة
+2021/22,revenu,timbre_salaires,2762,2023/24,139,couche texte,الدمغة على المرتبات
+2021/22,revenu,timbre_specifique,24558,2023/24,139,couche texte,الدمغة النوعية
+2021/22,revenu,timbre_total,27320,2023/24,139,couche texte,جملة
+2021/22,synthese,autres_impots,44996,2023/24,137,couche texte,باقى الضرائب
+2021/22,synthese,douanes,42956,2023/24,137,couche texte,الضرائب الجمركية
+2021/22,synthese,impots_generaux,505869,2023/24,137,couche texte,الضرائب العامة
+2021/22,synthese,total_impots,991402,2023/24,137,couche texte,الإجمالى
+2021/22,synthese,tva,397581,2023/24,137,couche texte,الضريبة على القيمة المضافة
+2021/22,tva,services_autres,2324,2023/24,140,couche texte,خدمات أخرى
+2021/22,tva,services_hotels,5662,2023/24,140,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2021/22,tva,services_sous_traitance,36644,2023/24,140,couche texte,خدمات التشغيل للغير
+2021/22,tva,services_telecom,13087,2023/24,140,couche texte,خدمات الاتصالات الدولية والمحلية
+2021/22,tva,services_total,57716,2023/24,140,couche texte,جملة
+2021/22,tva,tableau_autres,10637,2023/24,140,couche texte,أخـرى
+2021/22,tva,tableau_petrole,57223,2023/24,140,couche texte,المنتجات البترولية
+2021/22,tva,tableau_tabac,74944,2023/24,140,couche texte,السجائر والتبغ
+2021/22,tva,tableau_total,142805,2023/24,140,couche texte,جملة
+2021/22,tva,tva,397581,2023/24,140,couche texte,إجمالى الضريبة على القيمة المضافة
+2021/22,tva,tva_biens_importes,122652,2023/24,140,couche texte,الضريبة على السلع المستوردة
+2021/22,tva,tva_biens_locaux,74408,2023/24,140,couche texte,الضريبة على السلع المحلية
+2021/22,tva,tva_biens_total,197060,2023/24,140,couche texte,جملة
+2021/22,douanes,commerce_int_total,777,2024/25,144,couche texte,جملة الضرائب على التجارة الدولية
+2021/22,douanes,douanes,42956,2024/25,144,couche texte,إجمالى الضرائب الجمركية
+2021/22,douanes,douanes_ad_valorem,41979,2024/25,144,couche texte,الضرائب الجمركية القيمية
+2021/22,douanes,douanes_ad_valorem_total,41979,2024/25,144,couche texte,جملة
+2021/22,douanes,douanes_amendes,654,2024/25,144,couche texte,إيرادات الغرامات
+2021/22,douanes,douanes_saisies,123,2024/25,144,couche texte,إيرادات المضبوطات
+2021/22,douanes,douanes_tabac,201,2024/25,144,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2021/22,douanes,importations_total,42179,2024/25,144,couche texte,جملة الضرائب على الواردات
+2021/22,revenu,divers_autres,1242,2024/25,142,couche texte,أخرى
+2021/22,revenu,divers_bons_obligations,75081,2024/25,142,couche texte,الضرائب على الأذون والسندات
+2021/22,revenu,divers_plus_values,102,2024/25,142,couche texte,ضرائب الارباح الرأسمالية
+2021/22,revenu,divers_solidarite,997,2024/25,142,couche texte,ضريبة التضامن الإجتماعى
+2021/22,revenu,divers_total,77422,2024/25,142,couche texte,جملة
+2021/22,revenu,impots_generaux,505869,2024/25,142,couche texte,إجمالى الضرائب العامة
+2021/22,revenu,ir_commercial_industriel,52396,2024/25,142,couche texte,ضريبة النشاط التجارى والصناعى
+2021/22,revenu,ir_fonciere,1843,2024/25,142,couche texte,ضريبة الثروة العقارية
+2021/22,revenu,ir_pp_total,149031,2024/25,142,couche texte,جملة
+2021/22,revenu,ir_professions,5629,2024/25,142,couche texte,ضريبة النشاط المهنى غير التجارى
+2021/22,revenu,ir_salaires,89163,2024/25,142,couche texte,ضريبة المرتبات وما فى حكمها
+2021/22,revenu,is_autres_societes,164971,2024/25,142,couche texte,ضرائب باقى الشركات
+2021/22,revenu,is_petrole,30552,2024/25,142,couche texte,ضرائب البترول
+2021/22,revenu,is_suez,38952,2024/25,142,couche texte,ضرائب قناة السويس
+2021/22,revenu,is_total,234475,2024/25,142,couche texte,جملة
+2021/22,revenu,rcm_total,17621,2024/25,142,couche texte,جملة
+2021/22,revenu,timbre_salaires,2762,2024/25,142,couche texte,الدمغة على المرتبات
+2021/22,revenu,timbre_specifique,24558,2024/25,142,couche texte,الدمغة النوعية
+2021/22,revenu,timbre_total,27320,2024/25,142,couche texte,جملة
+2021/22,synthese,autres_impots,44996,2024/25,140,couche texte,باقى الضرائب
+2021/22,synthese,douanes,42956,2024/25,140,couche texte,الضرائب الجمركية
+2021/22,synthese,impots_generaux,505869,2024/25,140,couche texte,الضرائب العامة
+2021/22,synthese,total_impots,991402,2024/25,140,couche texte,الإجمالى
+2021/22,synthese,tva,397581,2024/25,140,couche texte,الضريبة على القيمة المضافة
+2021/22,tva,services_autres,2324,2024/25,143,couche texte,خدمات أخرى
+2021/22,tva,services_hotels,5662,2024/25,143,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2021/22,tva,services_sous_traitance,36644,2024/25,143,couche texte,خدمات التشغيل للغير
+2021/22,tva,services_telecom,13087,2024/25,143,couche texte,خدمات الاتصالات الدولية والمحلية
+2021/22,tva,services_total,57716,2024/25,143,couche texte,جملة
+2021/22,tva,tableau_autres,10637,2024/25,143,couche texte,أخـرى
+2021/22,tva,tableau_petrole,57223,2024/25,143,couche texte,المنتجات البترولية
+2021/22,tva,tableau_tabac,74944,2024/25,143,couche texte,السجائر والتبغ
+2021/22,tva,tableau_total,142805,2024/25,143,couche texte,جملة
+2021/22,tva,tva,397581,2024/25,143,couche texte,إجمالى الضريبة على القيمة المضافة
+2021/22,tva,tva_biens_importes,122652,2024/25,143,couche texte,الضريبة على السلع المستوردة
+2021/22,tva,tva_biens_locaux,74408,2024/25,143,couche texte,الضريبة على السلع المحلية
+2021/22,tva,tva_biens_total,197060,2024/25,143,couche texte,جملة
+2021/22,revenu,divers_autres,1242,2025/26,132,couche texte,أخرى
+2021/22,revenu,divers_bons_obligations,75081,2025/26,132,couche texte,الضرائب على الأذون والسندات
+2021/22,revenu,divers_plus_values,102,2025/26,132,couche texte,ضرائب الارباح الرأسمالية
+2021/22,revenu,divers_solidarite,997,2025/26,132,couche texte,ضريبة التضامن الإجتماعى
+2021/22,revenu,divers_total,77422,2025/26,132,couche texte,جملة
+2021/22,revenu,impots_generaux,505869,2025/26,132,couche texte,إجمالى الضرائب على الدخل
+2021/22,revenu,ir_commercial_industriel,52396,2025/26,132,couche texte,ضريبة النشاط التجارى والصناعى
+2021/22,revenu,ir_fonciere,1843,2025/26,132,couche texte,ضريبة الثروة العقارية
+2021/22,revenu,ir_pp_total,149031,2025/26,132,couche texte,جملة
+2021/22,revenu,ir_professions,5629,2025/26,132,couche texte,ضريبة النشاط المهنى غير التجارى
+2021/22,revenu,ir_salaires,89163,2025/26,132,couche texte,ضريبة المرتبات وما فى حكمها
+2021/22,revenu,is_autres_societes,164971,2025/26,132,couche texte,ضرائب باقى الشركات
+2021/22,revenu,is_petrole,30552,2025/26,132,couche texte,ضرائب البترول
+2021/22,revenu,is_suez,38952,2025/26,132,couche texte,ضرائب قناة السويس
+2021/22,revenu,is_total,234475,2025/26,132,couche texte,جملة
+2021/22,revenu,rcm_banque_centrale,17621,2025/26,132,couche texte,من البنك المركزى
+2021/22,revenu,rcm_banques_commerciales,0,2025/26,132,couche texte,من البنوك التجارية
+2021/22,revenu,rcm_total,17621,2025/26,132,couche texte,جملة
+2021/22,revenu,timbre_salaires,2762,2025/26,132,couche texte,الدمغة على المرتبات
+2021/22,revenu,timbre_specifique,24558,2025/26,132,couche texte,الدمغة النوعية
+2021/22,revenu,timbre_total,27320,2025/26,132,couche texte,جملة
+2021/22,synthese,autres_impots,44996,2025/26,130,couche texte,باقى الضرائب
+2021/22,synthese,douanes,42956,2025/26,130,couche texte,الضرائب الجمركية
+2021/22,synthese,impots_generaux,505869,2025/26,130,couche texte,الضرائب على الدخل
+2021/22,synthese,total_impots,991402,2025/26,130,couche texte,الإجمالى
+2021/22,synthese,tva,397581,2025/26,130,couche texte,الضريبة على القيمة المضافة
+2022/23,douanes,commerce_int_total,1798,2024/25,144,couche texte,جملة الضرائب على التجارة الدولية
+2022/23,douanes,douanes,59390,2024/25,144,couche texte,إجمالى الضرائب الجمركية
+2022/23,douanes,douanes_ad_valorem,57349,2024/25,144,couche texte,الضرائب الجمركية القيمية
+2022/23,douanes,douanes_ad_valorem_total,57349,2024/25,144,couche texte,جملة
+2022/23,douanes,douanes_amendes,1554,2024/25,144,couche texte,إيرادات الغرامات
+2022/23,douanes,douanes_saisies,244,2024/25,144,couche texte,إيرادات المضبوطات
+2022/23,douanes,douanes_tabac,243,2024/25,144,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2022/23,douanes,importations_total,57592,2024/25,144,couche texte,جملة الضرائب على الواردات
+2022/23,revenu,divers_autres,1925,2024/25,142,couche texte,أخرى
+2022/23,revenu,divers_bons_obligations,107778,2024/25,142,couche texte,الضرائب على الأذون والسندات
+2022/23,revenu,divers_plus_values,1025,2024/25,142,couche texte,ضرائب الارباح الرأسمالية
+2022/23,revenu,divers_solidarite,1205,2024/25,142,couche texte,ضريبة التضامن الإجتماعى
+2022/23,revenu,divers_total,111933,2024/25,142,couche texte,جملة
+2022/23,revenu,impots_generaux,660857,2024/25,142,couche texte,إجمالى الضرائب العامة
+2022/23,revenu,ir_commercial_industriel,66202,2024/25,142,couche texte,ضريبة النشاط التجارى والصناعى
+2022/23,revenu,ir_fonciere,1820,2024/25,142,couche texte,ضريبة الثروة العقارية
+2022/23,revenu,ir_pp_total,189644,2024/25,142,couche texte,جملة
+2022/23,revenu,ir_professions,8502,2024/25,142,couche texte,ضريبة النشاط المهنى غير التجارى
+2022/23,revenu,ir_salaires,113121,2024/25,142,couche texte,ضريبة المرتبات وما فى حكمها
+2022/23,revenu,is_autres_societes,174616,2024/25,142,couche texte,ضرائب باقى الشركات
+2022/23,revenu,is_petrole,50538,2024/25,142,couche texte,ضرائب البترول
+2022/23,revenu,is_suez,97013,2024/25,142,couche texte,ضرائب قناة السويس
+2022/23,revenu,is_total,322167,2024/25,142,couche texte,جملة
+2022/23,revenu,rcm_total,2193,2024/25,142,couche texte,جملة
+2022/23,revenu,timbre_salaires,3420,2024/25,142,couche texte,الدمغة على المرتبات
+2022/23,revenu,timbre_specifique,31500,2024/25,142,couche texte,الدمغة النوعية
+2022/23,revenu,timbre_total,34920,2024/25,142,couche texte,جملة
+2022/23,synthese,autres_impots,59711,2024/25,140,couche texte,باقى الضرائب
+2022/23,synthese,douanes,59390,2024/25,140,couche texte,الضرائب الجمركية
+2022/23,synthese,impots_generaux,660857,2024/25,140,couche texte,الضرائب العامة
+2022/23,synthese,total_impots,1258582,2024/25,140,couche texte,الإجمالى
+2022/23,synthese,tva,478624,2024/25,140,couche texte,الضريبة على القيمة المضافة
+2022/23,tva,services_autres,5022,2024/25,143,couche texte,خدمات أخرى
+2022/23,tva,services_hotels,10465,2024/25,143,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2022/23,tva,services_sous_traitance,39686,2024/25,143,couche texte,خدمات التشغيل للغير
+2022/23,tva,services_telecom,16011,2024/25,143,couche texte,خدمات الاتصالات الدولية والمحلية
+2022/23,tva,services_total,71185,2024/25,143,couche texte,جملة
+2022/23,tva,tableau_autres,23067,2024/25,143,couche texte,أخـرى
+2022/23,tva,tableau_petrole,36941,2024/25,143,couche texte,المنتجات البترولية
+2022/23,tva,tableau_tabac,81781,2024/25,143,couche texte,السجائر والتبغ
+2022/23,tva,tableau_total,141789,2024/25,143,couche texte,جملة
+2022/23,tva,tva,478624,2024/25,143,couche texte,إجمالى الضريبة على القيمة المضافة
+2022/23,tva,tva_biens_importes,158969,2024/25,143,couche texte,الضريبة على السلع المستوردة
+2022/23,tva,tva_biens_locaux,106681,2024/25,143,couche texte,الضريبة على السلع المحلية
+2022/23,tva,tva_biens_total,265650,2024/25,143,couche texte,جملة
+2022/23,revenu,divers_autres,1925,2025/26,132,couche texte,أخرى
+2022/23,revenu,divers_bons_obligations,107778,2025/26,132,couche texte,الضرائب على الأذون والسندات
+2022/23,revenu,divers_plus_values,1025,2025/26,132,couche texte,ضرائب الارباح الرأسمالية
+2022/23,revenu,divers_solidarite,1205,2025/26,132,couche texte,ضريبة التضامن الإجتماعى
+2022/23,revenu,divers_total,111933,2025/26,132,couche texte,جملة
+2022/23,revenu,impots_generaux,660857,2025/26,132,couche texte,إجمالى الضرائب على الدخل
+2022/23,revenu,ir_commercial_industriel,66202,2025/26,132,couche texte,ضريبة النشاط التجارى والصناعى
+2022/23,revenu,ir_fonciere,1820,2025/26,132,couche texte,ضريبة الثروة العقارية
+2022/23,revenu,ir_pp_total,189644,2025/26,132,couche texte,جملة
+2022/23,revenu,ir_professions,8502,2025/26,132,couche texte,ضريبة النشاط المهنى غير التجارى
+2022/23,revenu,ir_salaires,113121,2025/26,132,couche texte,ضريبة المرتبات وما فى حكمها
+2022/23,revenu,is_autres_societes,174616,2025/26,132,couche texte,ضرائب باقى الشركات
+2022/23,revenu,is_petrole,50538,2025/26,132,couche texte,ضرائب البترول
+2022/23,revenu,is_suez,97013,2025/26,132,couche texte,ضرائب قناة السويس
+2022/23,revenu,is_total,322167,2025/26,132,couche texte,جملة
+2022/23,revenu,rcm_banque_centrale,2193,2025/26,132,couche texte,من البنك المركزى
+2022/23,revenu,rcm_banques_commerciales,0,2025/26,132,couche texte,من البنوك التجارية
+2022/23,revenu,rcm_total,2193,2025/26,132,couche texte,جملة
+2022/23,revenu,timbre_salaires,3420,2025/26,132,couche texte,الدمغة على المرتبات
+2022/23,revenu,timbre_specifique,31500,2025/26,132,couche texte,الدمغة النوعية
+2022/23,revenu,timbre_total,34920,2025/26,132,couche texte,جملة
+2022/23,synthese,autres_impots,59711,2025/26,130,couche texte,باقى الضرائب
+2022/23,synthese,douanes,59390,2025/26,130,couche texte,الضرائب الجمركية
+2022/23,synthese,impots_generaux,660857,2025/26,130,couche texte,الضرائب على الدخل
+2022/23,synthese,total_impots,1258582,2025/26,130,couche texte,الإجمالى
+2022/23,synthese,tva,478624,2025/26,130,couche texte,الضريبة على القيمة المضافة
+2022/23,douanes,commerce_int_total,1798,2026/27,163,couche texte,جملة الضرائب على التجارة الدولية
+2022/23,douanes,douanes,59390,2026/27,163,couche texte,إجمالى الضرائب الجمركية
+2022/23,douanes,douanes_ad_valorem,57349,2026/27,163,couche texte,الضرائب الجمركية القيمية
+2022/23,douanes,douanes_amendes,1554,2026/27,163,couche texte,إيرادات الغرامات
+2022/23,douanes,douanes_saisies,244,2026/27,163,couche texte,إيرادات المضبوطات
+2022/23,douanes,douanes_tabac,243,2026/27,163,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2022/23,douanes,importations_total,57592,2026/27,163,couche texte,جملة الضرائب على الواردات
+2022/23,revenu,divers_autres,1925,2026/27,161,couche texte,أخرى
+2022/23,revenu,divers_bons_obligations,107778,2026/27,161,couche texte,الضرائب على األذون والسندات
+2022/23,revenu,divers_plus_values,1025,2026/27,161,couche texte,ضرائب االرباح الرأسمالية
+2022/23,revenu,divers_solidarite,1205,2026/27,161,couche texte,ضريبة التضامن اإلجتماعى
+2022/23,revenu,divers_total,111933,2026/27,161,couche texte,جملة
+2022/23,revenu,impots_generaux,660857,2026/27,161,couche texte,إجمالى الضرائب العامة
+2022/23,revenu,ir_cessions_immobilieres,0,2026/27,161,couche texte,ضريبة التصرفات العقارية
+2022/23,revenu,ir_commercial_industriel,66202,2026/27,161,couche texte,ضريبة النشاط التجارى والصناعى
+2022/23,revenu,ir_fonciere,1820,2026/27,161,couche texte,ضريبة الثروة العقارية
+2022/23,revenu,ir_pp_total,189644,2026/27,161,couche texte,جملة
+2022/23,revenu,ir_professions,8502,2026/27,161,couche texte,ضريبة النشاط المهنى غير التجارى
+2022/23,revenu,ir_salaires,113121,2026/27,161,couche texte,ضريبة المرتبات وما فى حكمها
+2022/23,revenu,is_autres_societes,174616,2026/27,161,couche texte,ضرائب باقى الشركات
+2022/23,revenu,is_petrole,50538,2026/27,161,couche texte,ضرائب البترول
+2022/23,revenu,is_suez,97013,2026/27,161,couche texte,ضرائب قناة السويس
+2022/23,revenu,is_total,322167,2026/27,161,couche texte,جملة
+2022/23,revenu,rcm_banque_centrale,2193,2026/27,161,couche texte,من البنك المركزى
+2022/23,revenu,rcm_banques_commerciales,0,2026/27,161,couche texte,من البنوك التجارية
+2022/23,revenu,rcm_total,2193,2026/27,161,couche texte,جملة
+2022/23,revenu,timbre_salaires,3420,2026/27,161,couche texte,الدمغة على المرتبات
+2022/23,revenu,timbre_specifique,31500,2026/27,161,couche texte,الدمغة النوعية
+2022/23,revenu,timbre_total,34920,2026/27,161,couche texte,جملة
+2022/23,synthese,autres_impots,59711,2026/27,160,couche texte,باقى الضرائب
+2022/23,synthese,douanes,59390,2026/27,160,couche texte,الضرائب الجمركية
+2022/23,synthese,impots_generaux,660857,2026/27,160,couche texte,الضرائب على الدخل
+2022/23,synthese,total_impots,1258582,2026/27,160,couche texte,اإلجمالى
+2022/23,synthese,tva,478624,2026/27,160,couche texte,الضريبة على القيمة المضافة
+2022/23,tva,services_autres,5022,2026/27,162,couche texte,خدمات أخرى
+2022/23,tva,services_hotels,10465,2026/27,162,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2022/23,tva,services_sous_traitance,39686,2026/27,162,couche texte,خدمات التشغيل للغير
+2022/23,tva,services_telecom,16011,2026/27,162,couche texte,خدمات االتصاالت الدولية والمحلية
+2022/23,tva,services_total,71185,2026/27,162,couche texte,جملة
+2022/23,tva,tableau_autres,23067,2026/27,162,couche texte,أخـرى
+2022/23,tva,tableau_petrole,36941,2026/27,162,couche texte,المنتجات البترولية
+2022/23,tva,tableau_tabac,81781,2026/27,162,couche texte,السجائر والتبغ
+2022/23,tva,tableau_total,141789,2026/27,162,couche texte,جملة
+2022/23,tva,tva,478624,2026/27,162,couche texte,إجمالى الضريبة على القيمة المضافة
+2022/23,tva,tva_biens_importes,158969,2026/27,162,couche texte,الضريبة على السلع المستوردة
+2022/23,tva,tva_biens_locaux,106681,2026/27,162,couche texte,الضريبة على السلع المحلية
+2022/23,tva,tva_biens_total,265650,2026/27,162,couche texte,جملة
+2023/24,revenu,divers_autres,2826,2025/26,132,couche texte,أخرى
+2023/24,revenu,divers_bons_obligations,157286,2025/26,132,couche texte,الضرائب على الأذون والسندات
+2023/24,revenu,divers_plus_values,1179,2025/26,132,couche texte,ضرائب الارباح الرأسمالية
+2023/24,revenu,divers_solidarite,1524,2025/26,132,couche texte,ضريبة التضامن الإجتماعى
+2023/24,revenu,divers_total,162815,2025/26,132,couche texte,جملة
+2023/24,revenu,impots_generaux,895797,2025/26,132,couche texte,إجمالى الضرائب على الدخل
+2023/24,revenu,ir_commercial_industriel,112922,2025/26,132,couche texte,ضريبة النشاط التجارى والصناعى
+2023/24,revenu,ir_fonciere,2730,2025/26,132,couche texte,ضريبة الثروة العقارية
+2023/24,revenu,ir_pp_total,278512,2025/26,132,couche texte,جملة
+2023/24,revenu,ir_professions,12903,2025/26,132,couche texte,ضريبة النشاط المهنى غير التجارى
+2023/24,revenu,ir_salaires,149957,2025/26,132,couche texte,ضريبة المرتبات وما فى حكمها
+2023/24,revenu,is_autres_societes,237648,2025/26,132,couche texte,ضرائب باقى الشركات
+2023/24,revenu,is_petrole,59229,2025/26,132,couche texte,ضرائب البترول
+2023/24,revenu,is_suez,101258,2025/26,132,couche texte,ضرائب قناة السويس
+2023/24,revenu,is_total,398135,2025/26,132,couche texte,جملة
+2023/24,revenu,rcm_banque_centrale,9918,2025/26,132,couche texte,من البنك المركزى
+2023/24,revenu,rcm_banques_commerciales,0,2025/26,132,couche texte,من البنوك التجارية
+2023/24,revenu,rcm_total,9918,2025/26,132,couche texte,جملة
+2023/24,revenu,timbre_salaires,4617,2025/26,132,couche texte,الدمغة على المرتبات
+2023/24,revenu,timbre_specifique,41800,2025/26,132,couche texte,الدمغة النوعية
+2023/24,revenu,timbre_total,46417,2025/26,132,couche texte,جملة
+2023/24,synthese,autres_impots,71176,2025/26,130,couche texte,باقى الضرائب
+2023/24,synthese,douanes,75478,2025/26,130,couche texte,الضرائب الجمركية
+2023/24,synthese,impots_generaux,895797,2025/26,130,couche texte,الضرائب على الدخل
+2023/24,synthese,total_impots,1628998,2025/26,130,couche texte,الإجمالى
+2023/24,synthese,tva,586548,2025/26,130,couche texte,الضريبة على القيمة المضافة
+2023/24,douanes,commerce_int_total,2116,2026/27,163,couche texte,جملة الضرائب على التجارة الدولية
+2023/24,douanes,douanes,75478,2026/27,163,couche texte,إجمالى الضرائب الجمركية
+2023/24,douanes,douanes_ad_valorem,73180,2026/27,163,couche texte,الضرائب الجمركية القيمية
+2023/24,douanes,douanes_amendes,1801,2026/27,163,couche texte,إيرادات الغرامات
+2023/24,douanes,douanes_saisies,315,2026/27,163,couche texte,إيرادات المضبوطات
+2023/24,douanes,douanes_tabac,182,2026/27,163,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2023/24,douanes,importations_total,73362,2026/27,163,couche texte,جملة الضرائب على الواردات
+2023/24,revenu,divers_autres,2826,2026/27,161,couche texte,أخرى
+2023/24,revenu,divers_bons_obligations,157286,2026/27,161,couche texte,الضرائب على األذون والسندات
+2023/24,revenu,divers_plus_values,1179,2026/27,161,couche texte,ضرائب االرباح الرأسمالية
+2023/24,revenu,divers_solidarite,1524,2026/27,161,couche texte,ضريبة التضامن اإلجتماعى
+2023/24,revenu,divers_total,162815,2026/27,161,couche texte,جملة
+2023/24,revenu,impots_generaux,895797,2026/27,161,couche texte,إجمالى الضرائب العامة
+2023/24,revenu,ir_cessions_immobilieres,0,2026/27,161,couche texte,ضريبة التصرفات العقارية
+2023/24,revenu,ir_commercial_industriel,112922,2026/27,161,couche texte,ضريبة النشاط التجارى والصناعى
+2023/24,revenu,ir_fonciere,2730,2026/27,161,couche texte,ضريبة الثروة العقارية
+2023/24,revenu,ir_pp_total,278512,2026/27,161,couche texte,جملة
+2023/24,revenu,ir_professions,12903,2026/27,161,couche texte,ضريبة النشاط المهنى غير التجارى
+2023/24,revenu,ir_salaires,149957,2026/27,161,couche texte,ضريبة المرتبات وما فى حكمها
+2023/24,revenu,is_autres_societes,237648,2026/27,161,couche texte,ضرائب باقى الشركات
+2023/24,revenu,is_petrole,59229,2026/27,161,couche texte,ضرائب البترول
+2023/24,revenu,is_suez,101258,2026/27,161,couche texte,ضرائب قناة السويس
+2023/24,revenu,is_total,398135,2026/27,161,couche texte,جملة
+2023/24,revenu,rcm_banque_centrale,9918,2026/27,161,couche texte,من البنك المركزى
+2023/24,revenu,rcm_banques_commerciales,0,2026/27,161,couche texte,من البنوك التجارية
+2023/24,revenu,rcm_total,9918,2026/27,161,couche texte,جملة
+2023/24,revenu,timbre_salaires,4617,2026/27,161,couche texte,الدمغة على المرتبات
+2023/24,revenu,timbre_specifique,41800,2026/27,161,couche texte,الدمغة النوعية
+2023/24,revenu,timbre_total,46417,2026/27,161,couche texte,جملة
+2023/24,synthese,autres_impots,71176,2026/27,160,couche texte,باقى الضرائب
+2023/24,synthese,douanes,75478,2026/27,160,couche texte,الضرائب الجمركية
+2023/24,synthese,impots_generaux,895797,2026/27,160,couche texte,الضرائب على الدخل
+2023/24,synthese,total_impots,1628998,2026/27,160,couche texte,اإلجمالى
+2023/24,synthese,tva,586548,2026/27,160,couche texte,الضريبة على القيمة المضافة
+2023/24,tva,services_autres,10555,2026/27,162,couche texte,خدمات أخرى
+2023/24,tva,services_hotels,13640,2026/27,162,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2023/24,tva,services_sous_traitance,43576,2026/27,162,couche texte,خدمات التشغيل للغير
+2023/24,tva,services_telecom,17452,2026/27,162,couche texte,خدمات االتصاالت الدولية والمحلية
+2023/24,tva,services_total,85223,2026/27,162,couche texte,جملة
+2023/24,tva,tableau_autres,30023,2026/27,162,couche texte,أخـرى
+2023/24,tva,tableau_petrole,30470,2026/27,162,couche texte,المنتجات البترولية
+2023/24,tva,tableau_tabac,83046,2026/27,162,couche texte,السجائر والتبغ
+2023/24,tva,tableau_total,143539,2026/27,162,couche texte,جملة
+2023/24,tva,tva,586548,2026/27,162,couche texte,إجمالى الضريبة على القيمة المضافة
+2023/24,tva,tva_biens_importes,216716,2026/27,162,couche texte,الضريبة على السلع المستوردة
+2023/24,tva,tva_biens_locaux,141070,2026/27,162,couche texte,الضريبة على السلع المحلية
+2023/24,tva,tva_biens_total,357786,2026/27,162,couche texte,جملة
+2024/25,douanes,commerce_int_total,2185,2026/27,163,couche texte,جملة الضرائب على التجارة الدولية
+2024/25,douanes,douanes,110727,2026/27,163,couche texte,إجمالى الضرائب الجمركية
+2024/25,douanes,douanes_ad_valorem,108430,2026/27,163,couche texte,الضرائب الجمركية القيمية
+2024/25,douanes,douanes_amendes,1956,2026/27,163,couche texte,إيرادات الغرامات
+2024/25,douanes,douanes_saisies,229,2026/27,163,couche texte,إيرادات المضبوطات
+2024/25,douanes,douanes_tabac,112,2026/27,163,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2024/25,douanes,importations_total,108542,2026/27,163,couche texte,جملة الضرائب على الواردات
+2024/25,revenu,divers_autres,3475,2026/27,161,couche texte,أخرى
+2024/25,revenu,divers_bons_obligations,291977,2026/27,161,couche texte,الضرائب على األذون والسندات
+2024/25,revenu,divers_plus_values,1707,2026/27,161,couche texte,ضرائب االرباح الرأسمالية
+2024/25,revenu,divers_solidarite,1987,2026/27,161,couche texte,ضريبة التضامن اإلجتماعى
+2024/25,revenu,divers_total,299145,2026/27,161,couche texte,جملة
+2024/25,revenu,impots_generaux,1208418,2026/27,161,couche texte,إجمالى الضرائب العامة
+2024/25,revenu,ir_cessions_immobilieres,0,2026/27,161,couche texte,ضريبة التصرفات العقارية
+2024/25,revenu,ir_commercial_industriel,149058,2026/27,161,couche texte,ضريبة النشاط التجارى والصناعى
+2024/25,revenu,ir_fonciere,3413,2026/27,161,couche texte,ضريبة الثروة العقارية
+2024/25,revenu,ir_pp_total,374863,2026/27,161,couche texte,جملة
+2024/25,revenu,ir_professions,18451,2026/27,161,couche texte,ضريبة النشاط المهنى غير التجارى
+2024/25,revenu,ir_salaires,203942,2026/27,161,couche texte,ضريبة المرتبات وما فى حكمها
+2024/25,revenu,is_autres_societes,307470,2026/27,161,couche texte,ضرائب باقى الشركات
+2024/25,revenu,is_petrole,54454,2026/27,161,couche texte,ضرائب البترول
+2024/25,revenu,is_suez,91916,2026/27,161,couche texte,ضرائب قناة السويس
+2024/25,revenu,is_total,453841,2026/27,161,couche texte,جملة
+2024/25,revenu,rcm_banque_centrale,17673,2026/27,161,couche texte,من البنك المركزى
+2024/25,revenu,rcm_banques_commerciales,0,2026/27,161,couche texte,من البنوك التجارية
+2024/25,revenu,rcm_total,17673,2026/27,161,couche texte,جملة
+2024/25,revenu,timbre_salaires,6048,2026/27,161,couche texte,الدمغة على المرتبات
+2024/25,revenu,timbre_specifique,56848,2026/27,161,couche texte,الدمغة النوعية
+2024/25,revenu,timbre_total,62896,2026/27,161,couche texte,جملة
+2024/25,synthese,autres_impots,89408,2026/27,160,couche texte,باقى الضرائب
+2024/25,synthese,douanes,110727,2026/27,160,couche texte,الضرائب الجمركية
+2024/25,synthese,impots_generaux,1208418,2026/27,160,couche texte,الضرائب على الدخل
+2024/25,synthese,total_impots,2202281,2026/27,160,couche texte,اإلجمالى
+2024/25,synthese,tva,793727,2026/27,160,couche texte,الضريبة على القيمة المضافة
+2024/25,tva,services_autres,21199,2026/27,162,couche texte,خدمات أخرى
+2024/25,tva,services_hotels,15515,2026/27,162,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2024/25,tva,services_sous_traitance,49636,2026/27,162,couche texte,خدمات التشغيل للغير
+2024/25,tva,services_telecom,24603,2026/27,162,couche texte,خدمات االتصاالت الدولية والمحلية
+2024/25,tva,services_total,110953,2026/27,162,couche texte,جملة
+2024/25,tva,tableau_autres,49620,2026/27,162,couche texte,أخـرى
+2024/25,tva,tableau_petrole,26414,2026/27,162,couche texte,المنتجات البترولية
+2024/25,tva,tableau_tabac,93751,2026/27,162,couche texte,السجائر والتبغ
+2024/25,tva,tableau_total,169784,2026/27,162,couche texte,جملة
+2024/25,tva,tva,793727,2026/27,162,couche texte,إجمالى الضريبة على القيمة المضافة
+2024/25,tva,tva_biens_importes,348164,2026/27,162,couche texte,الضريبة على السلع المستوردة
+2024/25,tva,tva_biens_locaux,164825,2026/27,162,couche texte,الضريبة على السلع المحلية
+2024/25,tva,tva_biens_total,512990,2026/27,162,couche texte,جملة

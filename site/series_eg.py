@@ -193,3 +193,56 @@ def en_part_du_pib(t: pd.DataFrame) -> pd.DataFrame:
     """Montants en milliards d'EGP (exercices en colonnes) → % du PIB (valeurs calculées).
     Les exercices sans PIB publié restent vides."""
     return t * 100 / pib().reindex(t.columns).values
+
+
+# Recettes fiscales réalisées par impôt (tableaux d'impôts du البيان المالي, colonnes « فعلى »).
+POSTES_IMPOTS = {
+    "ir_salaires": "Personal income tax: wages",
+    "ir_activites": "Personal income tax: business and professions",
+    "ir_fonciere": "Personal income tax: real estate",
+    "is_total": "Corporate profits tax",
+    "divers_bons_obligations": "Tax on Treasury bills and bonds",
+    "autres_revenu": "Other income taxes (stamp, capital, other)",
+    "tva_biens_total": "VAT on goods",
+    "services_total": "VAT on services",
+    "tableau_total": "Table tax (tobacco, petroleum, other)",
+    "douanes": "Customs duties",
+    "autres_impots": "Other taxes",
+}
+
+
+def impots_long() -> pd.DataFrame:
+    """Recettes fiscales réalisées, millions d'EGP : pour chaque exercice et chaque poste, la
+    dernière édition qui le donne (l'édition 2025/26 n'a ni TVA ni douanes lisibles)."""
+    d = pd.read_csv(DATA / "impots-realise.csv")
+    d = d[(d["tableau"] != "synthese") | d["code"].isin(["autres_impots", "total_impots"])]
+    derniere = d.groupby(["annee", "code"])["edition"].transform("max")
+    return d[d["edition"] == derniere]
+
+
+def impots_postes() -> pd.DataFrame:
+    """Recettes fiscales par poste (milliards d'EGP), exercices en lignes ; contrôle du total.
+
+    Regroupements (sommes de lignes publiées) : activités = commerciales et industrielles +
+    professions + cessions immobilières ; autres impôts sur le revenu = impôts généraux moins
+    personnes physiques, sociétés et bons du Trésor (capitaux mobiliers, timbre, solidarité,
+    plus-values, autres).
+    """
+    p = impots_long().pivot(index="annee", columns="code", values="millions_egp").fillna(0)
+    out = pd.DataFrame(index=p.index)
+    out["ir_salaires"] = p["ir_salaires"]
+    out["ir_activites"] = (p["ir_commercial_industriel"] + p["ir_professions"]
+                           + p.get("ir_cessions_immobilieres", 0))
+    out["ir_fonciere"] = p["ir_fonciere"]
+    out["is_total"] = p["is_total"]
+    out["divers_bons_obligations"] = p["divers_bons_obligations"]
+    out["autres_revenu"] = (p["impots_generaux"] - p["ir_pp_total"] - p["is_total"]
+                            - p["divers_bons_obligations"])
+    for c in ("tva_biens_total", "services_total", "tableau_total", "douanes", "autres_impots"):
+        out[c] = p[c]
+    ecart = (out.sum(axis=1) - p["total_impots"]).abs()
+    assert (ecart <= 3).all(), ecart[ecart > 3]  # arrondis du tableau publié
+    out = out.rename(columns=POSTES_IMPOTS)
+    out["Total taxes"] = p["total_impots"]
+    out.index.name = None
+    return out / 1000

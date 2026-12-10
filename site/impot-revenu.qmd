@@ -1,5 +1,20 @@
 # Personal income tax {#sec-income-tax}
 
+```{python}
+#| echo: false
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd()))
+import matplotlib.pyplot as plt
+from IPython.display import Markdown
+import series_eg as s
+
+imp = s.impots_postes()
+REVENU = ["Personal income tax: wages", "Personal income tax: business and professions",
+          "Personal income tax: real estate", "Corporate profits tax",
+          "Tax on Treasury bills and bonds", "Other income taxes (stamp, capital, other)"]
+```
+
 ::: {.callout-note appearance="simple"}
 ## Sources and dating
 
@@ -10,7 +25,10 @@ Income Tax Law No. 91 of 2005 [@loi91-2005] and the laws that have rewritten its
 No. 82 of 2017 [@loi82-2017], Law No. 97 of 2018 [@loi97-2018], Law No. 26 of 2020
 [@loi26-2020], Law No. 30 of 2023 [@loi30-2023] and Law No. 175 of 2023 [@loi175-2023]. Law
 No. 7 of 2024 [@loi7-2024] has so far been read only in a reproduction. Amounts in current
-Egyptian pounds (EGP) per year.
+Egyptian pounds (EGP) per year. Revenue: tables of taxes of the
+[financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2018/19 to
+2026/27 [@bayan2018; @bayan2019; @bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024;
+@bayan2025; @bayan2026].
 :::
 
 This chapter covers the tax on the income of natural persons. Law No. 91 of 2005 levies it on the
@@ -28,7 +46,7 @@ beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-
 
 | Date and text | Before → after | What it creates |
 |:--------------|:---------------|:----------------|
-| 2005, Law No. 91 of 2005 | Earlier law, not covered here → schedule of art. 8 | The present law: progressive schedule (art. 8), personal exemption for wage earners (art. 13) |
+| [July 2005](#r-ir-2005), Law No. 91 of 2005 | Earlier law, not covered here → three rates, 10 % to 20 %, above 5,000 EGP | The present law: progressive schedule (art. 8), personal exemption for wage earners (art. 13) |
 | [July 2017](#r-ir-2017), Law No. 82 of 2017 | Four rates, 10 % to 25 % → four rates, 10 % to 22.5 %, above a zero-rate band of 7,200 EGP | A *tax reduction* that falls as income rises: 80 %, 40 % or 5 % of the tax according to the highest bracket reached, none in the top bracket |
 | [July 2020](#r-ir-2020), Law No. 26 of 2020 | One schedule with reductions → six rates, 2.5 % to 25 %, above a zero-rate band of 15,000 EGP | *Classes* of total income: above 600,000 EGP, the lower brackets are withdrawn step by step |
 
@@ -37,21 +55,76 @@ beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-
 - **The top rate has moved between 20 % and 27.5 %.** A rate of 25 % appears in 2011 above
   10 million EGP; its threshold falls to 250,000 EGP in 2013; the top rate is 22.5 % from 2017,
   25 % above 400,000 EGP from 2020, and 27.5 % above 1,200,000 EGP of income from 2023.
-- **The zero-rate band has been raised at almost every reform**, from 5,000 EGP (2011-2015) to
+- **The zero-rate band has been raised at almost every reform**, from 5,000 EGP (2005-2015) to
   7,200 EGP (2017), 8,000 EGP (2018), 15,000 EGP (2020), 21,000 EGP (July 2023) and 30,000 EGP (October 2023), and again
   in 2024.
 - **Since 2017, the advantages of the lower brackets are reserved for modest incomes**, first
   through the tax reduction, then, from 2020, through the classes of total income.
 
 All taxes together brought in 2,202 billion EGP in 2024/25, 83 % of State revenue
-(@sec-budget). The share of the personal income tax in this total is not yet set out here.
+(@sec-budget). The personal income tax yields 375 billion of this, 17 % of all taxes and 2.1 % of
+GDP, against 35 billion, 11.5 % and 1.4 % in 2014/15 (@sec-it-revenue).
 
-<!-- TODO (donnees) : rendement de l'impôt sur le revenu des personnes physiques (salaires et
-activités) par exercice — quatrième dépouillement des exposés financiers et comptes définitifs. -->
+The chapter sets out the revenue of the tax (@sec-it-revenue), how it is computed
+(@sec-it-calculation), then the reforms of the schedule (@sec-it-reforms), the law in force
+(@sec-it-state-of-law) and the provisions outside the schedule amended in 2026 (@sec-it-2026).
 
-The chapter sets out how the tax is computed (@sec-it-calculation), then the reforms of the
-schedule (@sec-it-reforms), the law in force (@sec-it-state-of-law) and the provisions outside
-the schedule amended in 2026 (@sec-it-2026).
+## Revenue {#sec-it-revenue}
+
+The financial statement classes the personal income tax among the "general taxes" (الضرائب
+العامة), renamed "taxes on income" (الضرائب على الدخل) from the 2025/26 edition, with the tax on
+the profits of companies, the tax on Treasury bills and bonds, the stamp duty and smaller taxes
+(@fig-it-revenue).
+
+- **The personal income tax grows faster than taxes as a whole**: 11.5 % of all taxes in
+  2014/15, 9.5 % in 2017/18, 13.1 % in 2019/20, 17.0 % in 2024/25.
+- **Wages bring in a shrinking share of it**: 68 % in 2014/15, 54 % in 2024/25. The tax on
+  commercial, industrial and professional activities rises from 11 to 168 billion EGP.
+- **The corporate profits tax remains the largest income tax** (454 billion in 2024/25, 21 % of
+  all taxes), of which 92 billion from the Suez Canal and 54 billion from petroleum companies.
+- **The tax on Treasury bills and bonds** goes from 17 billion (5.5 % of taxes) in 2014/15 to
+  292 billion (13.3 %) in 2024/25.
+
+```{python}
+#| label: fig-it-revenue
+#| fig-cap: "Actual revenue of income taxes, 2014/15-2024/25 (billion current EGP)"
+couleurs = ["#01665e", "#5ab4ac", "#c7eae5", "#d8b365", "#8c510a", "#bababa"]
+fig, ax = plt.subplots(figsize=(9, 5))
+bas = None
+for col, c in zip(REVENU, couleurs):
+    ax.bar(imp.index, imp[col], bottom=bas, label=col, color=c, width=0.75)
+    bas = imp[col] if bas is None else bas + imp[col]
+ax.set_ylabel("billion current EGP")
+ax.tick_params(axis="x", rotation=45)
+ax.legend(fontsize=8, loc="upper left", frameon=False)
+ax.spines[["top", "right"]].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+*Source*: Ministry of Finance, البيان المالي, editions 2018/19 to 2026/27, tables "مكونات
+الضرائب" and "الضرائب العامة" (actual columns); each fiscal year from the latest edition that
+gives it. *How to read*: in 2024/25, income taxes bring in 1,208 billion EGP, of which 204
+billion from the tax on wages.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-it-revenue
+#| tbl-cap: "Actual revenue of income taxes, 2014/15-2024/25 (billion current EGP)"
+t = imp[REVENU].copy()
+t["Total income taxes"] = t.sum(axis=1)
+t["Total taxes"] = imp["Total taxes"]
+Markdown(t.T.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
+```
+:::
+
+*Source*: as for @fig-it-revenue. "Business and professions": commercial and industrial
+activities and non-commercial professions (the tax on real estate disposals, listed in the 2026/27
+edition, has no actual revenue). "Real estate":
+the tax on income from built property (ضريبة الثروة العقارية). "Other income taxes": tax on
+movable capital, stamp duty, social solidarity tax, capital gains tax and other. Sections add up
+to the published totals, up to rounding (±2 million); total taxes equal those of the final
+account laws (@sec-budget).
 
 ## How the tax is computed {#sec-it-calculation}
 
@@ -59,8 +132,8 @@ The tax of a resident individual results from four steps.
 
 1. *Net income* is computed for each category of income (wages, commercial and industrial
    activities, non-commercial professions, real estate), after the charges the law allows.
-2. For wage earners, the *personal exemption* of art. 13, para. 1 is deducted: 7,000 EGP a year
-   from September 2013, 9,000 EGP from May 2020, 15,000 EGP from July 2023.
+2. For wage earners, the *personal exemption* of art. 13, para. 1 is deducted: 4,000 EGP a year
+   from July 2005, 7,000 EGP from September 2013, 9,000 EGP from May 2020, 15,000 EGP from July 2023.
 3. Total net income is rounded down to the nearest ten pounds.
 4. The *schedule* of art. 8 is applied to this income.
 
@@ -78,8 +151,8 @@ Under the schedule of Law No. 175 of 2023, for $R = 100{,}000$ EGP: nothing on t
 the remaining 40,000 EGP (8,000), so $T = 1{,}500 + 2{,}250 + 8{,}000 = 11{,}750$ EGP.
 
 <!-- TODO (juriste) : articles de la loi 91/2005 définissant les catégories de revenu, les charges
-déductibles et l'arrondi (lus ici d'après le registre) ; montant de l'exonération personnelle
-avant 2013 ; 20 000 EGP en 2024 (loi 7/2024, lue sur reproduction). -->
+déductibles (lus ici d'après le registre ; l'arrondi est lu au JO, art. 8) ; exonération
+personnelle de 4 000 EGP lue au JO (art. 13/1) ; 20 000 EGP en 2024 (loi 7/2024, lue sur reproduction). -->
 
 ## The reforms of the schedule {#sec-it-reforms}
 
@@ -87,7 +160,12 @@ Between 2011 and 2024 the schedule was rewritten at nine dates. Three of them ar
 (@tbl-it-breaks); the others move the thresholds and the rates within the same structure. The
 full list, text by text, closes this section.
 
-### 2011-2016: a fourth rate for high incomes {#sec-it-reform-2011}
+### 2005-2016: three rates, then a fourth for high incomes {#sec-it-reform-2011}
+
+Law No. 91 of 2005 taxes the part of total net income above 5,000 EGP (art. 7) at 10 % up to
+20,000 EGP, 15 % up to 40,000 EGP and 20 % beyond (art. 8), with a personal exemption of 4,000
+EGP a year for wage earners (art. 13). It applies to wages from [1 July 2005](#r-ir-2005) and to
+the other income from the financial year 2005 (promulgating law, art. 9).
 
 From [1 July 2011](#r-ir-2011), Decree-law No. 51 of 2011, adopted with the budget, adds a rate
 of 25 % above 10 million EGP to the three rates of 10 %, 15 % and 20 % (art. 12). Law No. 11 of
@@ -100,20 +178,21 @@ From [5 June 2014](#r-ir-2014), Decree-law No. 44 of 2014 adds, for three years 
 financial year, a temporary tax of 5 % on the part of income above 1 million EGP, due by natural
 and legal persons.
 
-| Bracket of net income (EGP) | 2011<br>(Decree-law 51/2011) | 2013<br>(Law 11/2013) |
-|:-----------------------------|----:|----:|
-| up to 5,000 | 0 % | 0 % |
-| 5,000 to 20,000 | 10 % | 10 % |
-| 20,000 to 30,000 | 15 % | 10 % |
-| 30,000 to 40,000 | 15 % | 15 % |
-| 40,000 to 45,000 | 20 % | 15 % |
-| 45,000 to 250,000 | 20 % | 20 % |
-| 250,000 to 10,000,000 | 20 % | 25 % |
-| above 10,000,000 | 25 % | 25 % |
+| Bracket of net income (EGP) | 2005<br>(Law 91/2005) | 2011<br>(Decree-law 51/2011) | 2013<br>(Law 11/2013) |
+|:-----------------------------|----:|----:|----:|
+| up to 5,000 | 0 % | 0 % | 0 % |
+| 5,000 to 20,000 | 10 % | 10 % | 10 % |
+| 20,000 to 30,000 | 15 % | 15 % | 10 % |
+| 30,000 to 40,000 | 15 % | 15 % | 15 % |
+| 40,000 to 45,000 | 20 % | 20 % | 15 % |
+| 45,000 to 250,000 | 20 % | 20 % | 20 % |
+| 250,000 to 10,000,000 | 20 % | 20 % | 25 % |
+| above 10,000,000 | 20 % | 25 % | 25 % |
 
-: Schedule of art. 8, 2011 and 2013 (marginal rate by bracket) {#tbl-it-2011-2013}
+: Schedule of art. 8, 2005, 2011 and 2013 (marginal rate by bracket) {#tbl-it-2011-2013}
 
-Source: Decree-law No. 51 of 2011, art. 12 [@dl51-2011]; Law No. 11 of 2013, art. 1-2
+Source: Law No. 91 of 2005, art. 7-8 (*Gazette* p. 11) [@loi91-2005]; Decree-law No. 51 of
+2011, art. 12 [@dl51-2011]; Law No. 11 of 2013, art. 1-2
 [@loi11-2013].
 
 A decree-law of August 2015 (No. 96 of 2015) amended the schedule again; the schedule applied
@@ -195,7 +274,7 @@ Source: Law No. 30 of 2023, art. 8 and 13 as replaced (*Gazette* p. 6-7) [@loi30
 
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
-| 2005 []{#r-ir-2005} | break | Law No. 91 of 2005, art. 7, 8 and 13 [@loi91-2005] | Founding schedule, read here only in translation |
+| 1 July 2005 (wages) []{#r-ir-2005} | break | Law No. 91 of 2005, art. 7, 8 and 13 [@loi91-2005] | Exempt up to 5,000 EGP; 10 % to 20,000; 15 % to 40,000; 20 % above; personal exemption 4,000 EGP |
 | 1 July 2011 []{#r-ir-2011} | step | Decree-law No. 51 of 2011, art. 12 [@dl51-2011] | 10 %, 15 %, 20 % → adds 25 % above 10,000,000 EGP |
 | (never applied) []{#r-ir-2012} | – | Decree-law No. 101 of 2012, art. 2 [@dl101-2012] | 0 to 5,000; 10 % to 30,000; 15 % to 45,000; 20 % to 1,000,000; 25 % above; postponed by Law No. 11 of 2013 |
 | 1 June 2013 (wages) []{#r-ir-2013} | step | Law No. 11 of 2013, art. 1-2 [@loi11-2013] | 25 % above 250,000 EGP; personal exemption 7,000 EGP from 1 September 2013 |
@@ -263,10 +342,28 @@ Exonération personnelle (art. 13/1) : 20 000 EGP. -->
 
 ## Provisions outside the schedule amended in 2026 {#sec-it-2026}
 
-Law No. 151 of 2026, in force the day after its publication (signed on 28 July 2026), does not
-amend the schedule of art. 8 [@loi151-2026]. It deals with real estate disposals, capital gains
-on unlisted securities, the taxation of dividends, thin capitalisation, and the deduction of the
-solidarity contribution to universal health insurance (@sec-sc-uhi). Its text has so far been
-read only in a reproduction; its rates will be given once the official text is read.
+Law No. 151 of 2026, published in the Official Gazette on 28 July 2026 and in force the next day,
+does not amend the schedule of art. 8 [@loi151-2026]. Its main provisions, as corrected by the
+corrigendum of 8 August 2026:
 
-<!-- TODO (documentaliste) : loi 151/2026 au JO (fac-similé) ; date de publication exacte. -->
+- **Real estate disposals** (art. 42): 2.5 % of the total price of a disposal of built property
+  or of building land, with no deduction, paid within sixty days.
+- **Dividends** (art. 56 bis): 10 % of the distributions, with no deduction of costs, for
+  non-resident natural persons and for legal persons; 5 % when the securities are listed on the
+  Egyptian Exchange. Distributions in free shares are excluded.
+- **Capital gains**: gains on unlisted securities and company shares are taxed (art. 46 bis 3
+  and 4); gains on securities listed on the Egyptian Exchange are added to the exempt profits of
+  art. 31, and their losses may be neither deducted nor carried forward (art. 31, item 7), except
+  when the disposal delists the company. Tax not paid on such gains since 16 June 2023 is waived
+  (art. 5 of the law).
+- **Deduction of the solidarity contribution** to universal health insurance from taxable income
+  (art. 23, item 10, and art. 33, item 5; @sec-sc-uhi).
+- **Listings**: a company that lists its shares on the Egyptian Exchange, with a market value of
+  at least 50 billion EGP and a float of at least 20 % or 10 billion EGP, deducts 15 % from its
+  tax for three years (art. 3 of the law).
+- **Small firms**: for the tax periods from 1 January 2023 to March 2025, firms with a turnover
+  below 10 million EGP may be assessed at 0.5 %, 0.75 % or 1 % of turnover (1 to 2, 2 to 3 and
+  3 to 10 million EGP), or at a flat 1,000, 2,500 or 5,000 EGP a year below 1 million EGP
+  (art. 4 of the law).
+
+The law also repeals art. 18, whose rules remain applicable to the tax period 2027 and earlier.

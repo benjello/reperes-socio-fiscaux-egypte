@@ -145,17 +145,43 @@
 - [x] 2026-12-10 : **décision humaine** sur IR 7/2024, loi 8/2024, loi 151/2026 et barème
       d'origine de 91/2005 : **pas de publication sur reproduction**, on attend le fac-similé. Pages :
       existence et objet des lois seulement, sans valeur (taux de 151/2026 retirés).
+- [x] 2026-12-10 : loi 151/2026 lue sur le PDF ETA (`jo-loi-151-2026-ir-ar.pdf`, JO n° 30 مكرر
+      (أ) du 28/7/2026, p. 10-19, impression doPDF comme 149/2026 déjà `verifie`) et le rectificatif
+      du 8/8/2026 (art. 42 et non 43 ; exercices 2023 et non 2022 ; art. 29 bis et non 39 bis) ;
+      registre `verifie` ; § `sec-it-2026` publié (taux, forfaits, incitation de cotation) ;
+      référence `loi151-2026` → JO.
+- [ ] **Question humaine** : le PDF d'ETA pour 7/2024 est le même fichier que la copie manshurat
+      (Wondershare, sans image ; idem investinegypt.gov.eg). 149/2026 et 151/2026 (doPDF, sans
+      image, publiés par ETA) sont acceptés comme `verifie`. Accepter aussi la copie ETA de 7/2024
+      (et la copie manshurat de 8/2024, même numéro 7 مكرر (أ)), ou exiger une image du JO ? Image
+      du numéro complet : dspace.id.com.eg, handle 123456789/3772 (Amiriya), téléchargement soumis
+      à compte (401) — à ouvrir à la main si l'humain a un accès.
 - [ ] Fac-similés à trouver : IR 7/2024 (tableau prêt en commentaire dans `impot-revenu.qmd`),
-      8/2024, 151/2026 (date de publication exacte), barème d'origine de 91/2005. Pistes : pages 20+
+      8/2024 (barème d'origine de 91/2005 : trouvé le 2026-12-10, voir ci-dessous). Pistes : pages 20+
       de la liste des lois du MF, cc.gov.eg, laweg.net, numéro 7 مكرر (أ) de 2024 auprès d'Amiriya.
-- [ ] Rendement par impôt (IR personnes physiques, TVA et impôt du tableau) et recettes de
-      cotisations : quatrième dépouillement (exposés financiers, comptes définitifs) non lancé ;
-      versements du Trésor à l'Autorité (art. 111) à rapprocher du chapitre 4.
+- [x] 2026-12-11 : rendement par impôt — série `data/series/impots-realise.csv` (instantané de
+      sources-mena `egypte-impots-realise.csv`, script `egypte_impots.py`, registre « Égypte —
+      recettes fiscales réalisées par impôt », `verifie`) : tableaux d'impôts du البيان المالي,
+      éditions 2018/19-2026/27, réalisé 2014/15-2024/25 ; total = lois de règlement au million.
+      Sections « Revenue » dans `impot-revenu.qmd` (fig. et tableau des impôts sur le revenu) et
+      `tva.qmd` (TVA, tableau, douanes) ; `series_eg.impots_postes()` contrôle le total.
+      `cotisations.qmd` : contribution du Trésor au chapitre 4 (réalisé) et décomposition de
+      l'annuité de l'art. 111 publiée pour le projet 2026/27 (169 211 M au ch. 4 sur 254 232 M).
+- [ ] Recettes de cotisations de la NOSI (comptes de l'Autorité, hors budget) et de l'assurance
+      santé universelle : aucune source au corpus ; recherche web impossible le 2026-12-11
+      (crédit Brave épuisé). Part de l'annuité art. 111 réglée en obligations, par exercice.
+- [ ] Impôts : réalisé 2011/12-2013/14 (éditions 2015/16 et 2017/18 du البيان المالي, même
+      tableau en couche texte) ; tableau « الضرائب الأخرى » au détail (impôt sur les bâtiments,
+      droits, redevance du canal) ; TVA et douanes de l'édition 2025/26 (glyphes vectoriels, non
+      lus — années couvertes par 2024/25 et 2026/27) ; monnaie constante et % du PIB en tableau.
+- [ ] Socle : `socle-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
+      `site/*.qmd`) — à corriger dans le socle.
 - [ ] Monnaie constante (r. 8-9) : bornes de cotisation et montants fixes du tabac — il faut un
       indice des prix calendaire (l'instantané n'a que des moyennes d'exercice, jusqu'à 2024/25).
 - [ ] IR : classes intermédiaires (600 000-1 200 000) de la loi 175/2023 à relever, avec la coquille
-      de l'en-tête « 1 000 000 » ; articles de la loi 91/2005 (catégories, charges, arrondi) ;
-      exonération personnelle avant 2013 ; population couverte.
+      de l'en-tête « 1 000 000 » ; articles de la loi 91/2005 (catégories, charges ; le scan du JO est
+      désormais au corpus, `jo-loi-91-2005-ir-ar.pdf`) ; population couverte. (Exonération
+      personnelle avant 2013 : 4 000 EGP, lue au JO le 2026-12-10.)
 - [ ] TVA : articles de déduction et de remboursement ; articulation impôt du tableau / taux
       général ; bornes de prix des cigarettes en 2026 (+12 %/an de 177/2023) ; liste des
       exonérations en vigueur ; arrêtés sur le seuil de 500 000.
@@ -164,9 +190,19 @@
       publié ; règlement et calendrier par gouvernorat de la loi 2/2018.
 - [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `socle-engendrer`).
 - [ ] Lacunes documentaires inchangées : décret-loi 96/2015 introuvable (grille 2015-2017) ; JO
-      d'origine des lois 91/2005 et 11/1991 ; fin de l'impôt temporaire de 44/2014.
+      d'origine de la loi 11/1991 (celui de 91/2005 trouvé le 2026-12-10) ; fin de l'impôt temporaire de 44/2014.
 - [ ] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) à ajouter.
 
 ## Corrections faites en route
 - 2026-12-08 : registre sources-mena, loi 12/2021 (2019/20) — l'« écart de 10 000 EGP » entre
   la somme des chapitres et le total des dépenses était une erreur d'addition (somme exacte).
+
+- [x] 2026-12-10 : barème d'origine de la loi 91/2005 lu sur le scan du JO n° 23 تابع du 9/6/2005
+      (ETA, `law_no.91-2005.pdf`, 71 images de page avec l'en-tête du JO ; capturé dans sources-mena
+      `jo-loi-91-2005-ir-ar.pdf`) : art. 7 (au-delà de 5 000), art. 8 (10 / 15 / 20 %, seuils
+      20 000 et 40 000, arrondi à la dizaine inférieure), p. 11 ; art. 13/1 (4 000), p. 13 ;
+      promulgation art. 9 (salaires au 1er du mois suivant la publication, autres revenus dès
+      l'exercice 2005), p. 5. Registre `verifie` ; publié dans `impot-revenu.qmd` (tableau des
+      ruptures, étape 2, colonne 2005 de `tbl-it-2011-2013`, ligne `r-ir-2005`, § renommé
+      « 2005-2016 ») ; référence `loi91-2005` → JO (ETA). Autre scan du même numéro :
+      nib.gov.eg (36 images, 300 dpi, deux pages par image), non capturé.

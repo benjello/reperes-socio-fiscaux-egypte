@@ -1,5 +1,20 @@
 # Value added tax {#sec-vat}
 
+```{python}
+#| echo: false
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd()))
+import matplotlib.pyplot as plt
+from IPython.display import Markdown
+import pandas as pd
+import series_eg as s
+
+imp = s.impots_postes()
+TVA = ["VAT on goods", "VAT on services", "Table tax (tobacco, petroleum, other)"]
+det = s.impots_long().pivot(index="annee", columns="code", values="millions_egp") / 1000
+```
+
 ::: {.callout-note appearance="simple"}
 ## Sources and dating
 
@@ -9,7 +24,9 @@ it, each read in the *Gazette*: Law No. 3 of 2022 [@loi3-2022], Law No. 177 of 2
 [@loi177-2023], Law No. 157 of 2025 [@loi157-2025] and Law No. 149 of 2026 [@loi149-2026]. The
 general sales tax law it replaced, Law No. 11 of 1991, has been read only in an official
 compilation of 2009 [@loi11-1991]. Rates in % of the taxable value; specific amounts in current
-Egyptian pounds (EGP) or piastres (100 piastres = 1 EGP).
+Egyptian pounds (EGP) or piastres (100 piastres = 1 EGP). Revenue: tables of taxes of the
+[financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2018/19 to
+2026/27; billion current EGP, fiscal years from July to June.
 :::
 
 This chapter covers the value added tax (الضريبة على القيمة المضافة), levied on the supply of
@@ -43,14 +60,75 @@ exemptions (@tbl-vat-stages).
   on top of 50 % of the retail price.
 
 All taxes together brought in 2,202 billion EGP in 2024/25, 83 % of State revenue
-(@sec-budget). The share of VAT in this total is not yet set out here.
+(@sec-budget). VAT, table tax included, yields 794 billion of this, 36 % of all taxes and 4.4 % of
+GDP (@sec-vat-revenue).
 
-<!-- TODO (donnees) : rendement de la TVA et de l'impôt du tableau par exercice (exposés financiers,
-comptes définitifs) — quatrième dépouillement. -->
+The chapter sets out the revenue of the tax (@sec-vat-revenue), how it is computed
+(@sec-vat-calculation), its rates (@sec-vat-rates), the table and tobacco (@sec-vat-table), and
+the law in force (@sec-vat-state-of-law).
 
-The chapter sets out how the tax is computed (@sec-vat-calculation), its rates
-(@sec-vat-rates), the table and tobacco (@sec-vat-table), and the law in force
-(@sec-vat-state-of-law).
+## Revenue {#sec-vat-revenue}
+
+The financial statement gives the revenue of VAT in three parts: the tax on goods, local and
+imported; the tax on the goods of the table, local and imported; the tax on services
+(@fig-vat-revenue). For 2014/15 and 2015/16, its "VAT" column is the general sales tax that VAT
+replaced in September 2016.
+
+- **VAT is the largest tax**: 36 % of all taxes in 2024/25, after a peak of 42 % in 2017/18 and
+  2018/19, the first two years at 14 %; 4.3 % of GDP in 2014/15 and 4.4 % in 2024/25.
+- **The table weighs less and less**: 38 % of VAT revenue in 2014/15, 40 % in 2017/18, 21 % in
+  2024/25. Tobacco brings in 94 billion EGP in 2024/25; petroleum products 26 billion, after a
+  peak of 57 billion in 2021/22.
+- **Imports carry the tax on goods**: in 2024/25, 348 billion EGP of VAT on imported goods, 165
+  billion on local goods.
+- **Customs duties** bring in 111 billion EGP in 2024/25, 5 % of all taxes, against 7 % in
+  2014/15 (@tbl-vat-revenue).
+
+```{python}
+#| label: fig-vat-revenue
+#| fig-cap: "Actual revenue of VAT and the table tax, 2014/15-2024/25 (billion current EGP)"
+couleurs = ["#01665e", "#5ab4ac", "#d8b365"]
+fig, ax = plt.subplots(figsize=(9, 5))
+bas = None
+for col, c in zip(TVA, couleurs):
+    ax.bar(imp.index, imp[col], bottom=bas, label=col, color=c, width=0.75)
+    bas = imp[col] if bas is None else bas + imp[col]
+ax.set_ylabel("billion current EGP")
+ax.tick_params(axis="x", rotation=45)
+ax.legend(fontsize=8, loc="upper left", frameon=False)
+ax.spines[["top", "right"]].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+*Source*: Ministry of Finance, البيان المالي, editions 2018/19 to 2026/27, tables "الضريبة على
+القيمة المضافة" and "الضرائب والرسوم الجمركية" (actual columns) [@bayan2018; @bayan2019;
+@bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2026]; each fiscal year from
+the latest edition that gives it. *How to read*: in 2024/25, VAT brings in 794 billion EGP, of
+which 170 billion from the goods of the table.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-vat-revenue
+#| tbl-cap: "Actual revenue of VAT, the table tax and customs duties, 2014/15-2024/25 (billion current EGP)"
+t = pd.DataFrame({
+    "VAT on local goods": det["tva_biens_locaux"],
+    "VAT on imported goods": det["tva_biens_importes"],
+    "VAT on services": det["services_total"],
+    "Table: tobacco": det["tableau_tabac"],
+    "Table: petroleum products": det["tableau_petrole"],
+    "Table: other goods": det["tableau_autres"],
+    "Total VAT": det["tva"],
+    "Customs duties": det["douanes"],
+    "Total taxes": imp["Total taxes"],
+})
+t.index.name = None
+Markdown(t.T.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
+```
+:::
+
+*Source*: as for @fig-vat-revenue. 2014/15 and 2015/16: general sales tax. Parts add up to the
+published totals, up to rounding (±2 million).
 
 ## How the tax is computed {#sec-vat-calculation}
 

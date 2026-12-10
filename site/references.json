@@ -852,12 +852,14 @@
   "issued": {
    "date-parts": [
     [
-     2005
+     2005,
+     6,
+     9
     ]
    ]
   },
-  "note": "Implementing regulations: decree No. 991 of 2005.",
-  "URL": "https://www.wipo.int/wipolex/en/legislation/details/19870"
+  "note": "الجريدة الرسمية No. 23 تابع of 9 June 2005: promulgating law p. 2-5, art. 7-8 p. 11, art. 13 p. 13. Scan of the Gazette published by the Egyptian Tax Authority. Implementing regulations: decree No. 991 of 2005.",
+  "URL": "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.91-2005.pdf"
  },
  {
   "id": "loi151-2026",
@@ -873,8 +875,8 @@
     ]
    ]
   },
-  "note": "In force the day after its publication.",
-  "URL": "https://lawhub.info/eg/?p=19390"
+  "note": "الجريدة الرسمية No. 30 مكرر (أ) of 28 July 2026, p. 10-19; in force the next day; corrigendum in No. 32 مكرر of 8 August 2026, p. 8.",
+  "URL": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.151.of_.2026.pdf"
  },
  {
   "id": "loi67-2016",

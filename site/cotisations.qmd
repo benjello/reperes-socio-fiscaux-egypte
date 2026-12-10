@@ -137,8 +137,17 @@ by 5.7 % a year compounded, for fifty years. Law No. 8 of 2024 amends the rule f
 payment (art. 112); its text has so far been read only in a reproduction, and the contributions
 are unchanged.
 
-<!-- TODO (donnees) : versements effectifs du Trésor à l'Autorité (chapitre 4 du budget,
-@sec-subventions) à rapprocher de l'art. 111. -->
+The budget does not pay this annuity in a single line. According to the financial statement for
+2026/27, the Treasury bears 254,232 million EGP under art. 111 in the draft budget: 169,211 million
+in appropriations of Chapter 4, under "contributions to pension funds" (مساهمات فى صناديق
+المعاشات), and the remainder by an issue of bonds at the market rate [@bayan2026]. These are
+budget estimates. In the actual accounts, the Chapter 4 line amounts to 55 billion EGP in
+2019/20, 99 billion in 2020/21, 120 billion in 2021/22, 127 billion in 2022/23, 135 billion in
+2023/24 and 143 billion in 2024/25 (@sec-subventions); the part of the annuity paid in bonds is
+not published for these years.
+
+<!-- TODO (donnees) : part de l'annuité de l'art. 111 réglée en obligations, par exercice
+(réalisé) ; recettes de cotisations de l'Autorité (comptes de la NOSI, hors budget de l'État). -->
 
 ## Comprehensive health insurance {#sec-sc-uhi}
 
