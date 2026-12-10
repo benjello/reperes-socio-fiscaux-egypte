@@ -1,4 +1,261 @@
 annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
+2011/12,douanes,commerce_int_total,392,2015/16,97,couche texte,جملة الضرائب على التجارة الدولية
+2011/12,douanes,douanes,14788,2015/16,97,couche texte,إجمالى الضرائب الجمركية
+2011/12,douanes,douanes_ad_valorem_hors_petrole,12153,2015/16,97,couche texte,الضرائب الجمركية القيمية بخالف البترول
+2011/12,douanes,douanes_ad_valorem_total,13955,2015/16,97,couche texte,جملة
+2011/12,douanes,douanes_amendes,81,2015/16,97,couche texte,إيرادات الغرامات
+2011/12,douanes,douanes_exportations,302,2015/16,97,couche texte,الضرائب على الصادر
+2011/12,douanes,douanes_petrole,1802,2015/16,97,couche texte,رسوم جمركية على المنتجات البترول
+2011/12,douanes,douanes_saisies,10,2015/16,97,couche texte,إيرادات المضبوطات
+2011/12,douanes,douanes_tabac,440,2015/16,97,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2011/12,douanes,douanes_transport_maritime,0,2015/16,97,couche texte,الضرائب الجمركية المخصصة لدعم النقل البحرى
+2011/12,douanes,importations_total,14396,2015/16,97,couche texte,جملة الضرائب على الواردات
+2011/12,revenu,divers_autres,285,2015/16,95,couche texte,أخرى
+2011/12,revenu,divers_bons_obligations,9903,2015/16,95,couche texte,الضرائب على األذون والسندات
+2011/12,revenu,divers_plus_values,0,2015/16,95,couche texte,ضرائب االرباح الرأسمالية
+2011/12,revenu,divers_solidarite,202,2015/16,95,couche texte,ضريبة التضامن اإلجتماعى
+2011/12,revenu,divers_total,10390,2015/16,95,couche texte,جملة
+2011/12,revenu,impots_generaux,110793,2015/16,95,couche texte,إجمالى الضرائب العامة
+2011/12,revenu,ir_commercial_industriel,5263,2015/16,95,couche texte,ضريبة النشاط التجارى والصناعى
+2011/12,revenu,ir_fonciere,104,2015/16,95,couche texte,ضريبة الثروة العقارية
+2011/12,revenu,ir_impot_general,0,2015/16,95,couche texte,الضريبة العامة على الدخل
+2011/12,revenu,ir_pp_total,19440,2015/16,95,couche texte,جملة
+2011/12,revenu,ir_professions,317,2015/16,95,couche texte,ضريبة النشاط المهنى غير التجارى
+2011/12,revenu,ir_salaires,13756,2015/16,95,couche texte,ضريبة المرتبات وما فى حكمها
+2011/12,revenu,is_autres_societes,23674,2015/16,95,couche texte,ضرائب باقى الشركات
+2011/12,revenu,is_banque_centrale,0,2015/16,95,couche texte,ضرائب البنك المركزى
+2011/12,revenu,is_petrole,34075,2015/16,95,couche texte,ضرائب البترول
+2011/12,revenu,is_suez,11800,2015/16,95,couche texte,ضرائب قناة السويس
+2011/12,revenu,is_total,69550,2015/16,95,couche texte,جملة
+2011/12,revenu,rcm_autres,0,2015/16,95,couche texte,أخرى
+2011/12,revenu,rcm_banque_centrale,3676,2015/16,95,couche texte,من البنك المركزى
+2011/12,revenu,rcm_banques_commerciales,18,2015/16,95,couche texte,من البنوك التجارية
+2011/12,revenu,rcm_total,3694,2015/16,95,couche texte,جملة
+2011/12,revenu,timbre_salaires,2254,2015/16,95,couche texte,الدمغة على المرتبات
+2011/12,revenu,timbre_specifique,5465,2015/16,95,couche texte,الدمغة النوعية
+2011/12,revenu,timbre_total,7719,2015/16,95,couche texte,جملة
+2011/12,synthese,autres_impots,9459,2015/16,93,couche texte,باقى اإليرادات الضريبية
+2011/12,synthese,douanes,14788,2015/16,93,couche texte,الضرائب الجمركية
+2011/12,synthese,impots_generaux,110793,2015/16,93,couche texte,الضرائب العامة
+2011/12,synthese,total_impots,207410,2015/16,93,couche texte,اإلجمالى
+2011/12,synthese,tva,72370,2015/16,93,couche texte,ضرائب المبيعات
+2011/12,tva,services_autres,363,2015/16,96,couche texte,خدمات أخرى
+2011/12,tva,services_hotels,1740,2015/16,96,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2011/12,tva,services_sous_traitance,3110,2015/16,96,couche texte,خدمات التشغيل للغير
+2011/12,tva,services_telecom,3928,2015/16,96,couche texte,خدمات االتصاالت الدولية والمحلية
+2011/12,tva,services_total,9141,2015/16,96,couche texte,جملة
+2011/12,tva,tableau_autres,977,2015/16,96,couche texte,أخـرى
+2011/12,tva,tableau_petrole,9120,2015/16,96,couche texte,المنتجات البترولية
+2011/12,tva,tableau_tabac,15959,2015/16,96,couche texte,السجائر والتبغ
+2011/12,tva,tableau_total,26056,2015/16,96,couche texte,جملة
+2011/12,tva,tva,72370,2015/16,96,couche texte,إجمالى ضرائب المبيعات
+2011/12,tva,tva_biens_importes,21607,2015/16,96,couche texte,الضريبة على السلع المستوردة
+2011/12,tva,tva_biens_locaux,15566,2015/16,96,couche texte,الضريبة على السلع المحلية
+2011/12,tva,tva_biens_total,37174,2015/16,96,couche texte,جملة
+2012/13,douanes,commerce_int_total,717,2015/16,97,couche texte,جملة الضرائب على التجارة الدولية
+2012/13,douanes,douanes,16771,2015/16,97,couche texte,إجمالى الضرائب الجمركية
+2012/13,douanes,douanes_ad_valorem_hors_petrole,13825,2015/16,97,couche texte,الضرائب الجمركية القيمية بخالف البترول
+2012/13,douanes,douanes_ad_valorem_total,15626,2015/16,97,couche texte,جملة
+2012/13,douanes,douanes_amendes,102,2015/16,97,couche texte,إيرادات الغرامات
+2012/13,douanes,douanes_exportations,597,2015/16,97,couche texte,الضرائب على الصادر
+2012/13,douanes,douanes_petrole,1801,2015/16,97,couche texte,رسوم جمركية على المنتجات البترول
+2012/13,douanes,douanes_saisies,18,2015/16,97,couche texte,إيرادات المضبوطات
+2012/13,douanes,douanes_tabac,428,2015/16,97,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2012/13,douanes,douanes_transport_maritime,0,2015/16,97,couche texte,الضرائب الجمركية المخصصة لدعم النقل البحرى
+2012/13,douanes,importations_total,16054,2015/16,97,couche texte,جملة الضرائب على الواردات
+2012/13,revenu,divers_autres,359,2015/16,95,couche texte,أخرى
+2012/13,revenu,divers_bons_obligations,13168,2015/16,95,couche texte,الضرائب على األذون والسندات
+2012/13,revenu,divers_plus_values,0,2015/16,95,couche texte,ضرائب االرباح الرأسمالية
+2012/13,revenu,divers_solidarite,233,2015/16,95,couche texte,ضريبة التضامن اإلجتماعى
+2012/13,revenu,divers_total,13760,2015/16,95,couche texte,جملة
+2012/13,revenu,impots_generaux,143975,2015/16,95,couche texte,إجمالى الضرائب العامة
+2012/13,revenu,ir_commercial_industriel,6100,2015/16,95,couche texte,ضريبة النشاط التجارى والصناعى
+2012/13,revenu,ir_fonciere,87,2015/16,95,couche texte,ضريبة الثروة العقارية
+2012/13,revenu,ir_impot_general,0,2015/16,95,couche texte,الضريبة العامة على الدخل
+2012/13,revenu,ir_pp_total,23432,2015/16,95,couche texte,جملة
+2012/13,revenu,ir_professions,333,2015/16,95,couche texte,ضريبة النشاط المهنى غير التجارى
+2012/13,revenu,ir_salaires,16912,2015/16,95,couche texte,ضريبة المرتبات وما فى حكمها
+2012/13,revenu,is_autres_societes,25275,2015/16,95,couche texte,ضرائب باقى الشركات
+2012/13,revenu,is_banque_centrale,8290,2015/16,95,couche texte,ضرائب البنك المركزى
+2012/13,revenu,is_petrole,45816,2015/16,95,couche texte,ضرائب البترول
+2012/13,revenu,is_suez,12150,2015/16,95,couche texte,ضرائب قناة السويس
+2012/13,revenu,is_total,91531,2015/16,95,couche texte,جملة
+2012/13,revenu,rcm_autres,0,2015/16,95,couche texte,أخرى
+2012/13,revenu,rcm_banque_centrale,7204,2015/16,95,couche texte,من البنك المركزى
+2012/13,revenu,rcm_banques_commerciales,5,2015/16,95,couche texte,من البنوك التجارية
+2012/13,revenu,rcm_total,7208,2015/16,95,couche texte,جملة
+2012/13,revenu,timbre_salaires,2796,2015/16,95,couche texte,الدمغة على المرتبات
+2012/13,revenu,timbre_specifique,5248,2015/16,95,couche texte,الدمغة النوعية
+2012/13,revenu,timbre_total,8044,2015/16,95,couche texte,جملة
+2012/13,synthese,autres_impots,10580,2015/16,93,couche texte,باقى اإليرادات الضريبية
+2012/13,synthese,douanes,16771,2015/16,93,couche texte,الضرائب الجمركية
+2012/13,synthese,impots_generaux,143975,2015/16,93,couche texte,الضرائب العامة
+2012/13,synthese,total_impots,251119,2015/16,93,couche texte,اإلجمالى
+2012/13,synthese,tva,79793,2015/16,93,couche texte,ضرائب المبيعات
+2012/13,tva,services_autres,410,2015/16,96,couche texte,خدمات أخرى
+2012/13,tva,services_hotels,1997,2015/16,96,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2012/13,tva,services_sous_traitance,3409,2015/16,96,couche texte,خدمات التشغيل للغير
+2012/13,tva,services_telecom,3952,2015/16,96,couche texte,خدمات االتصاالت الدولية والمحلية
+2012/13,tva,services_total,9767,2015/16,96,couche texte,جملة
+2012/13,tva,tableau_autres,951,2015/16,96,couche texte,أخـرى
+2012/13,tva,tableau_petrole,12328,2015/16,96,couche texte,المنتجات البترولية
+2012/13,tva,tableau_tabac,17251,2015/16,96,couche texte,السجائر والتبغ
+2012/13,tva,tableau_total,30530,2015/16,96,couche texte,جملة
+2012/13,tva,tva,79793,2015/16,96,couche texte,إجمالى ضرائب المبيعات
+2012/13,tva,tva_biens_importes,25458,2015/16,96,couche texte,الضريبة على السلع المستوردة
+2012/13,tva,tva_biens_locaux,14038,2015/16,96,couche texte,الضريبة على السلع المحلية
+2012/13,tva,tva_biens_total,39496,2015/16,96,couche texte,جملة
+2013/14,douanes,commerce_int_total,321,2015/16,97,couche texte,جملة الضرائب على التجارة الدولية
+2013/14,douanes,douanes,17673,2015/16,97,couche texte,إجمالى الضرائب الجمركية
+2013/14,douanes,douanes_ad_valorem_hors_petrole,15135,2015/16,97,couche texte,الضرائب الجمركية القيمية بخالف البترول
+2013/14,douanes,douanes_ad_valorem_total,16935,2015/16,97,couche texte,جملة
+2013/14,douanes,douanes_amendes,123,2015/16,97,couche texte,إيرادات الغرامات
+2013/14,douanes,douanes_exportations,183,2015/16,97,couche texte,الضرائب على الصادر
+2013/14,douanes,douanes_petrole,1800,2015/16,97,couche texte,رسوم جمركية على المنتجات البترول
+2013/14,douanes,douanes_saisies,14,2015/16,97,couche texte,إيرادات المضبوطات
+2013/14,douanes,douanes_tabac,417,2015/16,97,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2013/14,douanes,douanes_transport_maritime,0,2015/16,97,couche texte,الضرائب الجمركية المخصصة لدعم النقل البحرى
+2013/14,douanes,importations_total,17352,2015/16,97,couche texte,جملة الضرائب على الواردات
+2013/14,revenu,divers_autres,380,2015/16,95,couche texte,أخرى
+2013/14,revenu,divers_bons_obligations,15256,2015/16,95,couche texte,الضرائب على األذون والسندات
+2013/14,revenu,divers_plus_values,0,2015/16,95,couche texte,ضرائب االرباح الرأسمالية
+2013/14,revenu,divers_solidarite,259,2015/16,95,couche texte,ضريبة التضامن اإلجتماعى
+2013/14,revenu,divers_total,15894,2015/16,95,couche texte,جملة
+2013/14,revenu,impots_generaux,154573,2015/16,95,couche texte,إجمالى الضرائب العامة
+2013/14,revenu,ir_commercial_industriel,8431,2015/16,95,couche texte,ضريبة النشاط التجارى والصناعى
+2013/14,revenu,ir_fonciere,218,2015/16,95,couche texte,ضريبة الثروة العقارية
+2013/14,revenu,ir_impot_general,0,2015/16,95,couche texte,الضريبة العامة على الدخل
+2013/14,revenu,ir_pp_total,28495,2015/16,95,couche texte,جملة
+2013/14,revenu,ir_professions,509,2015/16,95,couche texte,ضريبة النشاط المهنى غير التجارى
+2013/14,revenu,ir_salaires,19336,2015/16,95,couche texte,ضريبة المرتبات وما فى حكمها
+2013/14,revenu,is_autres_societes,25099,2015/16,95,couche texte,ضرائب باقى الشركات
+2013/14,revenu,is_banque_centrale,4042,2015/16,95,couche texte,ضرائب البنك المركزى
+2013/14,revenu,is_petrole,46060,2015/16,95,couche texte,ضرائب البترول
+2013/14,revenu,is_suez,14312,2015/16,95,couche texte,ضرائب قناة السويس
+2013/14,revenu,is_total,89512,2015/16,95,couche texte,جملة
+2013/14,revenu,rcm_autres,0,2015/16,95,couche texte,أخرى
+2013/14,revenu,rcm_banque_centrale,10604,2015/16,95,couche texte,من البنك المركزى
+2013/14,revenu,rcm_banques_commerciales,458,2015/16,95,couche texte,من البنوك التجارية
+2013/14,revenu,rcm_total,11062,2015/16,95,couche texte,جملة
+2013/14,revenu,timbre_salaires,2916,2015/16,95,couche texte,الدمغة على المرتبات
+2013/14,revenu,timbre_specifique,6694,2015/16,95,couche texte,الدمغة النوعية
+2013/14,revenu,timbre_total,9610,2015/16,95,couche texte,جملة
+2013/14,synthese,autres_impots,11041,2015/16,93,couche texte,باقى اإليرادات الضريبية
+2013/14,synthese,douanes,17673,2015/16,93,couche texte,الضرائب الجمركية
+2013/14,synthese,impots_generaux,154573,2015/16,93,couche texte,الضرائب العامة
+2013/14,synthese,total_impots,260289,2015/16,93,couche texte,اإلجمالى
+2013/14,synthese,tva,77001,2015/16,93,couche texte,ضرائب المبيعات
+2013/14,tva,services_autres,440,2015/16,96,couche texte,خدمات أخرى
+2013/14,tva,services_hotels,1704,2015/16,96,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2013/14,tva,services_sous_traitance,3442,2015/16,96,couche texte,خدمات التشغيل للغير
+2013/14,tva,services_telecom,3877,2015/16,96,couche texte,خدمات االتصاالت الدولية والمحلية
+2013/14,tva,services_total,9463,2015/16,96,couche texte,جملة
+2013/14,tva,tableau_autres,1042,2015/16,96,couche texte,أخـرى
+2013/14,tva,tableau_petrole,3934,2015/16,96,couche texte,المنتجات البترولية
+2013/14,tva,tableau_tabac,19588,2015/16,96,couche texte,السجائر والتبغ
+2013/14,tva,tableau_total,24564,2015/16,96,couche texte,جملة
+2013/14,tva,tva,77001,2015/16,96,couche texte,إجمالى ضرائب المبيعات
+2013/14,tva,tva_biens_importes,28398,2015/16,96,couche texte,الضريبة على السلع المستوردة
+2013/14,tva,tva_biens_locaux,14577,2015/16,96,couche texte,الضريبة على السلع المحلية
+2013/14,tva,tva_biens_total,42974,2015/16,96,couche texte,جملة
+2013/14,douanes,commerce_int_total,321,2017/18,115,couche texte,جملة الضرائب على التجارة الدولية
+2013/14,douanes,douanes,17673,2017/18,115,couche texte,إجمالى الضرائب الجمركية
+2013/14,douanes,douanes_ad_valorem,16935,2017/18,115,couche texte,الضرائب الجمركية القيمية
+2013/14,douanes,douanes_ad_valorem_total,16935,2017/18,115,couche texte,جملة
+2013/14,douanes,douanes_amendes,123,2017/18,115,couche texte,إيرادات الغرامات
+2013/14,douanes,douanes_exportations,183,2017/18,115,couche texte,الضرائب على الصادر
+2013/14,douanes,douanes_saisies,14,2017/18,115,couche texte,إيرادات المضبوطات
+2013/14,douanes,douanes_tabac,417,2017/18,115,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2013/14,douanes,importations_total,17352,2017/18,115,couche texte,جملة الضرائب على الواردات
+2013/14,revenu,divers_autres,380,2017/18,113,couche texte,أخرى
+2013/14,revenu,divers_bons_obligations,15256,2017/18,113,couche texte,الضرائب على الأذون والسندات
+2013/14,revenu,divers_plus_values,0,2017/18,113,couche texte,ضرائب الارباح الرأسمالية
+2013/14,revenu,divers_solidarite,259,2017/18,113,couche texte,ضريبة التضامن الإجتماعى
+2013/14,revenu,divers_total,15894,2017/18,113,couche texte,جملة
+2013/14,revenu,impots_generaux,154573,2017/18,113,couche texte,إجمالى الضرائب العامة
+2013/14,revenu,ir_commercial_industriel,8431,2017/18,113,couche texte,ضريبة النشاط التجارى والصناعى
+2013/14,revenu,ir_fonciere,218,2017/18,113,couche texte,ضريبة الثروة العقارية
+2013/14,revenu,ir_pp_total,28495,2017/18,113,couche texte,جملة
+2013/14,revenu,ir_professions,509,2017/18,113,couche texte,ضريبة النشاط المهنى غير التجارى
+2013/14,revenu,ir_salaires,19336,2017/18,113,couche texte,ضريبة المرتبات وما فى حكمها
+2013/14,revenu,is_autres_societes,25099,2017/18,113,couche texte,ضرائب باقى الشركات
+2013/14,revenu,is_banque_centrale,4042,2017/18,113,couche texte,ضرائب البنك المركزى
+2013/14,revenu,is_petrole,46060,2017/18,113,couche texte,ضرائب البترول
+2013/14,revenu,is_suez,14312,2017/18,113,couche texte,ضرائب قناة السويس
+2013/14,revenu,is_total,89512,2017/18,113,couche texte,جملة
+2013/14,revenu,rcm_banque_centrale,10604,2017/18,113,couche texte,من البنك المركزى
+2013/14,revenu,rcm_banques_commerciales,458,2017/18,113,couche texte,من البنوك التجارية
+2013/14,revenu,rcm_total,11062,2017/18,113,couche texte,جملة
+2013/14,revenu,timbre_salaires,2916,2017/18,113,couche texte,الدمغة على المرتبات
+2013/14,revenu,timbre_specifique,6694,2017/18,113,couche texte,الدمغة النوعية
+2013/14,revenu,timbre_total,9610,2017/18,113,couche texte,جملة
+2013/14,synthese,autres_impots,11041,2017/18,111,couche texte,باقى الإيرادات الضريبية
+2013/14,synthese,douanes,17673,2017/18,111,couche texte,الضرائب الجمركية
+2013/14,synthese,impots_generaux,154573,2017/18,111,couche texte,الضرائب العامة
+2013/14,synthese,total_impots,260289,2017/18,111,couche texte,الإجمالى
+2013/14,synthese,tva,77001,2017/18,111,couche texte,الضريبة على القيمة المضافة
+2013/14,tva,services_autres,440,2017/18,114,couche texte,خدمات أخرى
+2013/14,tva,services_hotels,1704,2017/18,114,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2013/14,tva,services_sous_traitance,3442,2017/18,114,couche texte,خدمات التشغيل للغير
+2013/14,tva,services_telecom,3877,2017/18,114,couche texte,خدمات الاتصالات الدولية والمحلية
+2013/14,tva,services_total,9463,2017/18,114,couche texte,جملة
+2013/14,tva,tableau_autres,1042,2017/18,114,couche texte,أخـرى
+2013/14,tva,tableau_petrole,3934,2017/18,114,couche texte,المنتجات البترولية
+2013/14,tva,tableau_tabac,19588,2017/18,114,couche texte,السجائر والتبغ
+2013/14,tva,tableau_total,24564,2017/18,114,couche texte,جملة
+2013/14,tva,tva,77001,2017/18,114,couche texte,إجمالى الضريبة على القيمة المضافة
+2013/14,tva,tva_biens_importes,28398,2017/18,114,couche texte,الضريبة على السلع المستوردة
+2013/14,tva,tva_biens_locaux,14577,2017/18,114,couche texte,الضريبة على السلع المحلية
+2013/14,tva,tva_biens_total,42974,2017/18,114,couche texte,جملة
+2014/15,douanes,commerce_int_total,407,2017/18,115,couche texte,جملة الضرائب على التجارة الدولية
+2014/15,douanes,douanes,21867,2017/18,115,couche texte,إجمالى الضرائب الجمركية
+2014/15,douanes,douanes_ad_valorem,20955,2017/18,115,couche texte,الضرائب الجمركية القيمية
+2014/15,douanes,douanes_ad_valorem_total,20955,2017/18,115,couche texte,جملة
+2014/15,douanes,douanes_amendes,193,2017/18,115,couche texte,إيرادات الغرامات
+2014/15,douanes,douanes_exportations,180,2017/18,115,couche texte,الضرائب على الصادر
+2014/15,douanes,douanes_saisies,33,2017/18,115,couche texte,إيرادات المضبوطات
+2014/15,douanes,douanes_tabac,506,2017/18,115,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2014/15,douanes,importations_total,21460,2017/18,115,couche texte,جملة الضرائب على الواردات
+2014/15,revenu,divers_autres,465,2017/18,113,couche texte,أخرى
+2014/15,revenu,divers_bons_obligations,16682,2017/18,113,couche texte,الضرائب على الأذون والسندات
+2014/15,revenu,divers_plus_values,0,2017/18,113,couche texte,ضرائب الارباح الرأسمالية
+2014/15,revenu,divers_solidarite,304,2017/18,113,couche texte,ضريبة التضامن الإجتماعى
+2014/15,revenu,divers_total,17450,2017/18,113,couche texte,جملة
+2014/15,revenu,impots_generaux,165223,2017/18,113,couche texte,إجمالى الضرائب العامة
+2014/15,revenu,ir_commercial_industriel,10589,2017/18,113,couche texte,ضريبة النشاط التجارى والصناعى
+2014/15,revenu,ir_fonciere,279,2017/18,113,couche texte,ضريبة الثروة العقارية
+2014/15,revenu,ir_pp_total,35215,2017/18,113,couche texte,جملة
+2014/15,revenu,ir_professions,544,2017/18,113,couche texte,ضريبة النشاط المهنى غير التجارى
+2014/15,revenu,ir_salaires,23803,2017/18,113,couche texte,ضريبة المرتبات وما فى حكمها
+2014/15,revenu,is_autres_societes,38512,2017/18,113,couche texte,ضرائب باقى الشركات
+2014/15,revenu,is_banque_centrale,3691,2017/18,113,couche texte,ضرائب البنك المركزى
+2014/15,revenu,is_petrole,36000,2017/18,113,couche texte,ضرائب البترول
+2014/15,revenu,is_suez,13400,2017/18,113,couche texte,ضرائب قناة السويس
+2014/15,revenu,is_total,91603,2017/18,113,couche texte,جملة
+2014/15,revenu,rcm_banque_centrale,10228,2017/18,113,couche texte,من البنك المركزى
+2014/15,revenu,rcm_banques_commerciales,8,2017/18,113,couche texte,من البنوك التجارية
+2014/15,revenu,rcm_total,10235,2017/18,113,couche texte,جملة
+2014/15,revenu,timbre_salaires,2998,2017/18,113,couche texte,الدمغة على المرتبات
+2014/15,revenu,timbre_specifique,7721,2017/18,113,couche texte,الدمغة النوعية
+2014/15,revenu,timbre_total,10719,2017/18,113,couche texte,جملة
+2014/15,synthese,autres_impots,13335,2017/18,111,couche texte,باقى الإيرادات الضريبية
+2014/15,synthese,douanes,21867,2017/18,111,couche texte,الضرائب الجمركية
+2014/15,synthese,impots_generaux,165223,2017/18,111,couche texte,الضرائب العامة
+2014/15,synthese,total_impots,305957,2017/18,111,couche texte,الإجمالى
+2014/15,synthese,tva,105532,2017/18,111,couche texte,الضريبة على القيمة المضافة
+2014/15,tva,services_autres,527,2017/18,114,couche texte,خدمات أخرى
+2014/15,tva,services_hotels,2334,2017/18,114,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2014/15,tva,services_sous_traitance,4844,2017/18,114,couche texte,خدمات التشغيل للغير
+2014/15,tva,services_telecom,4393,2017/18,114,couche texte,خدمات الاتصالات الدولية والمحلية
+2014/15,tva,services_total,12098,2017/18,114,couche texte,جملة
+2014/15,tva,tableau_autres,1543,2017/18,114,couche texte,أخـرى
+2014/15,tva,tableau_petrole,12004,2017/18,114,couche texte,المنتجات البترولية
+2014/15,tva,tableau_tabac,26463,2017/18,114,couche texte,السجائر والتبغ
+2014/15,tva,tableau_total,40009,2017/18,114,couche texte,جملة
+2014/15,tva,tva,105532,2017/18,114,couche texte,إجمالى الضريبة على القيمة المضافة
+2014/15,tva,tva_biens_importes,35010,2017/18,114,couche texte,الضريبة على السلع المستوردة
+2014/15,tva,tva_biens_locaux,18415,2017/18,114,couche texte,الضريبة على السلع المحلية
+2014/15,tva,tva_biens_total,53425,2017/18,114,couche texte,جملة
 2014/15,douanes,commerce_int_total,407,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
 2014/15,douanes,douanes,21867,2018/19,119,couche texte,إجمالى الضرائب الجمركية
 2014/15,douanes,douanes_ad_valorem,20955,2018/19,119,couche texte,الضرائب الجمركية القيمية
@@ -48,6 +305,55 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2014/15,tva,tva_biens_importes,35010,2018/19,118,couche texte,الضريبة على السلع المستوردة
 2014/15,tva,tva_biens_locaux,18415,2018/19,118,couche texte,الضريبة على السلع المحلية
 2014/15,tva,tva_biens_total,53425,2018/19,118,couche texte,جملة
+2015/16,douanes,commerce_int_total,557,2017/18,115,couche texte,جملة الضرائب على التجارة الدولية
+2015/16,douanes,douanes,28091,2017/18,115,couche texte,إجمالى الضرائب الجمركية
+2015/16,douanes,douanes_ad_valorem,26933,2017/18,115,couche texte,الضرائب الجمركية القيمية
+2015/16,douanes,douanes_ad_valorem_total,26933,2017/18,115,couche texte,جملة
+2015/16,douanes,douanes_amendes,302,2017/18,115,couche texte,إيرادات الغرامات
+2015/16,douanes,douanes_exportations,216,2017/18,115,couche texte,الضرائب على الصادر
+2015/16,douanes,douanes_saisies,40,2017/18,115,couche texte,إيرادات المضبوطات
+2015/16,douanes,douanes_tabac,601,2017/18,115,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2015/16,douanes,importations_total,27534,2017/18,115,couche texte,جملة الضرائب على الواردات
+2015/16,revenu,divers_autres,927,2017/18,113,couche texte,أخرى
+2015/16,revenu,divers_bons_obligations,23069,2017/18,113,couche texte,الضرائب على الأذون والسندات
+2015/16,revenu,divers_plus_values,0,2017/18,113,couche texte,ضرائب الارباح الرأسمالية
+2015/16,revenu,divers_solidarite,648,2017/18,113,couche texte,ضريبة التضامن الإجتماعى
+2015/16,revenu,divers_total,24644,2017/18,113,couche texte,جملة
+2015/16,revenu,impots_generaux,190056,2017/18,113,couche texte,إجمالى الضرائب العامة
+2015/16,revenu,ir_commercial_industriel,9247,2017/18,113,couche texte,ضريبة النشاط التجارى والصناعى
+2015/16,revenu,ir_fonciere,343,2017/18,113,couche texte,ضريبة الثروة العقارية
+2015/16,revenu,ir_pp_total,38419,2017/18,113,couche texte,جملة
+2015/16,revenu,ir_professions,731,2017/18,113,couche texte,ضريبة النشاط المهنى غير التجارى
+2015/16,revenu,ir_salaires,28098,2017/18,113,couche texte,ضريبة المرتبات وما فى حكمها
+2015/16,revenu,is_autres_societes,36926,2017/18,113,couche texte,ضرائب باقى الشركات
+2015/16,revenu,is_banque_centrale,13245,2017/18,113,couche texte,ضرائب البنك المركزى
+2015/16,revenu,is_petrole,37313,2017/18,113,couche texte,ضرائب البترول
+2015/16,revenu,is_suez,14903,2017/18,113,couche texte,ضرائب قناة السويس
+2015/16,revenu,is_total,102387,2017/18,113,couche texte,جملة
+2015/16,revenu,rcm_banque_centrale,10965,2017/18,113,couche texte,من البنك المركزى
+2015/16,revenu,rcm_banques_commerciales,1,2017/18,113,couche texte,من البنوك التجارية
+2015/16,revenu,rcm_total,10966,2017/18,113,couche texte,جملة
+2015/16,revenu,timbre_salaires,3933,2017/18,113,couche texte,الدمغة على المرتبات
+2015/16,revenu,timbre_specifique,9707,2017/18,113,couche texte,الدمغة النوعية
+2015/16,revenu,timbre_total,13640,2017/18,113,couche texte,جملة
+2015/16,synthese,autres_impots,14120,2017/18,111,couche texte,باقى الإيرادات الضريبية
+2015/16,synthese,douanes,28091,2017/18,111,couche texte,الضرائب الجمركية
+2015/16,synthese,impots_generaux,190056,2017/18,111,couche texte,الضرائب العامة
+2015/16,synthese,total_impots,352314,2017/18,111,couche texte,الإجمالى
+2015/16,synthese,tva,120048,2017/18,111,couche texte,الضريبة على القيمة المضافة
+2015/16,tva,services_autres,512,2017/18,114,couche texte,خدمات أخرى
+2015/16,tva,services_hotels,2157,2017/18,114,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2015/16,tva,services_sous_traitance,6845,2017/18,114,couche texte,خدمات التشغيل للغير
+2015/16,tva,services_telecom,4559,2017/18,114,couche texte,خدمات الاتصالات الدولية والمحلية
+2015/16,tva,services_total,14072,2017/18,114,couche texte,جملة
+2015/16,tva,tableau_autres,1756,2017/18,114,couche texte,أخـرى
+2015/16,tva,tableau_petrole,13181,2017/18,114,couche texte,المنتجات البترولية
+2015/16,tva,tableau_tabac,33584,2017/18,114,couche texte,السجائر والتبغ
+2015/16,tva,tableau_total,48521,2017/18,114,couche texte,جملة
+2015/16,tva,tva,120048,2017/18,114,couche texte,إجمالى الضريبة على القيمة المضافة
+2015/16,tva,tva_biens_importes,36352,2017/18,114,couche texte,الضريبة على السلع المستوردة
+2015/16,tva,tva_biens_locaux,21102,2017/18,114,couche texte,الضريبة على السلع المحلية
+2015/16,tva,tva_biens_total,57454,2017/18,114,couche texte,جملة
 2015/16,douanes,commerce_int_total,557,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
 2015/16,douanes,douanes,28091,2018/19,119,couche texte,إجمالى الضرائب الجمركية
 2015/16,douanes,douanes_ad_valorem,26933,2018/19,119,couche texte,الضرائب الجمركية القيمية
