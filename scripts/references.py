@@ -252,6 +252,11 @@ REFS = [
         (2026, 7, 28), "الجريدة الرسمية No. 30 مكرر (أ) of 28 July 2026; in force the next day; "
         "corrigendum in No. 32 مكرر of 8 August 2026.",
         "https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf"),
+    loi("arr417-2025", "Minister of Finance decision No. 417 of 2025 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2025, 10, 23),
+        "الوقائع المصرية No. 237 تابع (ج) of 23 October 2025; in force the next day. Signed copy "
+        "published by the Egyptian Tax Authority.",
+        "https://eta.gov.eg/sites/default/files/2025-12/mof.decision.no_.417.of_.2025.pdf"),
     loi("loi206-2020", "Law No. 206 of 2020 on unified tax procedures", (2020,), ""),
     loi("loi148-2019", "Law No. 148 of 2019 on social insurance and pensions",
         (2019, 8, 19), "الجريدة الرسمية No. 33 bis (أ) of 19 August 2019.",

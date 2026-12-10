@@ -1182,6 +1182,23 @@
   "URL": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf"
  },
  {
+  "id": "arr417-2025",
+  "type": "legislation",
+  "title": "Minister of Finance decision No. 417 of 2025 amending the implementing regulations of the value added tax law (decision No. 66 of 2017)",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     23
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية No. 237 تابع (ج) of 23 October 2025; in force the next day. Signed copy published by the Egyptian Tax Authority.",
+  "URL": "https://eta.gov.eg/sites/default/files/2025-12/mof.decision.no_.417.of_.2025.pdf"
+ },
+ {
   "id": "loi206-2020",
   "type": "legislation",
   "title": "Law No. 206 of 2020 on unified tax procedures",

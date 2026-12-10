@@ -240,15 +240,25 @@
       18 et 30 EGP) puis 400/650/700 (24 et 35) ; mu'assel 150 % (2016) → 175/150 → 200/165 ;
       tabac chauffé 1 400 EGP/kg et liquides 2 EGP/ml dès 2020 ; tabac brut minimum 16 → 20 → 30
       EGP/kg. Publié dans tva.qmd (étapes, `tbl-vat-cigarettes` à cinq colonnes, prose, chronologie).
+- [x] 2026-12-15 : TVA — arrêté 417/2025 (scan signé ETA ; الوقائع المصرية n° 237 تابع (ج) du
+      23/10/2025 d'après la notice dspace, fichier en 401) lu sur image : art. 1 (intrants
+      indirects), 29 (taxe sur le stock à l'enregistrement), 34 bis/4 (lignes de production en
+      envois partiels), 43 (services à caractère continu), 45 bis (alcools +15 %/an dès le
+      1/1/2026, 12 % dès le 1/1/2029) ; loi 157/2025 art. 3 al. 2 (JO p. 5) relue. Publié dans
+      tva.qmd (§ calculation, table, chronologie, état du droit : 3 220 / 4 140 / 5 520 EGP/hl
+      calculés). Statut « verifie » de 417/2025 décidé par la session : **à confirmer par l'humain**.
+      Rectificatif des lois 149-151/2026 relu : déjà intégré. Capturés au corpus : règlement
+      66/2017 (ETA, 120 p., non lu), arrêté 450/2026 (fin des litiges fiscaux, loi 152/2026, hors
+      champ pour l'instant).
 - [ ] TVA, reste : bornes des cigarettes au 29/7/2026 (première hausse au 5/11/2025 ou 2026 ?
       arrêté du Conseil des ministres ?) ; texte des postes d'exonération réécrits (2022, 2025,
       2026) ; loi 3/2017 (art. 2 al. 2, JO n° 2 مكرر (ب) du 15/1/2017 ; absente de la page ETA,
       manshurat injoignable le 2026-12-12) ; prélèvement de la loi 2/2018 sur les cigarettes
       (75 piastres + 25 tous les trois ans jusqu'à 150, art. 40, cité en note par la version
       anglaise ETA) ; art. 37 (imputation sur l'impôt du tableau) ; arrêtés sur le seuil de
-      500 000 ; règlement 66/2017 (conditions de déduction et de remboursement) et ses
-      modifications : arrêtés 329/2017 (délais de déclaration, capturé), 24/2023, 417/2025 (sur la
-      page ETA, non lu) ; arrêtés 418 et 420/2025 (contrats de construction, procédures).
+      500 000 ; règlement 66/2017 (capturé le 2026-12-15, non lu : déduction, remboursement) et ses
+      modifications : arrêtés 329/2017 (délais de déclaration, capturé), 24/2023, 417/2025 (lu le
+      2026-12-15) ; arrêtés 418 et 420/2025 (contrats de construction, procédures).
 - [x] 2026-12-11 (point 5) : règlement 2437/2021 art. 57, 59-60, 132-133 lus (couche texte) :
       accidents du travail 0,5-1 % selon le risque **sans barème publié**, taux réduit de moitié
       (secteur public, employeurs autorisés) ; hausse d'un point « tous les sept ans à compter du
