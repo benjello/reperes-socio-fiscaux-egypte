@@ -1080,6 +1080,40 @@
   "note": "الجريدة الرسمية No. 18 تابع (أ) of 2 May 1991. Read in the Amiriya compilation of 2009."
  },
  {
+  "id": "loi208-2017",
+  "type": "legislation",
+  "title": "Law No. 208 of 2017 amending the value added tax law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     23
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 47 تابع of 23 November 2017, p. 2-3; in force the next day. Facsimile published by the Egyptian Tax Authority.",
+  "URL": "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.208-2017.pdf"
+ },
+ {
+  "id": "loi13-2020",
+  "type": "legislation",
+  "title": "Law No. 13 of 2020 amending the value added tax law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     2,
+     24
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 8 مكرر (ب) of 24 February 2020, p. 2-4; in force the next day. Facsimile published by the Egyptian Tax Authority.",
+  "URL": "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.13-2020.pdf"
+ },
+ {
   "id": "loi3-2022",
   "type": "legislation",
   "title": "Law No. 3 of 2022 amending the value added tax and stamp duty laws",

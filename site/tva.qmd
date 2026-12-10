@@ -31,7 +31,7 @@ Egyptian pounds (EGP) or piastres (100 piastres = 1 EGP). Revenue: tables of tax
 
 This chapter covers the value added tax (الضريبة على القيمة المضافة), levied on the supply of
 goods and services in Egypt and on imports. Law No. 67 of 2016, in force since 8 September 2016,
-sets its general rate (art. 3), its registration threshold (art. 16), a table of goods and services
+sets its general rate (art. 3), its registration threshold (art. 16), a [table](#g-tableau-tva) of goods and services
 taxed at their own rates, and a list of exempt goods and services. It replaced the general sales
 tax of Law No. 11 of 1991 (art. 2 of the promulgation law).
 
@@ -44,8 +44,10 @@ exemptions (@tbl-vat-stages).
 | Date | Text | Nature | What changes |
 |:-----|:-----|:-------|:-------------|
 | [8 September 2016](#r-vat-2016) | Law No. 67 of 2016 | break | VAT replaces the general sales tax: 13 % in 2016/17, 14 % from 2017/18; 5 % on production machinery; registration above 500,000 EGP of sales |
+| [24 November 2017](#r-vat-2017) | Law No. 208 of 2017 | step | Cigarettes 50 % + 3.50-6.50 EGP per packet on new price bands; water-pipe tobacco 175 % imported, 150 % local |
+| [25 February 2020](#r-vat-2020) | Law No. 13 of 2020 | step | Cigarettes 50 % + 4.00-7.00 EGP; water-pipe tobacco 200 % / 165 %; heated tobacco and liquids for electronic cigarettes enter the table |
 | [27 January 2022](#r-vat-2022) | Law No. 3 of 2022 | adjustment | Industrial machinery: payment suspended for one year, then exempted; advertising taxed at 14 % |
-| [5 November 2023](#r-vat-2023) | Law No. 177 of 2023 | step | Tobacco: higher specific amounts on cigarettes, new rates on water-pipe tobacco, heated tobacco and liquids |
+| [5 November 2023](#r-vat-2023) | Law No. 177 of 2023 | step | Tobacco: higher specific amounts on cigarettes, higher rates on water-pipe tobacco, heated tobacco and liquids |
 | [18 July 2025](#r-vat-2025) | Law No. 157 of 2025 | step | Cigarettes and alcoholic drinks raised; crude oil added to the table at 10 %; construction leaves the 5 % rate |
 | [29 July 2026](#r-vat-2026) | Law No. 149 of 2026 | adjustment | 5 % rate extended to medical devices; natural gas added to the table |
 
@@ -198,26 +200,38 @@ drinks, and cars at 1 %, 15 % or 30 %. The table tax is due once, at the first s
 (art. 38). It is not deductible (art. 22), so it stays in the price at every later stage.
 
 Cigarettes are taxed at 50 % of the retail price plus a fixed amount per packet, which depends on
-the price band of the packet (@tbl-vat-cigarettes). The three laws that set it have each moved
+the price band of the packet (@tbl-vat-cigarettes). The five laws that set it have each moved
 the price bands as well as the amounts.
 
-| Retail price of the packet | 2016<br>(Law 67/2016) | From 5 Nov. 2023<br>(Law 177/2023) | From 18 July 2025<br>(Law 157/2025) |
-|:---------------------------|:----:|:----:|:----:|
-| Lowest band | below 13 EGP: 2.75 | up to 31 EGP: 4.50 | up to 48 EGP: 5.00 |
-| Middle band | 13 to 23 EGP: 4.25 | 31 to 45 EGP: 7.00 | 48 to 69 EGP: 7.50 |
-| Highest band | 23 EGP and above: 5.25 | above 45 EGP: 7.50 | above 69 EGP: 8.00 |
+| Retail price of the packet | 2016<br>(Law 67/2016) | From 24 Nov. 2017<br>(Law 208/2017) | From 25 Feb. 2020<br>(Law 13/2020) | From 5 Nov. 2023<br>(Law 177/2023) | From 18 July 2025<br>(Law 157/2025) |
+|:---------------------------|:----:|:----:|:----:|:----:|:----:|
+| Lowest band | below 13 EGP: 2.75 | up to 18 EGP: 3.50 | up to 24 EGP: 4.00 | up to 31 EGP: 4.50 | up to 48 EGP: 5.00 |
+| Middle band | 13 to 23 EGP: 4.25 | 18 to 30 EGP: 5.50 | 24 to 35 EGP: 6.50 | 31 to 45 EGP: 7.00 | 48 to 69 EGP: 7.50 |
+| Highest band | 23 EGP and above: 5.25 | above 30 EGP: 6.50 | above 35 EGP: 7.00 | above 45 EGP: 7.50 | above 69 EGP: 8.00 |
 
 : Cigarettes: fixed amount per packet (EGP) by retail price band, on top of 50 % of the retail price, 2016-2025 {#tbl-vat-cigarettes}
 
-Source: Law No. 67 of 2016, table [@loi67-2016]; Law No. 177 of 2023 [@loi177-2023]; Law No. 157
-of 2025 [@loi157-2025]. The amounts are set in piastres by the laws (275, 425, 525; 450, 700, 750;
-500, 750, 800).
+Source: Law No. 67 of 2016, table [@loi67-2016]; Law No. 208 of 2017 [@loi208-2017]; Law No. 13
+of 2020 [@loi13-2020]; Law No. 177 of 2023 [@loi177-2023]; Law No. 157 of 2025 [@loi157-2025].
+The amounts are set in piastres by the laws (275, 425, 525; 350, 550, 650; 400, 650, 700; 450,
+700, 750; 500, 750, 800).
+
+The tax is charged on the full retail price, all taxes and duties included, and collected from
+the producer, or from the importer at customs clearance. In 2016 the retail price declared when
+the law entered into force was the minimum base. Since Law No. 208 of 2017, the base is the higher
+of that price and a price set by decision of the Minister of Finance.
 
 Law No. 177 of 2023 also provides that the limits of the price bands rise by 12 % a year for five
 years. Law No. 157 of 2025 replaces that rule: the limits rise by 12 % a year for three years
-from 5 November 2025, and the Council of Ministers may lower the rate. Law No. 177 of 2023 taxes water-pipe tobacco (*mu'assel*) at 225 % of the price when imported and 190 % when locally
-produced, heated tobacco at 1,800 EGP per kilogram and liquids for electronic cigarettes at 4 EGP
-per millilitre. Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
+from 5 November 2025, and the Council of Ministers may lower the rate.
+
+Water-pipe tobacco (*mu'assel*) was taxed at 150 % of its value in 2016. Law No. 208 of 2017
+splits the rate into 175 % when imported and 150 % when locally produced; Law No. 13 of 2020
+raises it to 200 % and 165 %, Law No. 177 of 2023 to 225 % and 190 %. Law No. 13 of 2020 adds
+heated tobacco, at 1,400 EGP per net kilogram of tobacco, and liquids for electronic cigarettes,
+at 2 EGP per millilitre, with or without nicotine; Law No. 177 of 2023 raises them to 1,800 EGP
+and 4 EGP. Raw tobacco other than *tombak* pays 75 % of its value, with a minimum per net
+kilogram of 16 EGP in 2016, 20 EGP from 2017 and 30 EGP from 2020. Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
 hectolitre.
 
 <!-- TODO (redacteur) : grandeurs en monnaie constante (montants fixes du tabac) une fois l'indice
@@ -229,6 +243,8 @@ des prix calendaire disponible. -->
 |:-------|:------|:------------------|:---------------|
 | 1991 []{#r-vat-1991} | break | Law No. 11 of 1991 on the general sales tax [@loi11-1991] | General sales tax on goods and on the services of a table (read in a compilation) |
 | 8 September 2016 []{#r-vat-2016} | break | Law No. 67 of 2016, art. 3, 16, table and exemptions [@loi67-2016] | Sales tax → VAT; 13 % in 2016/17, 14 % from 2017/18; 5 % production machinery; 0 % exports; registration at 500,000 EGP; 57 exempt items |
+| 24 November 2017 []{#r-vat-2017} | step | Law No. 208 of 2017, table items 1/a/2, 1/b/3 and 1/b/4 [@loi208-2017] | Cigarettes 50 % + 2.75 / 4.25 / 5.25 EGP (limits 13 and 23 EGP) → 3.50 / 5.50 / 6.50 EGP (limits 18 and 30 EGP); water-pipe tobacco 150 % → 175 % imported, 150 % local; raw tobacco minimum 16 → 20 EGP/kg |
+| 25 February 2020 []{#r-vat-2020} | step | Law No. 13 of 2020, table items 1/a/2, 1/b/3, 1/b/4, 1/b/7 and 14 [@loi13-2020] | Cigarettes → 4.00 / 6.50 / 7.00 EGP (limits 24 and 35 EGP); water-pipe tobacco → 200 % / 165 %; raw tobacco minimum → 30 EGP/kg; heated tobacco 1,400 EGP/kg and liquids 2 EGP/ml added |
 | 27 January 2022 []{#r-vat-2022} | adjustment | Law No. 3 of 2022, art. 22, 28 bis, 30, table item 15, exemptions [@loi3-2022] | Industrial machinery: payment suspended, then exempt; advertising at 14 %; refund of art. 30 rewritten; exempt item 52 repealed, item 58 added |
 | 5 November 2023 []{#r-vat-2023} | step | Law No. 177 of 2023 [@loi177-2023] | Cigarettes 50 % + 4.50 / 7.00 / 7.50 EGP; water-pipe tobacco 225 % / 190 %; heated tobacco 1,800 EGP/kg; liquids 4 EGP/ml |
 | 18 July 2025 []{#r-vat-2025} | step | Law No. 157 of 2025, table and exemptions [@loi157-2025] | Cigarettes 50 % + 5.00 / 7.50 / 8.00 EGP; alcohol 2,800 / 3,600 / 4,800 EGP/hl; crude oil 10 %; construction (item 9) removed; price limits +12 % a year for three years from 5 Nov. 2025; exempt items 18 and 48 repealed |
@@ -252,5 +268,5 @@ Authority services to ships in transit); Law No. 157 of 2025 repeals items 18 (c
 
 <!-- TODO (juriste) : bornes de prix des cigarettes au 29/7/2026 (première hausse de 12 % au
 5/11/2025 ou au 5/11/2026 ? arrêté du Conseil des ministres réduisant le taux ?) ; texte des
-postes d'exonération réécrits en 2022, 2025 et 2026 ; lois 3/2017, 208/2017 et 13/2020 non lues
-(peuvent modifier le tableau ou les exonérations). -->
+postes d'exonération réécrits en 2022, 2025 et 2026 ; loi 3/2017 (art. 2 al. 2, JO n° 2 مكرر (ب)
+du 15/1/2017) non lue. -->

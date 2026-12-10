@@ -231,6 +231,14 @@ REFS = [
     # TVA : impôt général sur les ventes et modifications de la loi 67/2016
     loi("loi11-1991", "Law No. 11 of 1991 on the general sales tax",
         (1991, 5, 2), "الجريدة الرسمية No. 18 تابع (أ) of 2 May 1991. Read in the Amiriya compilation of 2009."),
+    loi("loi208-2017", "Law No. 208 of 2017 amending the value added tax law",
+        (2017, 11, 23), "الجريدة الرسمية No. 47 تابع of 23 November 2017, p. 2-3; in force the next day. "
+        "Facsimile published by the Egyptian Tax Authority.",
+        "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.208-2017.pdf"),
+    loi("loi13-2020", "Law No. 13 of 2020 amending the value added tax law",
+        (2020, 2, 24), "الجريدة الرسمية No. 8 مكرر (ب) of 24 February 2020, p. 2-4; in force the next day. "
+        "Facsimile published by the Egyptian Tax Authority.",
+        "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.13-2020.pdf"),
     loi("loi3-2022", "Law No. 3 of 2022 amending the value added tax and stamp duty laws",
         (2022, 1, 26), "الجريدة الرسمية No. 3 مكرر (هـ) of 26 January 2022; in force the next day.",
         "https://manshurat.org/content/tdyl-bd-hkm-qnwny-ldryb-l-lqym-lmdf-wdryb-ldmg-blqnwn-rqm-3-lsn-2022"),
