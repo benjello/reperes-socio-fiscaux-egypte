@@ -1,4 +1,16 @@
 annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
+2011/12,autres,autres_autres,441,2015/16,98,couche texte,إيرادات ضريبية أخرى
+2011/12,autres,autres_batiments,346,2015/16,98,couche texte,ضريبة المبانى
+2011/12,autres,autres_consulaires,1080,2015/16,98,couche texte,رسوم اإلجراءات القنصلية
+2011/12,autres,autres_developpement_ressources,3406,2015/16,98,couche texte,رسوم تنمية الموارد
+2011/12,autres,autres_frais_importation,504,2015/16,98,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2011/12,autres,autres_impots,9459,2015/16,98,couche texte,اإلجمالى
+2011/12,autres,autres_permis_travail,126,2015/16,98,couche texte,رسوم تصاريح العمل
+2011/12,autres,autres_ports_phares,930,2015/16,98,couche texte,رسوم الموانى والمنائر
+2011/12,autres,autres_redevance_suez,1568,2015/16,98,couche texte,إتاوة قناة السويس
+2011/12,autres,autres_terrains,175,2015/16,98,couche texte,ضريبة األراضى
+2011/12,autres,autres_transfert_propriete,672,2015/16,98,couche texte,رسوم نقل الملكية
+2011/12,autres,autres_transit_sumed,211,2015/16,98,couche texte,رسوم العبور سوميد
 2011/12,douanes,commerce_int_total,392,2015/16,97,couche texte,جملة الضرائب على التجارة الدولية
 2011/12,douanes,douanes,14788,2015/16,97,couche texte,إجمالى الضرائب الجمركية
 2011/12,douanes,douanes_ad_valorem_hors_petrole,12153,2015/16,97,couche texte,الضرائب الجمركية القيمية بخالف البترول
@@ -52,6 +64,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2011/12,tva,tva_biens_importes,21607,2015/16,96,couche texte,الضريبة على السلع المستوردة
 2011/12,tva,tva_biens_locaux,15566,2015/16,96,couche texte,الضريبة على السلع المحلية
 2011/12,tva,tva_biens_total,37174,2015/16,96,couche texte,جملة
+2012/13,autres,autres_autres,747,2015/16,98,couche texte,إيرادات ضريبية أخرى
+2012/13,autres,autres_batiments,346,2015/16,98,couche texte,ضريبة المبانى
+2012/13,autres,autres_consulaires,1387,2015/16,98,couche texte,رسوم اإلجراءات القنصلية
+2012/13,autres,autres_developpement_ressources,3643,2015/16,98,couche texte,رسوم تنمية الموارد
+2012/13,autres,autres_frais_importation,537,2015/16,98,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2012/13,autres,autres_impots,10580,2015/16,98,couche texte,اإلجمالى
+2012/13,autres,autres_permis_travail,128,2015/16,98,couche texte,رسوم تصاريح العمل
+2012/13,autres,autres_ports_phares,953,2015/16,98,couche texte,رسوم الموانى والمنائر
+2012/13,autres,autres_redevance_suez,1617,2015/16,98,couche texte,إتاوة قناة السويس
+2012/13,autres,autres_terrains,185,2015/16,98,couche texte,ضريبة األراضى
+2012/13,autres,autres_transfert_propriete,737,2015/16,98,couche texte,رسوم نقل الملكية
+2012/13,autres,autres_transit_sumed,300,2015/16,98,couche texte,رسوم العبور سوميد
 2012/13,douanes,commerce_int_total,717,2015/16,97,couche texte,جملة الضرائب على التجارة الدولية
 2012/13,douanes,douanes,16771,2015/16,97,couche texte,إجمالى الضرائب الجمركية
 2012/13,douanes,douanes_ad_valorem_hors_petrole,13825,2015/16,97,couche texte,الضرائب الجمركية القيمية بخالف البترول
@@ -105,6 +129,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2012/13,tva,tva_biens_importes,25458,2015/16,96,couche texte,الضريبة على السلع المستوردة
 2012/13,tva,tva_biens_locaux,14038,2015/16,96,couche texte,الضريبة على السلع المحلية
 2012/13,tva,tva_biens_total,39496,2015/16,96,couche texte,جملة
+2013/14,autres,autres_autres,771,2015/16,98,couche texte,إيرادات ضريبية أخرى
+2013/14,autres,autres_batiments,244,2015/16,98,couche texte,ضريبة المبانى
+2013/14,autres,autres_consulaires,1276,2015/16,98,couche texte,رسوم اإلجراءات القنصلية
+2013/14,autres,autres_developpement_ressources,3839,2015/16,98,couche texte,رسوم تنمية الموارد
+2013/14,autres,autres_frais_importation,629,2015/16,98,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2013/14,autres,autres_impots,11041,2015/16,98,couche texte,اإلجمالى
+2013/14,autres,autres_permis_travail,146,2015/16,98,couche texte,رسوم تصاريح العمل
+2013/14,autres,autres_ports_phares,1046,2015/16,98,couche texte,رسوم الموانى والمنائر
+2013/14,autres,autres_redevance_suez,1867,2015/16,98,couche texte,إتاوة قناة السويس
+2013/14,autres,autres_terrains,184,2015/16,98,couche texte,ضريبة األراضى
+2013/14,autres,autres_transfert_propriete,799,2015/16,98,couche texte,رسوم نقل الملكية
+2013/14,autres,autres_transit_sumed,240,2015/16,98,couche texte,رسوم العبور سوميد
 2013/14,douanes,commerce_int_total,321,2015/16,97,couche texte,جملة الضرائب على التجارة الدولية
 2013/14,douanes,douanes,17673,2015/16,97,couche texte,إجمالى الضرائب الجمركية
 2013/14,douanes,douanes_ad_valorem_hors_petrole,15135,2015/16,97,couche texte,الضرائب الجمركية القيمية بخالف البترول
@@ -158,6 +194,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2013/14,tva,tva_biens_importes,28398,2015/16,96,couche texte,الضريبة على السلع المستوردة
 2013/14,tva,tva_biens_locaux,14577,2015/16,96,couche texte,الضريبة على السلع المحلية
 2013/14,tva,tva_biens_total,42974,2015/16,96,couche texte,جملة
+2013/14,autres,autres_autres,771,2017/18,116,couche texte,إيرادات ضريبية أخرى
+2013/14,autres,autres_batiments,244,2017/18,116,couche texte,ضريبة المبانى
+2013/14,autres,autres_consulaires,1276,2017/18,116,couche texte,رسوم الإجراءات القنصلية
+2013/14,autres,autres_developpement_ressources,3839,2017/18,116,couche texte,رسوم تنمية الموارد
+2013/14,autres,autres_frais_importation,629,2017/18,116,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2013/14,autres,autres_impots,11041,2017/18,116,couche texte,الإجمالى
+2013/14,autres,autres_permis_travail,146,2017/18,116,couche texte,رسوم تصاريح العمل
+2013/14,autres,autres_ports_phares,1046,2017/18,116,couche texte,رسوم الموانى والمنائر
+2013/14,autres,autres_redevance_suez,1867,2017/18,116,couche texte,إتاوة قناة السويس
+2013/14,autres,autres_terrains,184,2017/18,116,couche texte,ضريبة الأراضى
+2013/14,autres,autres_transfert_propriete,799,2017/18,116,couche texte,رسوم نقل الملكية
+2013/14,autres,autres_transit_sumed,240,2017/18,116,couche texte,رسوم العبور سوميد
 2013/14,douanes,commerce_int_total,321,2017/18,115,couche texte,جملة الضرائب على التجارة الدولية
 2013/14,douanes,douanes,17673,2017/18,115,couche texte,إجمالى الضرائب الجمركية
 2013/14,douanes,douanes_ad_valorem,16935,2017/18,115,couche texte,الضرائب الجمركية القيمية
@@ -207,6 +255,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2013/14,tva,tva_biens_importes,28398,2017/18,114,couche texte,الضريبة على السلع المستوردة
 2013/14,tva,tva_biens_locaux,14577,2017/18,114,couche texte,الضريبة على السلع المحلية
 2013/14,tva,tva_biens_total,42974,2017/18,114,couche texte,جملة
+2014/15,autres,autres_autres,835,2017/18,116,couche texte,إيرادات ضريبية أخرى
+2014/15,autres,autres_batiments,451,2017/18,116,couche texte,ضريبة المبانى
+2014/15,autres,autres_consulaires,1295,2017/18,116,couche texte,رسوم الإجراءات القنصلية
+2014/15,autres,autres_developpement_ressources,4884,2017/18,116,couche texte,رسوم تنمية الموارد
+2014/15,autres,autres_frais_importation,831,2017/18,116,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2014/15,autres,autres_impots,13335,2017/18,116,couche texte,الإجمالى
+2014/15,autres,autres_permis_travail,152,2017/18,116,couche texte,رسوم تصاريح العمل
+2014/15,autres,autres_ports_phares,1154,2017/18,116,couche texte,رسوم الموانى والمنائر
+2014/15,autres,autres_redevance_suez,1945,2017/18,116,couche texte,إتاوة قناة السويس
+2014/15,autres,autres_terrains,186,2017/18,116,couche texte,ضريبة الأراضى
+2014/15,autres,autres_transfert_propriete,947,2017/18,116,couche texte,رسوم نقل الملكية
+2014/15,autres,autres_transit_sumed,654,2017/18,116,couche texte,رسوم العبور سوميد
 2014/15,douanes,commerce_int_total,407,2017/18,115,couche texte,جملة الضرائب على التجارة الدولية
 2014/15,douanes,douanes,21867,2017/18,115,couche texte,إجمالى الضرائب الجمركية
 2014/15,douanes,douanes_ad_valorem,20955,2017/18,115,couche texte,الضرائب الجمركية القيمية
@@ -256,6 +316,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2014/15,tva,tva_biens_importes,35010,2017/18,114,couche texte,الضريبة على السلع المستوردة
 2014/15,tva,tva_biens_locaux,18415,2017/18,114,couche texte,الضريبة على السلع المحلية
 2014/15,tva,tva_biens_total,53425,2017/18,114,couche texte,جملة
+2014/15,autres,autres_autres,835,2018/19,120,couche texte,إيرادات ضريبية أخرى
+2014/15,autres,autres_batiments,451,2018/19,120,couche texte,ضريبة المبانى
+2014/15,autres,autres_consulaires,1295,2018/19,120,couche texte,رسوم اإلجراءات القنصلية
+2014/15,autres,autres_developpement_ressources,4884,2018/19,120,couche texte,رسوم تنمية الموارد
+2014/15,autres,autres_frais_importation,831,2018/19,120,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2014/15,autres,autres_impots,13335,2018/19,120,couche texte,اإلجمالى
+2014/15,autres,autres_permis_travail,152,2018/19,120,couche texte,رسوم تصاريح العمل
+2014/15,autres,autres_ports_phares,1154,2018/19,120,couche texte,رسوم الموانى والمنائر
+2014/15,autres,autres_redevance_suez,1945,2018/19,120,couche texte,إتاوة قناة السويس
+2014/15,autres,autres_terrains,186,2018/19,120,couche texte,ضريبة األراضى
+2014/15,autres,autres_transfert_propriete,947,2018/19,120,couche texte,رسوم نقل الملكية
+2014/15,autres,autres_transit_sumed,654,2018/19,120,couche texte,رسوم العبور سوميد
 2014/15,douanes,commerce_int_total,407,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
 2014/15,douanes,douanes,21867,2018/19,119,couche texte,إجمالى الضرائب الجمركية
 2014/15,douanes,douanes_ad_valorem,20955,2018/19,119,couche texte,الضرائب الجمركية القيمية
@@ -305,6 +377,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2014/15,tva,tva_biens_importes,35010,2018/19,118,couche texte,الضريبة على السلع المستوردة
 2014/15,tva,tva_biens_locaux,18415,2018/19,118,couche texte,الضريبة على السلع المحلية
 2014/15,tva,tva_biens_total,53425,2018/19,118,couche texte,جملة
+2015/16,autres,autres_autres,916,2017/18,116,couche texte,إيرادات ضريبية أخرى
+2015/16,autres,autres_batiments,969,2017/18,116,couche texte,ضريبة المبانى
+2015/16,autres,autres_consulaires,1056,2017/18,116,couche texte,رسوم الإجراءات القنصلية
+2015/16,autres,autres_developpement_ressources,4994,2017/18,116,couche texte,رسوم تنمية الموارد
+2015/16,autres,autres_frais_importation,1247,2017/18,116,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2015/16,autres,autres_impots,14120,2017/18,116,couche texte,الإجمالى
+2015/16,autres,autres_permis_travail,167,2017/18,116,couche texte,رسوم تصاريح العمل
+2015/16,autres,autres_ports_phares,1283,2017/18,116,couche texte,رسوم الموانى والمنائر
+2015/16,autres,autres_redevance_suez,2058,2017/18,116,couche texte,إتاوة قناة السويس
+2015/16,autres,autres_terrains,203,2017/18,116,couche texte,ضريبة الأراضى
+2015/16,autres,autres_transfert_propriete,1002,2017/18,116,couche texte,رسوم نقل الملكية
+2015/16,autres,autres_transit_sumed,225,2017/18,116,couche texte,رسوم العبور سوميد
 2015/16,douanes,commerce_int_total,557,2017/18,115,couche texte,جملة الضرائب على التجارة الدولية
 2015/16,douanes,douanes,28091,2017/18,115,couche texte,إجمالى الضرائب الجمركية
 2015/16,douanes,douanes_ad_valorem,26933,2017/18,115,couche texte,الضرائب الجمركية القيمية
@@ -354,6 +438,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2015/16,tva,tva_biens_importes,36352,2017/18,114,couche texte,الضريبة على السلع المستوردة
 2015/16,tva,tva_biens_locaux,21102,2017/18,114,couche texte,الضريبة على السلع المحلية
 2015/16,tva,tva_biens_total,57454,2017/18,114,couche texte,جملة
+2015/16,autres,autres_autres,916,2018/19,120,couche texte,إيرادات ضريبية أخرى
+2015/16,autres,autres_batiments,969,2018/19,120,couche texte,ضريبة المبانى
+2015/16,autres,autres_consulaires,1056,2018/19,120,couche texte,رسوم اإلجراءات القنصلية
+2015/16,autres,autres_developpement_ressources,4994,2018/19,120,couche texte,رسوم تنمية الموارد
+2015/16,autres,autres_frais_importation,1247,2018/19,120,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2015/16,autres,autres_impots,14120,2018/19,120,couche texte,اإلجمالى
+2015/16,autres,autres_permis_travail,167,2018/19,120,couche texte,رسوم تصاريح العمل
+2015/16,autres,autres_ports_phares,1283,2018/19,120,couche texte,رسوم الموانى والمنائر
+2015/16,autres,autres_redevance_suez,2058,2018/19,120,couche texte,إتاوة قناة السويس
+2015/16,autres,autres_terrains,203,2018/19,120,couche texte,ضريبة األراضى
+2015/16,autres,autres_transfert_propriete,1002,2018/19,120,couche texte,رسوم نقل الملكية
+2015/16,autres,autres_transit_sumed,225,2018/19,120,couche texte,رسوم العبور سوميد
 2015/16,douanes,commerce_int_total,557,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
 2015/16,douanes,douanes,28091,2018/19,119,couche texte,إجمالى الضرائب الجمركية
 2015/16,douanes,douanes_ad_valorem,26933,2018/19,119,couche texte,الضرائب الجمركية القيمية
@@ -403,6 +499,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2015/16,tva,tva_biens_importes,36352,2018/19,118,couche texte,الضريبة على السلع المستوردة
 2015/16,tva,tva_biens_locaux,21102,2018/19,118,couche texte,الضريبة على السلع المحلية
 2015/16,tva,tva_biens_total,57454,2018/19,118,couche texte,جملة
+2015/16,autres,autres_autres,916,2019/20,97,couche texte,إيرادات ضريبية أخرى
+2015/16,autres,autres_batiments,969,2019/20,97,couche texte,ضريبة المبانى
+2015/16,autres,autres_consulaires,1056,2019/20,97,couche texte,رسوم الإجراءات القنصلية
+2015/16,autres,autres_developpement_ressources,4994,2019/20,97,couche texte,رسوم تنمية الموارد
+2015/16,autres,autres_frais_importation,1247,2019/20,97,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2015/16,autres,autres_impots,14120,2019/20,97,couche texte,الإجمالى
+2015/16,autres,autres_permis_travail,167,2019/20,97,couche texte,رسوم تصاريح العمل
+2015/16,autres,autres_ports_phares,1283,2019/20,97,couche texte,رسوم الموانى والمنائر
+2015/16,autres,autres_redevance_suez,2058,2019/20,97,couche texte,إتاوة قناة السويس
+2015/16,autres,autres_terrains,203,2019/20,97,couche texte,ضريبة الأراضى
+2015/16,autres,autres_transfert_propriete,1002,2019/20,97,couche texte,رسوم نقل الملكية
+2015/16,autres,autres_transit_sumed,225,2019/20,97,couche texte,رسوم العبور سوميد
 2015/16,douanes,commerce_int_total,557,2019/20,96,couche texte,جملة الضرائب على التجارة الدولية
 2015/16,douanes,douanes,28091,2019/20,96,couche texte,إجمالى الضرائب الجمركية
 2015/16,douanes,douanes_ad_valorem,26933,2019/20,96,couche texte,الضرائب الجمركية القيمية
@@ -452,6 +560,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2015/16,tva,tva_biens_importes,36352,2019/20,95,couche texte,الضريبة على السلع المستوردة
 2015/16,tva,tva_biens_locaux,21102,2019/20,95,couche texte,الضريبة على السلع المحلية
 2015/16,tva,tva_biens_total,57454,2019/20,95,couche texte,جملة
+2016/17,autres,autres_autres,1055,2018/19,120,couche texte,إيرادات ضريبية أخرى
+2016/17,autres,autres_batiments,1832,2018/19,120,couche texte,ضريبة المبانى
+2016/17,autres,autres_consulaires,2845,2018/19,120,couche texte,رسوم اإلجراءات القنصلية
+2016/17,autres,autres_developpement_ressources,4047,2018/19,120,couche texte,رسوم تنمية الموارد
+2016/17,autres,autres_frais_importation,895,2018/19,120,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2016/17,autres,autres_impots,18625,2018/19,120,couche texte,اإلجمالى
+2016/17,autres,autres_permis_travail,164,2018/19,120,couche texte,رسوم تصاريح العمل
+2016/17,autres,autres_ports_phares,2268,2018/19,120,couche texte,رسوم الموانى والمنائر
+2016/17,autres,autres_redevance_suez,3360,2018/19,120,couche texte,إتاوة قناة السويس
+2016/17,autres,autres_terrains,223,2018/19,120,couche texte,ضريبة األراضى
+2016/17,autres,autres_transfert_propriete,1134,2018/19,120,couche texte,رسوم نقل الملكية
+2016/17,autres,autres_transit_sumed,804,2018/19,120,couche texte,رسوم العبور سوميد
 2016/17,douanes,commerce_int_total,844,2018/19,119,couche texte,جملة الضرائب على التجارة الدولية
 2016/17,douanes,douanes,34255,2018/19,119,couche texte,إجمالى الضرائب الجمركية
 2016/17,douanes,douanes_ad_valorem,32777,2018/19,119,couche texte,الضرائب الجمركية القيمية
@@ -501,6 +621,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2016/17,tva,tva_biens_importes,61694,2018/19,118,couche texte,الضريبة على السلع المستوردة
 2016/17,tva,tva_biens_locaux,32690,2018/19,118,couche texte,الضريبة على السلع المحلية
 2016/17,tva,tva_biens_total,94384,2018/19,118,couche texte,جملة
+2016/17,autres,autres_autres,1055,2019/20,97,couche texte,إيرادات ضريبية أخرى
+2016/17,autres,autres_batiments,1832,2019/20,97,couche texte,ضريبة المبانى
+2016/17,autres,autres_consulaires,2845,2019/20,97,couche texte,رسوم الإجراءات القنصلية
+2016/17,autres,autres_developpement_ressources,4047,2019/20,97,couche texte,رسوم تنمية الموارد
+2016/17,autres,autres_frais_importation,895,2019/20,97,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2016/17,autres,autres_impots,18625,2019/20,97,couche texte,الإجمالى
+2016/17,autres,autres_permis_travail,164,2019/20,97,couche texte,رسوم تصاريح العمل
+2016/17,autres,autres_ports_phares,2268,2019/20,97,couche texte,رسوم الموانى والمنائر
+2016/17,autres,autres_redevance_suez,3360,2019/20,97,couche texte,إتاوة قناة السويس
+2016/17,autres,autres_terrains,223,2019/20,97,couche texte,ضريبة الأراضى
+2016/17,autres,autres_transfert_propriete,1134,2019/20,97,couche texte,رسوم نقل الملكية
+2016/17,autres,autres_transit_sumed,804,2019/20,97,couche texte,رسوم العبور سوميد
 2016/17,douanes,commerce_int_total,844,2019/20,96,couche texte,جملة الضرائب على التجارة الدولية
 2016/17,douanes,douanes,34255,2019/20,96,couche texte,إجمالى الضرائب الجمركية
 2016/17,douanes,douanes_ad_valorem,32777,2019/20,96,couche texte,الضرائب الجمركية القيمية
@@ -550,6 +682,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2016/17,tva,tva_biens_importes,61694,2019/20,95,couche texte,الضريبة على السلع المستوردة
 2016/17,tva,tva_biens_locaux,32690,2019/20,95,couche texte,الضريبة على السلع المحلية
 2016/17,tva,tva_biens_total,94384,2019/20,95,couche texte,جملة
+2016/17,autres,autres_autres,1055,2020/21,116,couche texte,إيرادات ضريبية أخرى
+2016/17,autres,autres_batiments,1832,2020/21,116,couche texte,ضريبة المبانى
+2016/17,autres,autres_consulaires,2845,2020/21,116,couche texte,رسوم الإجراءات القنصلية
+2016/17,autres,autres_developpement_ressources,4047,2020/21,116,couche texte,رسوم تنمية الموارد
+2016/17,autres,autres_frais_importation,895,2020/21,116,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2016/17,autres,autres_impots,18625,2020/21,116,couche texte,الإجمالى
+2016/17,autres,autres_permis_travail,164,2020/21,116,couche texte,رسوم تصاريح العمل
+2016/17,autres,autres_ports_phares,2268,2020/21,116,couche texte,رسوم الموانى والمنائر
+2016/17,autres,autres_redevance_suez,3360,2020/21,116,couche texte,إتاوة قناة السويس
+2016/17,autres,autres_terrains,223,2020/21,116,couche texte,ضريبة الأراضى
+2016/17,autres,autres_transfert_propriete,1134,2020/21,116,couche texte,رسوم نقل الملكية
+2016/17,autres,autres_transit_sumed,804,2020/21,116,couche texte,رسوم العبور سوميد
 2016/17,douanes,commerce_int_total,844,2020/21,115,couche texte,جملة الضرائب على التجارة الدولية
 2016/17,douanes,douanes,34255,2020/21,115,couche texte,إجمالى الضرائب الجمركية
 2016/17,douanes,douanes_ad_valorem,32777,2020/21,115,couche texte,الضرائب الجمركية القيمية
@@ -600,6 +744,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2016/17,tva,tva_biens_importes,61694,2020/21,114,couche texte,الضريبة على السلع المستوردة
 2016/17,tva,tva_biens_locaux,32690,2020/21,114,couche texte,الضريبة على السلع المحلية
 2016/17,tva,tva_biens_total,94384,2020/21,114,couche texte,جملة
+2017/18,autres,autres_autres,1113,2019/20,97,couche texte,إيرادات ضريبية أخرى
+2017/18,autres,autres_batiments,2827,2019/20,97,couche texte,ضريبة المبانى
+2017/18,autres,autres_consulaires,4422,2019/20,97,couche texte,رسوم الإجراءات القنصلية
+2017/18,autres,autres_developpement_ressources,5139,2019/20,97,couche texte,رسوم تنمية الموارد
+2017/18,autres,autres_frais_importation,1611,2019/20,97,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2017/18,autres,autres_impots,25518,2019/20,97,couche texte,الإجمالى
+2017/18,autres,autres_permis_travail,227,2019/20,97,couche texte,رسوم تصاريح العمل
+2017/18,autres,autres_ports_phares,3091,2019/20,97,couche texte,رسوم الموانى والمنائر
+2017/18,autres,autres_redevance_suez,5163,2019/20,97,couche texte,إتاوة قناة السويس
+2017/18,autres,autres_terrains,149,2019/20,97,couche texte,ضريبة الأراضى
+2017/18,autres,autres_transfert_propriete,1235,2019/20,97,couche texte,رسوم نقل الملكية
+2017/18,autres,autres_transit_sumed,542,2019/20,97,couche texte,رسوم العبور سوميد
 2017/18,douanes,commerce_int_total,1059,2019/20,96,couche texte,جملة الضرائب على التجارة الدولية
 2017/18,douanes,douanes,37908,2019/20,96,couche texte,إجمالى الضرائب الجمركية
 2017/18,douanes,douanes_ad_valorem,36246,2019/20,96,couche texte,الضرائب الجمركية القيمية
@@ -649,6 +805,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2017/18,tva,tva_biens_importes,83939,2019/20,95,couche texte,الضريبة على السلع المستوردة
 2017/18,tva,tva_biens_locaux,43099,2019/20,95,couche texte,الضريبة على السلع المحلية
 2017/18,tva,tva_biens_total,127038,2019/20,95,couche texte,جملة
+2017/18,autres,autres_autres,1113,2020/21,116,couche texte,إيرادات ضريبية أخرى
+2017/18,autres,autres_batiments,2827,2020/21,116,couche texte,ضريبة المبانى
+2017/18,autres,autres_consulaires,4422,2020/21,116,couche texte,رسوم الإجراءات القنصلية
+2017/18,autres,autres_developpement_ressources,5139,2020/21,116,couche texte,رسوم تنمية الموارد
+2017/18,autres,autres_frais_importation,1611,2020/21,116,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2017/18,autres,autres_impots,25518,2020/21,116,couche texte,الإجمالى
+2017/18,autres,autres_permis_travail,227,2020/21,116,couche texte,رسوم تصاريح العمل
+2017/18,autres,autres_ports_phares,3091,2020/21,116,couche texte,رسوم الموانى والمنائر
+2017/18,autres,autres_redevance_suez,5163,2020/21,116,couche texte,إتاوة قناة السويس
+2017/18,autres,autres_terrains,149,2020/21,116,couche texte,ضريبة الأراضى
+2017/18,autres,autres_transfert_propriete,1235,2020/21,116,couche texte,رسوم نقل الملكية
+2017/18,autres,autres_transit_sumed,542,2020/21,116,couche texte,رسوم العبور سوميد
 2017/18,douanes,commerce_int_total,1059,2020/21,115,couche texte,جملة الضرائب على التجارة الدولية
 2017/18,douanes,douanes,37908,2020/21,115,couche texte,إجمالى الضرائب الجمركية
 2017/18,douanes,douanes_ad_valorem,36246,2020/21,115,couche texte,الضرائب الجمركية القيمية
@@ -699,6 +867,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2017/18,tva,tva_biens_importes,83939,2020/21,114,couche texte,الضريبة على السلع المستوردة
 2017/18,tva,tva_biens_locaux,43099,2020/21,114,couche texte,الضريبة على السلع المحلية
 2017/18,tva,tva_biens_total,127038,2020/21,114,couche texte,جملة
+2017/18,autres,autres_autres,1113,2021/22,141,couche texte,إيرادات ضريبية أخرى
+2017/18,autres,autres_batiments,2827,2021/22,141,couche texte,ضريبة المبانى
+2017/18,autres,autres_consulaires,4422,2021/22,141,couche texte,رسوم الإجراءات القنصلية
+2017/18,autres,autres_developpement_ressources,5139,2021/22,141,couche texte,رسوم تنمية الموارد
+2017/18,autres,autres_frais_importation,1611,2021/22,141,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2017/18,autres,autres_impots,25518,2021/22,141,couche texte,الإجمالى
+2017/18,autres,autres_permis_travail,227,2021/22,141,couche texte,رسوم تصاريح العمل
+2017/18,autres,autres_ports_phares,3091,2021/22,141,couche texte,رسوم الموانى والمنائر
+2017/18,autres,autres_redevance_suez,5163,2021/22,141,couche texte,إتاوة قناة السويس
+2017/18,autres,autres_terrains,149,2021/22,141,couche texte,ضريبة الأراضى
+2017/18,autres,autres_transfert_propriete,1235,2021/22,141,couche texte,رسوم نقل الملكية
+2017/18,autres,autres_transit_sumed,542,2021/22,141,couche texte,رسوم العبور سوميد
 2017/18,douanes,commerce_int_total,1059,2021/22,140,couche texte,جملة الضرائب على التجارة الدولية
 2017/18,douanes,douanes,37908,2021/22,140,couche texte,إجمالى الضرائب الجمركية
 2017/18,douanes,douanes_ad_valorem,36246,2021/22,140,couche texte,الضرائب الجمركية القيمية
@@ -748,6 +928,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2017/18,tva,tva_biens_importes,83939,2021/22,139,couche texte,الضريبة على السلع المستوردة
 2017/18,tva,tva_biens_locaux,43099,2021/22,139,couche texte,الضريبة على السلع المحلية
 2017/18,tva,tva_biens_total,127038,2021/22,139,couche texte,جملة
+2018/19,autres,autres_autres,1339,2020/21,116,couche texte,إيرادات ضريبية أخرى
+2018/19,autres,autres_batiments,4784,2020/21,116,couche texte,ضريبة المبانى
+2018/19,autres,autres_consulaires,6226,2020/21,116,couche texte,رسوم الإجراءات القنصلية
+2018/19,autres,autres_developpement_ressources,9375,2020/21,116,couche texte,رسوم تنمية الموارد
+2018/19,autres,autres_frais_importation,1994,2020/21,116,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2018/19,autres,autres_impots,34194,2020/21,116,couche texte,الإجمالى
+2018/19,autres,autres_permis_travail,233,2020/21,116,couche texte,رسوم تصاريح العمل
+2018/19,autres,autres_ports_phares,3255,2020/21,116,couche texte,رسوم الموانى والمنائر
+2018/19,autres,autres_redevance_suez,5157,2020/21,116,couche texte,إتاوة قناة السويس
+2018/19,autres,autres_terrains,73,2020/21,116,couche texte,ضريبة الأراضى
+2018/19,autres,autres_transfert_propriete,1407,2020/21,116,couche texte,رسوم نقل الملكية
+2018/19,autres,autres_transit_sumed,352,2020/21,116,couche texte,رسوم العبور سوميد
 2018/19,douanes,commerce_int_total,1025,2020/21,115,couche texte,جملة الضرائب على التجارة الدولية
 2018/19,douanes,douanes,42020,2020/21,115,couche texte,إجمالى الضرائب الجمركية
 2018/19,douanes,douanes_ad_valorem,40344,2020/21,115,couche texte,الضرائب الجمركية القيمية
@@ -798,6 +990,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2018/19,tva,tva_biens_importes,105000,2020/21,114,couche texte,الضريبة على السلع المستوردة
 2018/19,tva,tva_biens_locaux,50351,2020/21,114,couche texte,الضريبة على السلع المحلية
 2018/19,tva,tva_biens_total,155351,2020/21,114,couche texte,جملة
+2018/19,autres,autres_autres,1339,2021/22,141,couche texte,إيرادات ضريبية أخرى
+2018/19,autres,autres_batiments,4784,2021/22,141,couche texte,ضريبة المبانى
+2018/19,autres,autres_consulaires,6226,2021/22,141,couche texte,رسوم الإجراءات القنصلية
+2018/19,autres,autres_developpement_ressources,9375,2021/22,141,couche texte,رسوم تنمية الموارد
+2018/19,autres,autres_frais_importation,1994,2021/22,141,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2018/19,autres,autres_impots,34194,2021/22,141,couche texte,الإجمالى
+2018/19,autres,autres_permis_travail,233,2021/22,141,couche texte,رسوم تصاريح العمل
+2018/19,autres,autres_ports_phares,3255,2021/22,141,couche texte,رسوم الموانى والمنائر
+2018/19,autres,autres_redevance_suez,5157,2021/22,141,couche texte,إتاوة قناة السويس
+2018/19,autres,autres_terrains,73,2021/22,141,couche texte,ضريبة الأراضى
+2018/19,autres,autres_transfert_propriete,1407,2021/22,141,couche texte,رسوم نقل الملكية
+2018/19,autres,autres_transit_sumed,352,2021/22,141,couche texte,رسوم العبور سوميد
 2018/19,douanes,commerce_int_total,1025,2021/22,140,couche texte,جملة الضرائب على التجارة الدولية
 2018/19,douanes,douanes,42020,2021/22,140,couche texte,إجمالى الضرائب الجمركية
 2018/19,douanes,douanes_ad_valorem,40344,2021/22,140,couche texte,الضرائب الجمركية القيمية
@@ -847,6 +1051,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2018/19,tva,tva_biens_importes,105000,2021/22,139,couche texte,الضريبة على السلع المستوردة
 2018/19,tva,tva_biens_locaux,50351,2021/22,139,couche texte,الضريبة على السلع المحلية
 2018/19,tva,tva_biens_total,155351,2021/22,139,couche texte,جملة
+2018/19,autres,autres_autres,1339,2022/23,134,couche texte,إيرادات ضريبية أخرى
+2018/19,autres,autres_batiments,4784,2022/23,134,couche texte,ضريبة المبانى
+2018/19,autres,autres_consulaires,6226,2022/23,134,couche texte,رسوم اإلجراءات القنصلية
+2018/19,autres,autres_developpement_ressources,9375,2022/23,134,couche texte,رسوم تنمية الموارد
+2018/19,autres,autres_frais_importation,1994,2022/23,134,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2018/19,autres,autres_impots,34194,2022/23,134,couche texte,اإلجمالى
+2018/19,autres,autres_permis_travail,233,2022/23,134,couche texte,رسوم تصاريح العمل
+2018/19,autres,autres_ports_phares,3255,2022/23,134,couche texte,رسوم الموانى والمنائر
+2018/19,autres,autres_redevance_suez,5157,2022/23,134,couche texte,إتاوة قناة السويس
+2018/19,autres,autres_terrains,73,2022/23,134,couche texte,ضريبة األراضى
+2018/19,autres,autres_transfert_propriete,1407,2022/23,134,couche texte,رسوم نقل الملكية
+2018/19,autres,autres_transit_sumed,352,2022/23,134,couche texte,رسوم العبور سوميد
 2018/19,douanes,commerce_int_total,1025,2022/23,133,couche texte,جملة الضرائب على التجارة الدولية
 2018/19,douanes,douanes,42020,2022/23,133,couche texte,إجمالى الضرائب الجمركية
 2018/19,douanes,douanes_ad_valorem,40344,2022/23,133,couche texte,الضرائب الجمركية القيمية
@@ -895,6 +1111,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2018/19,tva,tva_biens_importes,105000,2022/23,132,couche texte,الضريبة على السلع المستوردة
 2018/19,tva,tva_biens_locaux,50351,2022/23,132,couche texte,الضريبة على السلع المحلية
 2018/19,tva,tva_biens_total,155351,2022/23,132,couche texte,جملة
+2019/20,autres,autres_autres,1742,2021/22,141,couche texte,إيرادات ضريبية أخرى
+2019/20,autres,autres_batiments,3299,2021/22,141,couche texte,ضريبة المبانى
+2019/20,autres,autres_consulaires,3817,2021/22,141,couche texte,رسوم الإجراءات القنصلية
+2019/20,autres,autres_developpement_ressources,9588,2021/22,141,couche texte,رسوم تنمية الموارد
+2019/20,autres,autres_frais_importation,2840,2021/22,141,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2019/20,autres,autres_impots,30289,2021/22,141,couche texte,الإجمالى
+2019/20,autres,autres_permis_travail,248,2021/22,141,couche texte,رسوم تصاريح العمل
+2019/20,autres,autres_ports_phares,2620,2021/22,141,couche texte,رسوم الموانى والمنائر
+2019/20,autres,autres_redevance_suez,4600,2021/22,141,couche texte,إتاوة قناة السويس
+2019/20,autres,autres_terrains,93,2021/22,141,couche texte,ضريبة الأراضى
+2019/20,autres,autres_transfert_propriete,1443,2021/22,141,couche texte,رسوم نقل الملكية
+2019/20,autres,autres_transit_sumed,0,2021/22,141,couche texte,رسوم العبور سوميد
 2019/20,douanes,commerce_int_total,928,2021/22,140,couche texte,جملة الضرائب على التجارة الدولية
 2019/20,douanes,douanes,32572,2021/22,140,couche texte,إجمالى الضرائب الجمركية
 2019/20,douanes,douanes_ad_valorem,31106,2021/22,140,couche texte,الضرائب الجمركية القيمية
@@ -944,6 +1172,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2019/20,tva,tva_biens_importes,95249,2021/22,139,couche texte,الضريبة على السلع المستوردة
 2019/20,tva,tva_biens_locaux,53017,2021/22,139,couche texte,الضريبة على السلع المحلية
 2019/20,tva,tva_biens_total,148266,2021/22,139,couche texte,جملة
+2019/20,autres,autres_autres,1552,2022/23,134,couche texte,إيرادات ضريبية أخرى
+2019/20,autres,autres_batiments,3299,2022/23,134,couche texte,ضريبة المبانى
+2019/20,autres,autres_consulaires,3817,2022/23,134,couche texte,رسوم اإلجراءات القنصلية
+2019/20,autres,autres_developpement_ressources,9588,2022/23,134,couche texte,رسوم تنمية الموارد
+2019/20,autres,autres_frais_importation,2840,2022/23,134,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2019/20,autres,autres_impots,30099,2022/23,134,couche texte,اإلجمالى
+2019/20,autres,autres_permis_travail,248,2022/23,134,couche texte,رسوم تصاريح العمل
+2019/20,autres,autres_ports_phares,2620,2022/23,134,couche texte,رسوم الموانى والمنائر
+2019/20,autres,autres_redevance_suez,4600,2022/23,134,couche texte,إتاوة قناة السويس
+2019/20,autres,autres_terrains,93,2022/23,134,couche texte,ضريبة األراضى
+2019/20,autres,autres_transfert_propriete,1443,2022/23,134,couche texte,رسوم نقل الملكية
+2019/20,autres,autres_transit_sumed,0,2022/23,134,couche texte,رسوم العبور سوميد
 2019/20,douanes,commerce_int_total,928,2022/23,133,couche texte,جملة الضرائب على التجارة الدولية
 2019/20,douanes,douanes,32572,2022/23,133,couche texte,إجمالى الضرائب الجمركية
 2019/20,douanes,douanes_ad_valorem,31106,2022/23,133,couche texte,الضرائب الجمركية القيمية
@@ -992,6 +1232,17 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2019/20,tva,tva_biens_importes,95249,2022/23,132,couche texte,الضريبة على السلع المستوردة
 2019/20,tva,tva_biens_locaux,53017,2022/23,132,couche texte,الضريبة على السلع المحلية
 2019/20,tva,tva_biens_total,148266,2022/23,132,couche texte,جملة
+2019/20,autres,autres_autres,1742,2023/24,142,couche texte,إيرادات ضريبية أخرى
+2019/20,autres,autres_batiments,3299,2023/24,142,couche texte,ضريبة المبانى
+2019/20,autres,autres_consulaires,3817,2023/24,142,couche texte,رسوم الإجراءات القنصلية
+2019/20,autres,autres_developpement_ressources,9588,2023/24,142,couche texte,رسوم تنمية الموارد
+2019/20,autres,autres_frais_importation,2840,2023/24,142,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2019/20,autres,autres_impots,30289,2023/24,142,couche texte,الإجمالى
+2019/20,autres,autres_permis_travail,248,2023/24,142,couche texte,رسوم تصاريح العمل
+2019/20,autres,autres_ports_phares,2620,2023/24,142,couche texte,رسوم الموانى والمنائر
+2019/20,autres,autres_redevance_suez,4600,2023/24,142,couche texte,إتاوة قناة السويس
+2019/20,autres,autres_terrains,93,2023/24,142,couche texte,ضريبة الأراضى
+2019/20,autres,autres_transfert_propriete,1443,2023/24,142,couche texte,رسوم نقل الملكية
 2019/20,douanes,commerce_int_total,928,2023/24,141,couche texte,جملة الضرائب على التجارة الدولية
 2019/20,douanes,douanes,32572,2023/24,141,couche texte,إجمالى الضرائب الجمركية
 2019/20,douanes,douanes_ad_valorem,31106,2023/24,141,couche texte,الضرائب الجمركية القيمية
@@ -1040,6 +1291,18 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2019/20,tva,tva_biens_importes,95249,2023/24,140,couche texte,الضريبة على السلع المستوردة
 2019/20,tva,tva_biens_locaux,53017,2023/24,140,couche texte,الضريبة على السلع المحلية
 2019/20,tva,tva_biens_total,148266,2023/24,140,couche texte,جملة
+2020/21,autres,autres_autres,1701,2022/23,134,couche texte,إيرادات ضريبية أخرى
+2020/21,autres,autres_batiments,5019,2022/23,134,couche texte,ضريبة المبانى
+2020/21,autres,autres_consulaires,2061,2022/23,134,couche texte,رسوم اإلجراءات القنصلية
+2020/21,autres,autres_developpement_ressources,19938,2022/23,134,couche texte,رسوم تنمية الموارد
+2020/21,autres,autres_frais_importation,1760,2022/23,134,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2020/21,autres,autres_impots,39619,2022/23,134,couche texte,اإلجمالى
+2020/21,autres,autres_permis_travail,103,2022/23,134,couche texte,رسوم تصاريح العمل
+2020/21,autres,autres_ports_phares,2627,2022/23,134,couche texte,رسوم الموانى والمنائر
+2020/21,autres,autres_redevance_suez,4500,2022/23,134,couche texte,إتاوة قناة السويس
+2020/21,autres,autres_terrains,140,2022/23,134,couche texte,ضريبة األراضى
+2020/21,autres,autres_transfert_propriete,1770,2022/23,134,couche texte,رسوم نقل الملكية
+2020/21,autres,autres_transit_sumed,0,2022/23,134,couche texte,رسوم العبور سوميد
 2020/21,douanes,commerce_int_total,599,2022/23,133,couche texte,جملة الضرائب على التجارة الدولية
 2020/21,douanes,douanes,36130,2022/23,133,couche texte,إجمالى الضرائب الجمركية
 2020/21,douanes,douanes_ad_valorem,35039,2022/23,133,couche texte,الضرائب الجمركية القيمية
@@ -1088,6 +1351,17 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2020/21,tva,tva_biens_importes,112849,2022/23,132,couche texte,الضريبة على السلع المستوردة
 2020/21,tva,tva_biens_locaux,67544,2022/23,132,couche texte,الضريبة على السلع المحلية
 2020/21,tva,tva_biens_total,180393,2022/23,132,couche texte,جملة
+2020/21,autres,autres_autres,1701,2023/24,142,couche texte,إيرادات ضريبية أخرى
+2020/21,autres,autres_batiments,5019,2023/24,142,couche texte,ضريبة المبانى
+2020/21,autres,autres_consulaires,2061,2023/24,142,couche texte,رسوم الإجراءات القنصلية
+2020/21,autres,autres_developpement_ressources,19938,2023/24,142,couche texte,رسوم تنمية الموارد
+2020/21,autres,autres_frais_importation,1760,2023/24,142,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2020/21,autres,autres_impots,39619,2023/24,142,couche texte,الإجمالى
+2020/21,autres,autres_permis_travail,103,2023/24,142,couche texte,رسوم تصاريح العمل
+2020/21,autres,autres_ports_phares,2627,2023/24,142,couche texte,رسوم الموانى والمنائر
+2020/21,autres,autres_redevance_suez,4500,2023/24,142,couche texte,إتاوة قناة السويس
+2020/21,autres,autres_terrains,140,2023/24,142,couche texte,ضريبة الأراضى
+2020/21,autres,autres_transfert_propriete,1770,2023/24,142,couche texte,رسوم نقل الملكية
 2020/21,douanes,commerce_int_total,599,2023/24,141,couche texte,جملة الضرائب على التجارة الدولية
 2020/21,douanes,douanes,36130,2023/24,141,couche texte,إجمالى الضرائب الجمركية
 2020/21,douanes,douanes_ad_valorem,35039,2023/24,141,couche texte,الضرائب الجمركية القيمية
@@ -1136,6 +1410,16 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2020/21,tva,tva_biens_importes,112849,2023/24,140,couche texte,الضريبة على السلع المستوردة
 2020/21,tva,tva_biens_locaux,67544,2023/24,140,couche texte,الضريبة على السلع المحلية
 2020/21,tva,tva_biens_total,180393,2023/24,140,couche texte,جملة
+2020/21,autres,autres_autres,1701,2024/25,145,couche texte,إيرادات ضريبية أخرى
+2020/21,autres,autres_consulaires,2061,2024/25,145,couche texte,رسوم الإجراءات القنصلية
+2020/21,autres,autres_developpement_ressources,19938,2024/25,145,couche texte,رسوم تنمية الموارد
+2020/21,autres,autres_frais_importation,1760,2024/25,145,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2020/21,autres,autres_impots,39619,2024/25,145,couche texte,الإجمالى
+2020/21,autres,autres_permis_travail,103,2024/25,145,couche texte,رسوم تصاريح العمل
+2020/21,autres,autres_ports_phares,2627,2024/25,145,couche texte,رسوم الموانى والمنائر
+2020/21,autres,autres_redevance_suez,4500,2024/25,145,couche texte,إتاوة قناة السويس
+2020/21,autres,autres_terrains_batiments,5159,2024/25,145,couche texte,ضريبة الأراضى والمبانى
+2020/21,autres,autres_transfert_propriete,1770,2024/25,145,couche texte,رسوم نقل الملكية
 2020/21,douanes,commerce_int_total,599,2024/25,144,couche texte,جملة الضرائب على التجارة الدولية
 2020/21,douanes,douanes,36130,2024/25,144,couche texte,إجمالى الضرائب الجمركية
 2020/21,douanes,douanes_ad_valorem,35039,2024/25,144,couche texte,الضرائب الجمركية القيمية
@@ -1181,6 +1465,17 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2020/21,tva,tva_biens_importes,112849,2024/25,143,couche texte,الضريبة على السلع المستوردة
 2020/21,tva,tva_biens_locaux,67544,2024/25,143,couche texte,الضريبة على السلع المحلية
 2020/21,tva,tva_biens_total,180393,2024/25,143,couche texte,جملة
+2021/22,autres,autres_autres,1754,2023/24,142,couche texte,إيرادات ضريبية أخرى
+2021/22,autres,autres_batiments,4507,2023/24,142,couche texte,ضريبة المبانى
+2021/22,autres,autres_consulaires,3773,2023/24,142,couche texte,رسوم الإجراءات القنصلية
+2021/22,autres,autres_developpement_ressources,21628,2023/24,142,couche texte,رسوم تنمية الموارد
+2021/22,autres,autres_frais_importation,2228,2023/24,142,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2021/22,autres,autres_impots,44996,2023/24,142,couche texte,الإجمالى
+2021/22,autres,autres_permis_travail,203,2023/24,142,couche texte,رسوم تصاريح العمل
+2021/22,autres,autres_ports_phares,3175,2023/24,142,couche texte,رسوم الموانى والمنائر
+2021/22,autres,autres_redevance_suez,5750,2023/24,142,couche texte,إتاوة قناة السويس
+2021/22,autres,autres_terrains,92,2023/24,142,couche texte,ضريبة الأراضى
+2021/22,autres,autres_transfert_propriete,1887,2023/24,142,couche texte,رسوم نقل الملكية
 2021/22,douanes,commerce_int_total,777,2023/24,141,couche texte,جملة الضرائب على التجارة الدولية
 2021/22,douanes,douanes,42956,2023/24,141,couche texte,إجمالى الضرائب الجمركية
 2021/22,douanes,douanes_ad_valorem,41979,2023/24,141,couche texte,الضرائب الجمركية القيمية
@@ -1229,6 +1524,16 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2021/22,tva,tva_biens_importes,122652,2023/24,140,couche texte,الضريبة على السلع المستوردة
 2021/22,tva,tva_biens_locaux,74408,2023/24,140,couche texte,الضريبة على السلع المحلية
 2021/22,tva,tva_biens_total,197060,2023/24,140,couche texte,جملة
+2021/22,autres,autres_autres,1754,2024/25,145,couche texte,إيرادات ضريبية أخرى
+2021/22,autres,autres_consulaires,3773,2024/25,145,couche texte,رسوم الإجراءات القنصلية
+2021/22,autres,autres_developpement_ressources,21628,2024/25,145,couche texte,رسوم تنمية الموارد
+2021/22,autres,autres_frais_importation,2228,2024/25,145,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2021/22,autres,autres_impots,44996,2024/25,145,couche texte,الإجمالى
+2021/22,autres,autres_permis_travail,203,2024/25,145,couche texte,رسوم تصاريح العمل
+2021/22,autres,autres_ports_phares,3175,2024/25,145,couche texte,رسوم الموانى والمنائر
+2021/22,autres,autres_redevance_suez,5750,2024/25,145,couche texte,إتاوة قناة السويس
+2021/22,autres,autres_terrains_batiments,4599,2024/25,145,couche texte,ضريبة الأراضى والمبانى
+2021/22,autres,autres_transfert_propriete,1887,2024/25,145,couche texte,رسوم نقل الملكية
 2021/22,douanes,commerce_int_total,777,2024/25,144,couche texte,جملة الضرائب على التجارة الدولية
 2021/22,douanes,douanes,42956,2024/25,144,couche texte,إجمالى الضرائب الجمركية
 2021/22,douanes,douanes_ad_valorem,41979,2024/25,144,couche texte,الضرائب الجمركية القيمية
@@ -1300,6 +1605,16 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2021/22,synthese,impots_generaux,505869,2025/26,130,couche texte,الضرائب على الدخل
 2021/22,synthese,total_impots,991402,2025/26,130,couche texte,الإجمالى
 2021/22,synthese,tva,397581,2025/26,130,couche texte,الضريبة على القيمة المضافة
+2022/23,autres,autres_autres,2224,2024/25,145,couche texte,إيرادات ضريبية أخرى
+2022/23,autres,autres_consulaires,6736,2024/25,145,couche texte,رسوم الإجراءات القنصلية
+2022/23,autres,autres_developpement_ressources,22207,2024/25,145,couche texte,رسوم تنمية الموارد
+2022/23,autres,autres_frais_importation,2695,2024/25,145,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2022/23,autres,autres_impots,59711,2024/25,145,couche texte,الإجمالى
+2022/23,autres,autres_permis_travail,246,2024/25,145,couche texte,رسوم تصاريح العمل
+2022/23,autres,autres_ports_phares,5023,2024/25,145,couche texte,رسوم الموانى والمنائر
+2022/23,autres,autres_redevance_suez,12291,2024/25,145,couche texte,إتاوة قناة السويس
+2022/23,autres,autres_terrains_batiments,6121,2024/25,145,couche texte,ضريبة الأراضى والمبانى
+2022/23,autres,autres_transfert_propriete,2167,2024/25,145,couche texte,رسوم نقل الملكية
 2022/23,douanes,commerce_int_total,1798,2024/25,144,couche texte,جملة الضرائب على التجارة الدولية
 2022/23,douanes,douanes,59390,2024/25,144,couche texte,إجمالى الضرائب الجمركية
 2022/23,douanes,douanes_ad_valorem,57349,2024/25,144,couche texte,الضرائب الجمركية القيمية
@@ -1371,6 +1686,17 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2022/23,synthese,impots_generaux,660857,2025/26,130,couche texte,الضرائب على الدخل
 2022/23,synthese,total_impots,1258582,2025/26,130,couche texte,الإجمالى
 2022/23,synthese,tva,478624,2025/26,130,couche texte,الضريبة على القيمة المضافة
+2022/23,autres,autres_autres,2224,2026/27,164,couche texte,إيرادات ضريبية أخرى
+2022/23,autres,autres_batiments,5919,2026/27,164,couche texte,ضريبة المبانى
+2022/23,autres,autres_consulaires,6736,2026/27,164,couche texte,رسوم اإلجراءات القنصلية
+2022/23,autres,autres_developpement_ressources,22207,2026/27,164,couche texte,رسوم تنمية الموارد
+2022/23,autres,autres_frais_importation,2695,2026/27,164,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2022/23,autres,autres_impots,59711,2026/27,164,couche texte,اإلجمالى
+2022/23,autres,autres_permis_travail,246,2026/27,164,couche texte,رسوم تصاريح العمل
+2022/23,autres,autres_ports_phares,5023,2026/27,164,couche texte,رسوم الموانى والمنائر
+2022/23,autres,autres_redevance_suez,12291,2026/27,164,couche texte,إتاوة قناة السويس
+2022/23,autres,autres_terrains,202,2026/27,164,couche texte,ضريبة األراضى
+2022/23,autres,autres_transfert_propriete,2167,2026/27,164,couche texte,رسوم نقل الملكية
 2022/23,douanes,commerce_int_total,1798,2026/27,163,couche texte,جملة الضرائب على التجارة الدولية
 2022/23,douanes,douanes,59390,2026/27,163,couche texte,إجمالى الضرائب الجمركية
 2022/23,douanes,douanes_ad_valorem,57349,2026/27,163,couche texte,الضرائب الجمركية القيمية
@@ -1444,6 +1770,17 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2023/24,synthese,impots_generaux,895797,2025/26,130,couche texte,الضرائب على الدخل
 2023/24,synthese,total_impots,1628998,2025/26,130,couche texte,الإجمالى
 2023/24,synthese,tva,586548,2025/26,130,couche texte,الضريبة على القيمة المضافة
+2023/24,autres,autres_autres,3964,2026/27,164,couche texte,إيرادات ضريبية أخرى
+2023/24,autres,autres_batiments,6071,2026/27,164,couche texte,ضريبة المبانى
+2023/24,autres,autres_consulaires,8759,2026/27,164,couche texte,رسوم اإلجراءات القنصلية
+2023/24,autres,autres_developpement_ressources,27272,2026/27,164,couche texte,رسوم تنمية الموارد
+2023/24,autres,autres_frais_importation,2400,2026/27,164,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2023/24,autres,autres_impots,71176,2026/27,164,couche texte,اإلجمالى
+2023/24,autres,autres_permis_travail,264,2026/27,164,couche texte,رسوم تصاريح العمل
+2023/24,autres,autres_ports_phares,6420,2026/27,164,couche texte,رسوم الموانى والمنائر
+2023/24,autres,autres_redevance_suez,12200,2026/27,164,couche texte,إتاوة قناة السويس
+2023/24,autres,autres_terrains,82,2026/27,164,couche texte,ضريبة األراضى
+2023/24,autres,autres_transfert_propriete,3742,2026/27,164,couche texte,رسوم نقل الملكية
 2023/24,douanes,commerce_int_total,2116,2026/27,163,couche texte,جملة الضرائب على التجارة الدولية
 2023/24,douanes,douanes,75478,2026/27,163,couche texte,إجمالى الضرائب الجمركية
 2023/24,douanes,douanes_ad_valorem,73180,2026/27,163,couche texte,الضرائب الجمركية القيمية
@@ -1491,6 +1828,17 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2023/24,tva,tva_biens_importes,216716,2026/27,162,couche texte,الضريبة على السلع المستوردة
 2023/24,tva,tva_biens_locaux,141070,2026/27,162,couche texte,الضريبة على السلع المحلية
 2023/24,tva,tva_biens_total,357786,2026/27,162,couche texte,جملة
+2024/25,autres,autres_autres,7627,2026/27,164,couche texte,إيرادات ضريبية أخرى
+2024/25,autres,autres_batiments,6295,2026/27,164,couche texte,ضريبة المبانى
+2024/25,autres,autres_consulaires,14849,2026/27,164,couche texte,رسوم اإلجراءات القنصلية
+2024/25,autres,autres_developpement_ressources,33733,2026/27,164,couche texte,رسوم تنمية الموارد
+2024/25,autres,autres_frais_importation,5049,2026/27,164,couche texte,المصروفات اإلدارية للعمليات االستيرادية
+2024/25,autres,autres_impots,89408,2026/27,164,couche texte,اإلجمالى
+2024/25,autres,autres_permis_travail,299,2026/27,164,couche texte,رسوم تصاريح العمل
+2024/25,autres,autres_ports_phares,5826,2026/27,164,couche texte,رسوم الموانى والمنائر
+2024/25,autres,autres_redevance_suez,9400,2026/27,164,couche texte,إتاوة قناة السويس
+2024/25,autres,autres_terrains,42,2026/27,164,couche texte,ضريبة األراضى
+2024/25,autres,autres_transfert_propriete,6287,2026/27,164,couche texte,رسوم نقل الملكية
 2024/25,douanes,commerce_int_total,2185,2026/27,163,couche texte,جملة الضرائب على التجارة الدولية
 2024/25,douanes,douanes,110727,2026/27,163,couche texte,إجمالى الضرائب الجمركية
 2024/25,douanes,douanes_ad_valorem,108430,2026/27,163,couche texte,الضرائب الجمركية القيمية

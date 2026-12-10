@@ -216,6 +216,10 @@ def impots_long() -> pd.DataFrame:
     dernière édition qui le donne (l'édition 2025/26 n'a ni TVA ni douanes lisibles)."""
     d = pd.read_csv(DATA / "impots-realise.csv")
     d = d[(d["tableau"] != "synthese") | d["code"].isin(["autres_impots", "total_impots"])]
+    # « autres impôts » : le tableau détaillé prime sur la synthèse pour les exercices qu'il couvre
+    detail = set(d.loc[(d["tableau"] == "autres") & (d["code"] == "autres_impots"), "annee"])
+    d = d[~((d["tableau"] == "synthese") & (d["code"] == "autres_impots")
+            & d["annee"].isin(detail))]
     derniere = d.groupby(["annee", "code"])["edition"].transform("max")
     return d[d["edition"] == derniere]
 
@@ -246,3 +250,60 @@ def impots_postes() -> pd.DataFrame:
     out["Total taxes"] = p["total_impots"]
     out.index.name = None
     return out / 1000
+
+
+GRANDS_IMPOTS = {
+    "impots_generaux": "Taxes on income and profits",
+    "tva": "VAT (general sales tax until 2015/16)",
+    "douanes": "Customs duties",
+    "autres_impots": "Other taxes",
+    "total_impots": "Total taxes",
+}
+AUTRES_IMPOTS = {
+    "autres_developpement_ressources": "Resource development fee",
+    "autres_redevance_suez": "Suez Canal royalty",
+    "autres_consulaires": "Consular fees",
+    "autres_ports_phares": "Port and lighthouse dues",
+    "autres_terrains": "Tax on land",
+    "autres_batiments": "Tax on buildings",
+    "autres_terrains_batiments": "Tax on land and buildings",
+    "autres_transfert_propriete": "Property transfer fees",
+    "autres_transit_sumed": "SUMED pipeline transit fees",
+    "autres_frais_importation": "Administrative fees on imports",
+    "autres_permis_travail": "Work permit fees",
+    "autres_autres": "Other tax revenue",
+    "autres_impots": "Total other taxes",
+}
+
+
+def impots_grands() -> pd.DataFrame:
+    """Grandes catégories d'impôts (milliards d'EGP), une ligne par catégorie, exercices en
+    colonnes ; contrôle : les quatre catégories font le total (±3 millions d'arrondis)."""
+    p = impots_long().pivot(index="annee", columns="code", values="millions_egp")
+    t = p[list(GRANDS_IMPOTS)]
+    ecart = (t.iloc[:, :4].sum(axis=1) - t["total_impots"]).abs()
+    assert (ecart <= 3).all(), ecart[ecart > 3]
+    t = t.rename(columns=GRANDS_IMPOTS).T / 1000
+    t.columns.name = None
+    return t
+
+
+def impots_autres() -> pd.DataFrame:
+    """Détail du tableau « الضرائب الأخرى » (milliards d'EGP), lignes = postes, exercices en
+    colonnes. Chaque exercice vient en bloc de la dernière édition qui donne ce tableau (et non
+    poste par poste) : l'édition 2024/25 fusionne terrains et bâtiments (« ضريبة الأراضى والمبانى »),
+    que les autres éditions séparent."""
+    d = pd.read_csv(DATA / "impots-realise.csv")
+    d = d[d["tableau"] == "autres"]
+    d = d[d["edition"] == d.groupby("annee")["edition"].transform("max")]
+    p = d.pivot(index="annee", columns="code", values="millions_egp")
+    p = p[[c for c in AUTRES_IMPOTS if c in p.columns]]
+    # une seule ligne terrains + bâtiments (somme des lignes publiées, ou ligne fusionnée de 2024/25)
+    p["autres_terrains_batiments"] = p["autres_terrains_batiments"].fillna(
+        p.pop("autres_terrains").fillna(0) + p.pop("autres_batiments").fillna(0))
+    p = p[[c for c in AUTRES_IMPOTS if c in p.columns]]
+    ecart = (p.drop(columns="autres_impots").sum(axis=1, min_count=1) - p["autres_impots"]).abs()
+    assert (ecart <= 3).all(), ecart[ecart > 3]
+    t = p.rename(columns=AUTRES_IMPOTS).T / 1000
+    t.columns.name = None
+    return t

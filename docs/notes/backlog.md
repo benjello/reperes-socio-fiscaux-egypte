@@ -173,10 +173,12 @@
 - [x] Impôts : réalisé 2011/12-2013/14 (éditions 2015/16 et 2017/18 du البيان المالي) : fait le
       2026-12-10 (série sources-mena 1 539 obs., registre verifie) ; figures, tableaux et prose de
       impot-revenu.qmd et tva.qmd étendus à 2011/12-2024/25.
-- [ ] Impôts : tableau « الضرائب الأخرى » au détail (tableau 15 de l'édition 2015/16 p.98, 18 de
-      2017/18 p.116, couche texte ; éditions suivantes à repérer) (impôt sur les bâtiments,
-      droits, redevance du canal) ; TVA et douanes de l'édition 2025/26 (glyphes vectoriels, non
-      lus — années couvertes par 2024/25 et 2026/27) ; monnaie constante et % du PIB en tableau.
+- [x] Impôts : tableau « الضرائب الأخرى » au détail, % du PIB et monnaie constante : fait le
+      2026-12-10 — budget.qmd § sec-budget-taxes (tbl-taxes, tbl-taxes-constants, tbl-taxes-pib,
+      tbl-other-taxes), series_eg.impots_grands / impots_autres.
+- [ ] Impôts : TVA, douanes et autres impôts de l'édition 2025/26 (glyphes vectoriels, non lus —
+      années couvertes par 2024/25 et 2026/27) ; lois de règlement 2011/12-2014/15 pour recouper
+      les totaux (aujourd'hui recoupés par le tableau d'évolution de l'édition 2017/18).
 - [ ] Socle : `socle-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
       `site/*.qmd`) — à corriger dans le socle.
 - [ ] Monnaie constante (r. 8-9) : bornes de cotisation et montants fixes du tabac — il faut un

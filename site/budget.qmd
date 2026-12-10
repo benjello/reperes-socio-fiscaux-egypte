@@ -129,6 +129,91 @@ investment peaks in 2021/22 (18 %) before returning to 10 %. Interest, after a d
 Banque centrale, البيان المالي) et l'origine des « autres recettes » exceptionnelles de
 2023/24 avant de l'écrire. -->
 
+## Taxes by type, 2011/12-2024/25 {#sec-budget-taxes}
+
+The [financial statement](#g-expose-financier) (البيان المالي) breaks tax revenue down into four
+groups: taxes on income and profits, VAT (the general sales tax until 2015/16), customs duties
+and "other taxes". The personal income tax and VAT have their own chapters
+([income tax](impot-revenu.qmd), [VAT](tva.qmd)); this section gives the whole.
+
+- **Taxes stay close to 12-13.5 % of GDP**: 12.4 % in 2011/12, a peak of 13.5 % in 2012/13 and
+  2017/18, 11.7 % in 2023/24 and 12.1 % in 2024/25. In 2024/25 pounds, they grow by 81 %, from
+  1,215 to 2,202 billion.
+- **Taxes on income and profits bring in about half** of all taxes (between 48 % and 59 %),
+  6.2 % to 7.7 % of GDP.
+- **VAT gains ground when it replaces the sales tax**: 30-35 % of taxes until 2015/16, 40-42 %
+  from 2016/17 to 2018/19, 36 % in 2024/25.
+- **Customs duties lose weight**: 7 % of taxes and 0.9 % of GDP in 2011/12, 5 % and 0.6 % in
+  2024/25.
+- **Other taxes weigh about 4-5 % of taxes** (0.5-0.6 % of GDP). The largest is the resource
+  development fee (38 % of the group in 2024/25), ahead of consular fees and the Suez Canal
+  royalty; the tax on land and buildings rises from 0.5 to 6.3 billion EGP (@tbl-other-taxes).
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-taxes
+#| tbl-cap: "Actual tax revenue by type, 2011/12-2024/25 (billion current EGP)"
+tableau(s.impots_grands())
+```
+:::
+
+*Source*: Ministry of Finance, البيان المالي, editions 2015/16, 2017/18 and 2018/19 to 2026/27,
+tables of taxes (actual columns) [@bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020;
+@bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2025; @bayan2026]; each fiscal year from
+the latest edition that gives it. The four groups add up to the total, up to rounding (±3
+million); the total equals that of the final account laws from 2015/16 (@tbl-budget). *How to
+read*: in 2024/25, taxes bring in 2,202 billion EGP, of which 1,208 billion from taxes on income
+and profits.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-taxes-constants
+#| tbl-cap: "Actual tax revenue by type, 2011/12-2024/25 (billion 2024/25 EGP, computed values)"
+tc = s.en_constants(s.impots_grands())
+ch = s.exercices_chaines()
+tc.columns = [f"{e} (a)" if e in ch else e for e in tc.columns]
+tableau(tc, 0)
+```
+:::
+
+*Source*: @tbl-taxes, deflated by the CAPMAS urban consumer price index as a fiscal-year average
+(base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
+**Computed values**: current amount × 2024/25 index / index of the fiscal year. (a) Index
+back-cast by chaining the published fiscal-year inflation rates (see the note to
+@tbl-chapitre4-constants). *How to read*: the 207 billion current EGP of taxes of 2011/12 are
+worth 1,215 billion 2024/25 EGP.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-taxes-pib
+#| tbl-cap: "Actual tax revenue by type, 2011/12-2024/25 (% of GDP, computed values)"
+tableau(s.en_part_du_pib(s.impots_grands()).dropna(axis=1, how="all"), 2)
+```
+:::
+
+*Source*: @tbl-taxes, divided by GDP at market prices (CAPMAS statistical yearbooks 2021 and
+2024; 2023/24 and 2024/25: notes of the Ministry of Planning, preliminary GDP)
+[@capmas-annuaire-2021; @capmas-annuaire-2024; @mped-pib-2023-24; @mped-pib-2024-25].
+**Computed values**. The caveats on the GDP series of @tbl-budget-pib apply.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-other-taxes
+#| tbl-cap: "Actual revenue of other taxes, 2011/12-2024/25 (billion current EGP)"
+tableau(s.impots_autres())
+```
+:::
+
+*Source*: as for @tbl-taxes, table "الضرائب الأخرى" ("الإيرادات الضريبية الأخرى" until the
+2017/18 edition). Each fiscal year comes as a whole from the latest edition that gives this
+table. "Resource development fee" (رسم تنمية الموارد): fees on travel tickets abroad,
+departure, quarries, vehicle licensing and new cars. "Tax on land and buildings": sum of the
+two published lines (one merged line for 2020/21 and 2021/22). "Other tax revenue" includes the
+entertainment tax, local fees, passport fees and cotton ginning fees. SUMED transit fees are no
+longer listed after 2018/19. Lines add up to the total, up to rounding (±3 million). *How to
+read*: in 2024/25, other taxes bring in 89 billion EGP, of which 34 billion from the resource
+development fee.
+
 ## Notes on the sources
 
 - **2015/16 to 2018/19**: the summaries of the final accounts published by the Ministry of
