@@ -151,9 +151,27 @@ Under the schedule of Law No. 175 of 2023, for $R = 100{,}000$ EGP: nothing on t
 30,000 EGP, 10 % on the next 15,000 EGP (1,500), 15 % on the next 15,000 EGP (2,250) and 20 % on
 the remaining 40,000 EGP (8,000), so $T = 1{,}500 + 2{,}250 + 8{,}000 = 11{,}750$ EGP.
 
-<!-- TODO (juriste) : articles de la loi 91/2005 définissant les catégories de revenu, les charges
-déductibles (lus ici d'après le registre ; l'arrondi est lu au JO, art. 8) ; exonération
-personnelle de 4 000 EGP lue au JO (art. 13/1) ; 20 000 EGP en 2024 (loi 7/2024, lue sur reproduction). -->
+The text of 2005 sets these rules as follows [@loi91-2005, *Gazette* p. 10-13]:
+
+- **Four categories of income** make up total net income (art. 6): wages and the like,
+  commercial or industrial activity, professional or non-commercial activity, and real estate.
+- **Wages** cover everything the taxpayer earns from work for others, with or without a
+  contract, regular or not, including bonuses, allowances, commissions, shares in profits and
+  benefits in cash or in kind (art. 9). Pensions and end-of-service awards are not taxed
+  (art. 12).
+- **Amounts earned by residents outside their main employer** are taxed at a flat 10 %, with no
+  deduction, and so are amounts paid to non-residents for services (art. 11).
+- **Besides the personal exemption**, art. 13 exempts the wage earner's social insurance
+  contributions, contributions to private insurance funds (Law No. 54 of 1975), life, health and
+  pension insurance premiums for the taxpayer, spouse and minor children, collective benefits in
+  kind (meals, transport, health care, work tools and clothing, housing provided for the work),
+  and the workers' share of distributed profits. Private insurance contributions and premiums
+  together are exempt up to 15 % of net income or 3,000 EGP, whichever is greater. Decree-law
+  No. 53 of 2014 amended this last paragraph; its text has not been read here.
+
+<!-- TODO (juriste) : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (plafond des
+primes d'assurance), charges déductibles des activités (art. 22-24) et revenus fonciers ;
+20 000 EGP en 2024 (loi 7/2024, lue sur reproduction). -->
 
 ## The reforms of the schedule {#sec-it-reforms}
 
@@ -311,13 +329,29 @@ by Law No. 175 of 2023, the last schedule read in the *Gazette* (@tbl-it-2023).
 
 : Schedule of art. 8 for total income up to 600,000 EGP, from 31 October 2023 {#tbl-it-2023}
 
-Source: Law No. 175 of 2023 [@loi175-2023]. Above 1,200,000 EGP of total income, the tax is
-25 % up to 1,200,000 EGP and 27.5 % beyond. Between 600,000 and 1,200,000 EGP, the classes
-withdraw the lower brackets as in 2020.
+Source: Law No. 175 of 2023 [@loi175-2023].
 
-<!-- TODO (juriste) : relever les classes intermédiaires (600 000-1 200 000) de la loi 175/2023 ;
-en-tête de la 6e classe imprimé « 1 000 000 » alors que la dernière commence à 1 200 000
-(coquille probable, corrigée par 7/2024) : à trancher avant de publier les classes. -->
+Above 600,000 EGP, each class of total income loses one more bracket, as in 2020. Since the
+2.5 % bracket is gone, the first class above 600,000 EGP is taxed at 10 % from the first pound,
+and the zero-rate band is withdrawn with it (@tbl-it-2023-classes).
+
+| Total annual net income (EGP) | Taxed from the first pound at | then |
+|:------------------------------|:------------------------------|:-----|
+| up to 600,000 | 0 % to 30,000 | 10 % to 45,000; 15 % to 60,000; 20 % to 200,000; 22.5 % to 400,000; 25 % above |
+| 600,000 to 700,000 | 10 % to 45,000 | the same brackets from 45,000 |
+| 700,000 to 800,000 | 15 % to 60,000 | the same brackets from 60,000 |
+| 800,000 to 900,000 | 20 % to 200,000 | the same brackets from 200,000 |
+| 900,000 to 1,200,000 | 22.5 % to 400,000 | 25 % above |
+| above 1,200,000 | 25 % to 1,200,000 | 27.5 % above |
+
+: Schedule of art. 8 by class of total income, from 31 October 2023 {#tbl-it-2023-classes}
+
+Source: Law No. 175 of 2023, art. 1 (*Gazette* No. 43 bis (ج) of 30 October 2023, p. 2-3)
+[@loi175-2023]. The heading of the fifth class is printed "above 900,000 and not exceeding
+1,000,000 EGP", whereas the last class starts above 1,200,000 EGP: the table leaves incomes
+between 1,000,000 and 1,200,000 EGP without a column. We read it, like the 2023 schedule it
+replaces and Law No. 7 of 2024, as a class ending at 1,200,000 EGP. Total annual net income is
+rounded down to the nearest ten pounds.
 
 Law No. 7 of 2024 (*Gazette* No. 7 bis (أ) of 21 February 2024) replaces this schedule for
 wages from 1 March 2024. Its text has so far been read only in a reproduction; its schedule will

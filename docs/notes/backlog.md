@@ -188,10 +188,15 @@
       `site/*.qmd`) — à corriger dans le socle.
 - [ ] Monnaie constante (r. 8-9) : bornes de cotisation et montants fixes du tabac — il faut un
       indice des prix calendaire (l'instantané n'a que des moyennes d'exercice, jusqu'à 2024/25).
-- [ ] IR : classes intermédiaires (600 000-1 200 000) de la loi 175/2023 à relever, avec la coquille
-      de l'en-tête « 1 000 000 » ; articles de la loi 91/2005 (catégories, charges ; le scan du JO est
-      désormais au corpus, `jo-loi-91-2005-ir-ar.pdf`) ; population couverte. (Exonération
-      personnelle avant 2013 : 4 000 EGP, lue au JO le 2026-12-10.)
+- [x] 2026-12-10 : IR — classes de la loi 175/2023 relevées sur l'image du JO (n° 43 مكرر (ج),
+      p. 2-3, filigrane « صورة إلكترونية ») : 600-700 000 dès 10 % (-45 000), 700-800 000 dès 15 %,
+      800-900 000 dès 20 %, 900 000-1 200 000 dès 22,5 % (en-tête imprimé « 1 000 000 », lu comme
+      1 200 000 et signalé), > 1 200 000 : 25 % puis 27,5 % ; publié `tbl-it-2023-classes`.
+      Loi 91/2005 lue en image (p. 10-13) : art. 6 (4 catégories), 9 (salaires), 11 (10 % hors
+      employeur principal), 12 (pensions), 13/2-7 (cotisations, primes, avantages collectifs ;
+      plafond 15 % ou 3 000 « أيهما أكبر ») ; publié dans § sec-it-calculation ; registre mis à jour.
+- [ ] IR : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (texte à trouver) ; charges
+      déductibles des activités (art. 22-24 de 91/2005) et revenus fonciers ; population couverte.
 - [ ] TVA : articles de déduction et de remboursement ; articulation impôt du tableau / taux
       général ; bornes de prix des cigarettes en 2026 (+12 %/an de 177/2023) ; liste des
       exonérations en vigueur ; arrêtés sur le seuil de 500 000.
