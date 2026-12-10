@@ -235,7 +235,7 @@ entries:
     acronyme: null
     statut: valide
     references: [loi148-2019]
-    voir_aussi: []
+    voir_aussi: [pension-complementaire]
     fr:
       terme: Salaire de cotisation
       definition: >
@@ -250,3 +250,76 @@ entries:
         within a floor and a ceiling (1,000 and 7,000 EGP on 1 January 2020, raised by 15 % each
         1 January for seven years, then according to inflation).
       synonymes: [أجر الاشتراك]
+
+  - id: pension-complementaire
+    acronyme: null
+    statut: valide
+    references: [dec2437-2021, loi148-2019]
+    voir_aussi: [salaire-cotisation]
+    fr:
+      terme: Pension complémentaire
+      definition: >
+        Régime facultatif (المعاش الإضافى) ouvert, sur demande et avant l'âge de la vieillesse, au
+        salarié dont le salaire dépasse le plafond du salaire de cotisation. Le salarié paie seul
+        10 % de la part du salaire au-delà du plafond, cette part n'étant retenue que jusqu'au
+        montant du plafond lui-même ; les cotisations vont à un compte personnel (règlement
+        2437/2021, art. 59 et 132-133 ; loi 148/2019, art. 38).
+      synonymes: [المعاش الإضافى]
+    en:
+      terme: Supplementary pension
+      definition: >
+        Voluntary scheme (المعاش الإضافى) open, on request and before old age, to an employee whose
+        wage exceeds the maximum contribution wage. The employee alone pays 10 % of the part of the
+        wage above the maximum, and this part counts only up to the maximum itself; the
+        contributions go to a personal account (regulations 2437/2021, art. 59 and 132-133; Law
+        No. 148 of 2019, art. 38).
+      synonymes: [المعاش الإضافى]
+
+  - id: assurance-sante-globale
+    acronyme: null
+    statut: valide
+    references: [loi2-2018, dec909-2018]
+    voir_aussi: [ticket-moderateur]
+    fr:
+      terme: Assurance santé universelle
+      definition: >
+        Assurance maladie obligatoire pour tous les citoyens vivant en Égypte (التأمين الصحي
+        الشامل), créée par la loi n° 2 de 2018, en vigueur depuis juillet 2018 et étendue
+        gouvernorat par gouvernorat en six phases (tableau 5). Elle est financée par des
+        cotisations sur les salaires, revenus et pensions, une contribution de 0,25 % du chiffre
+        d'affaires des entreprises, des prélèvements sur le tabac et la prise en charge par le
+        Trésor des personnes hors d'état de payer.
+      synonymes: [التأمين الصحي الشامل, assurance maladie globale]
+    en:
+      terme: Comprehensive health insurance
+      definition: >
+        Health insurance compulsory for all citizens living in Egypt (التأمين الصحي الشامل),
+        created by Law No. 2 of 2018, in force since July 2018 and extended governorate by
+        governorate in six phases (table 5). It is funded by contributions on wages, incomes and
+        pensions, a contribution of 0.25 % of firms' turnover, levies on tobacco, and the Treasury's
+        payment for persons unable to pay.
+      synonymes: [التأمين الصحي الشامل, universal health insurance]
+
+  - id: ticket-moderateur
+    acronyme: null
+    statut: valide
+    references: [loi2-2018]
+    voir_aussi: [assurance-sante-globale]
+    fr:
+      terme: Ticket modérateur
+      definition: >
+        Part du coût de certains services payée par l'assuré de l'assurance santé universelle
+        (loi 2/2018, tableau 3) : 100 EGP par visite à domicile ; 10 % du prix des médicaments,
+        jusqu'à 1 000 EGP (15 % à partir de la dixième année d'application) ; 10 % des examens
+        d'imagerie et de laboratoire, jusqu'à 750 EGP par cas ; 5 % d'un séjour hospitalier, jusqu'à
+        300 EGP chaque fois. Maladies chroniques et tumeurs en sont exemptées.
+      synonymes: [participation de l'assuré]
+    en:
+      terme: Co-payment
+      definition: >
+        Share of the cost of some services paid by the person insured under the comprehensive
+        health insurance (Law No. 2 of 2018, table 3): 100 EGP for a home visit; 10 % of the price
+        of medicines, up to 1,000 EGP (15 % from the tenth year of application); 10 % of imaging and
+        laboratory tests, up to 750 EGP per case; 5 % of a hospital stay, up to 300 EGP each time.
+        Chronic diseases and tumours are exempt.
+      synonymes: [user charge, cost sharing]

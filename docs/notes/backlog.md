@@ -42,6 +42,10 @@
 - [ ] Glossaire, suite : lier les autres occurrences (comment-constitue.qmd, tva.qmd « table »,
       impot-revenu « personal exemption », « zero-rate band », « tax reduction ») ; synonymes arabes
       des termes de l'IR à relever dans les textes (art. 8 et 13 de 91/2005, loi 26/2020).
+- [x] 2026-12-11 ter : 3 termes des cotisations (pension complémentaire, assurance santé
+      universelle, ticket modérateur ; 15 entrées), liés dans cotisations.qmd. Synonymes arabes :
+      seulement ceux lus dans la page (pas de terme arabe relevé pour le ticket modérateur, tableau 3
+      de 2/2018 à relire).
 - [ ] Ancres de registre `#r-…` pour les dates de réforme (règle 18a), lignée
       `dispositifs/takaful-karama.yml` (socle.dispositif).
 
@@ -183,6 +187,8 @@
 - [ ] Recettes de cotisations de la NOSI (comptes de l'Autorité, hors budget) et de l'assurance
       santé universelle : aucune source au corpus ; recherche web impossible le 2026-12-11
       (crédit Brave épuisé). Part de l'annuité art. 111 réglée en obligations, par exercice.
+      2026-12-11 (DuckDuckGo) : comptes de la NOSI non publiés, seulement la presse (voir
+      `introuvables.md`) ; rien de publiable.
 - [x] Impôts : réalisé 2011/12-2013/14 (éditions 2015/16 et 2017/18 du البيان المالي) : fait le
       2026-12-10 (série sources-mena 1 539 obs., registre verifie) ; figures, tableaux et prose de
       impot-revenu.qmd et tva.qmd étendus à 2011/12-2024/25.
@@ -216,13 +222,24 @@
       de la loi 2/2018 sur les cigarettes (75 piastres + 25 tous les trois ans, art. 40) ;
       art. 37 (imputation sur l'impôt du tableau) ; arrêtés sur le seuil de 500 000 ; règlement
       66/2017 (conditions de déduction et de remboursement).
-- [ ] Cotisations : taux accidents du travail par classe de risque ; date de la première hausse
-      d'un point (art. 19) ; pension complémentaire (règl. art. 59) ; bornes 2021-2026 dans un texte
-      publié ; règlement et calendrier par gouvernorat de la loi 2/2018.
+- [x] 2026-12-11 (point 5) : règlement 2437/2021 art. 57, 59-60, 132-133 lus (couche texte) :
+      accidents du travail 0,5-1 % selon le risque **sans barème publié**, taux réduit de moitié
+      (secteur public, employeurs autorisés) ; hausse d'un point « tous les sept ans à compter du
+      1/1/2020 » ; pension complémentaire facultative 10 %. Loi 2/2018 : loi d'émission art. 1, 3, 5
+      (en vigueur juillet 2018 ; chronologie corrigée : était « janvier 2018 »), tableaux 3 (ticket
+      modérateur), 4 (+7 %/an), 5 (six phases, `tbl-sc-uhi-phases`) lus sur fac-similé ; décret
+      909/2018 capturé (manshurat, fac-similé JO n° 18 مكرر (أ)) et lu (art. 4-7 du décret, art. 38,
+      46 du règlement) ; gouvernorats en service et cotisations des démunis (البيان المالي 2026/27 p. 127,
+      133). Référence `dec909-2018` ajoutée. Registre sources-mena mis à jour.
+- [ ] Cotisations, reste : barème des classes de risque (arrêté de l'Autorité ?) ; date effective
+      de la première hausse d'un point (1/1/2027 ?) ; bornes 2021-2026 dans un texte publié ; dates
+      de démarrage par gouvernorat (décisions) ; modifications de la loi 2/2018 ; prélèvements
+      affectés (tabac, péages, licences : montants de l'art. 40 non reportés dans la page).
 - [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `socle-engendrer`).
 - [ ] Lacunes documentaires inchangées : décret-loi 96/2015 introuvable (grille 2015-2017) ; JO
       d'origine de la loi 11/1991 (celui de 91/2005 trouvé le 2026-12-10) ; fin de l'impôt temporaire de 44/2014.
-- [ ] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) à ajouter.
+- [x] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) — faits le
+      2026-12-10 (salaire-cotisation, tableau-tva, classes-revenu).
 
 ## Corrections faites en route
 - 2026-12-08 : registre sources-mena, loi 12/2021 (2019/20) — l'« écart de 10 000 EGP » entre

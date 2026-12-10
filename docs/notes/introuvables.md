@@ -33,9 +33,14 @@ de la nature de la copie), au registre `sources-mena` et ici.
 - **Takāful et Karāma** : décisions de revalorisation 2016-2024 (aucune lue au journal ; août 2023
   annoncé par la presse) ; règlement de la loi 12/2025 (décision 522/2026, *Waqa'i* n° 138 تابع (ب))
   et décret des montants ; compte définitif détaillé du ministère de la Solidarité.
-- **Cotisations** : taux des accidents du travail par classe de risque ; bornes 2021-2026 dans un
-  texte publié (on n'a que les communiqués de l'Autorité) ; règlement de la loi 2/2018 (calendrier
-  par gouvernorat) ; recettes de cotisations de l'Autorité.
+- **Cotisations** : barème des classes de risque des accidents du travail (0,5 à 1 % ; le règlement
+  2437/2021, art. 60, n'en publie pas — arrêté de l'Autorité à chercher) ; bornes 2021-2026 dans un
+  texte publié (on n'a que les communiqués de l'Autorité) ; dates de démarrage de l'assurance santé
+  universelle par gouvernorat (plan du ministre de la Santé, décret 909/2018 art. 5 ; le règlement
+  909/2018 et les tableaux 3-5 de la loi 2/2018 sont lus depuis le 2026-12-11) ; recettes de
+  cotisations de l'Autorité (NOSI) : comptes non publiés ; seules pistes, la presse (masrawy.com
+  6/10/2026 « 1250 مليار جنيه اشتراكات » ?, youm7 12/5/2024 budget de l'Autorité 639 Md, ahram
+  gate n° 4703325 : compte final 2022/23 approuvé en Conseil des ministres) — non publiables.
 - **IR** : population couverte (contribuables salariés, part exonérée).
 - **Budget** : origine des « autres recettes » 2023/24 ; réalisé 2008/09-2014/15.
 

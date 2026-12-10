@@ -14,7 +14,7 @@ Egyptian pounds (EGP) per month.
 
 This chapter covers the contributions levied on wages and other incomes to finance social
 insurance — pensions, end-of-service gratuity, work injury, sickness and unemployment — and the
-comprehensive health insurance. Law No. 148 of 2019, in force since 1 January 2020, sets the
+[*comprehensive health insurance*](#g-assurance-sante-globale). Law No. 148 of 2019, in force since 1 January 2020, sets the
 rates of social insurance (art. 19, 36, 46, 70 and 86); its regulations set the limits of the
 wage on which they are levied (art. 53). Law No. 2 of 2018 sets the contributions to the new
 health insurance, introduced governorate by governorate (art. 40).
@@ -99,26 +99,40 @@ the contribution wage.
 
 : Social insurance contribution rates for employees, from 1 January 2020 {#tbl-sc-rates}
 
-Source: Law No. 148 of 2019 [@loi148-2019]. The work injury rate rises from 0.5 % up to 1 %
-according to the risk of the activity, set by the regulations; the sickness rate of the employer
-is 3 % or 3.25 % according to the category of employee. Where the comprehensive health insurance
+Source: Law No. 148 of 2019 [@loi148-2019]; implementing regulations, art. 57-60
+[@dec2437-2021]. The work injury rate for cash benefits rises from 0.5 % up to 1 % according to
+the degree of risk of the activity of the firm. The implementing regulations repeat this rule
+but publish no scale of risk classes (art. 60). The rate is halved for the State administration,
+public bodies, the public sector and the public business sector, which pay the wage compensation
+and travel costs themselves. It is also halved for other employers whom the head of the Authority
+allows to do the same, for one year, renewable. The sickness rate of the employer is 3 % or
+3.25 % according to the category of employee. Where the comprehensive health insurance
 applies, its own contributions replace the medical care contributions (@sec-sc-uhi). The
 gratuity contributions are paid into a personal account of the insured person.
 
-The old-age rate rises by one point every seven years, half for the employer and half for the
-employee, up to 26 % (art. 19). Self-employed persons and employers (second category) and
+The old-age rate rises by one point every seven years from 1 January 2020, half for the employer
+and half for the employee, up to 26 % (art. 19 of the law, art. 57 of the regulations). For
+irregular workers, the rise is shared between the Treasury and the insured person, within the
+annual payment of the Treasury. Self-employed persons and employers (second category) and
 Egyptian workers abroad (third category) pay 21 % of the income they choose from a schedule
 annexed to the regulations. For irregular workers (fourth category), the contribution is 9 % of
 the minimum contribution wage, and the Treasury adds 12 %.
 
-<!-- TODO (juriste) : taux par classe de risque des accidents du travail (règlement) ; date de la
-première hausse d'un point de l'art. 19 ; pension complémentaire (règlement art. 59, 10 %). -->
+An employee whose wage exceeds the maximum contribution wage may join a [*supplementary pension*](#g-pension-complementaire)
+(المعاش الإضافى), on request, before reaching old age. The employee alone pays 10 % of the part
+of the wage above the maximum, and this part counts only up to the maximum itself. Employers and
+self-employed persons may join if they contribute on the highest income of the schedule. The
+contributions go to a personal account (regulations, art. 59 and 132-133; law, art. 38).
+
+<!-- TODO (juriste) : barème des classes de risque des accidents du travail (le règlement 2437/2021
+n'en publie pas : arrêté du président de l'Autorité ?) ; date effective de la première hausse
+d'un point (« كل سبع سنوات اعتبارا من 2020/1/1 », soit le 1/1/2027 si l'on compte sept ans). -->
 
 ::: {.chronologie-repliable titre="Social contributions: texts, rates and limits, 2018-2026"}
 
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
-| January 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, art. 40 and tables 1-2 [@loi2-2018] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
+| July 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, issuing law art. 3 and 5, art. 40 and tables 1-5 [@loi2-2018] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
 | 20 August 2019 []{#r-sc-2019} | step | Law No. 148 of 2019, art. 111-114 [@loi148-2019] | Annual payment of the Treasury: 160.5 billion EGP, +5.7 % a year for fifty years |
 | 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
 | 28 September 2021 []{#r-sc-2021} | step | Decree No. 2437 of 2021, art. 53 [@dec2437-2021] | Contribution wage between 1,000 and 7,000 EGP on 1 January 2020, +15 % a year |
@@ -155,8 +169,39 @@ not published for these years.
 
 ## Comprehensive health insurance {#sec-sc-uhi}
 
-Law No. 2 of 2018 creates a comprehensive health insurance (التأمين الصحي الشامل), applied
-gradually, governorate by governorate. Its contributions are set by art. 40 and tables 1-2.
+Law No. 2 of 2018 creates a comprehensive health insurance (التأمين الصحي الشامل). The law was
+published on 11 January 2018 and came into force the day after six months had passed, in July
+2018 (issuing law, art. 5). It is compulsory for all citizens living in Egypt. It applies
+gradually, governorate by governorate, following six phases listed in table 5 of the law (issuing
+law, art. 3). Until the system starts in their governorate, insured persons keep the health
+insurance of the former laws.
+
+| Phase | Governorates |
+|:------|:-------------|
+| 1 | Port Said, Suez, Ismailia, South Sinai, North Sinai |
+| 2 | Aswan, Luxor, Qena, Matrouh, Red Sea |
+| 3 | Alexandria, Beheira, Damietta, Sohag, Kafr El-Sheikh |
+| 4 | Assiut, New Valley, Fayoum, Minya, Beni Suef |
+| 5 | Dakahlia, Sharqia, Gharbia, Monufia |
+| 6 | Cairo, Giza, Qalyubia |
+
+: Phases of application of the comprehensive health insurance, Law No. 2 of 2018, table 5 {#tbl-sc-uhi-phases}
+
+The law does not date the phases. Its implementing regulations leave the timetable to an
+executive plan adopted by decision of the Minister of Health, covering all governorates within
+fifteen years at most (decree, art. 4-5) [@dec909-2018]. The plan weighs, for each phase and
+governorate, the health facilities, staff and financial means, including the share of persons
+unable to pay. According to the financial statement for 2026/27, the system
+runs in full in six governorates (Port Said, South Sinai, Ismailia, Luxor, Aswan and Suez); the
+plan for 2026/27 is to reach 75 % of Minya and 25 % of Matrouh [@bayan2026]. North Sinai, in the
+first phase, is not among the six.
+
+Its contributions are set by art. 40 and tables 1-2. They are due on all the income of the
+worker, from one job or more. The social insurance fund collects them and pays them over to the
+health insurance authority each month, by the middle of the second month at the latest
+(regulations, art. 38). The Ministry of Finance collects the contribution of 0.25 % of the annual
+revenue of firms and public economic bodies, assessed on the financial report filed with the
+Tax Authority (art. 46).
 
 | Contributor | Rate | Base |
 |:------------|-----:|:-----|
@@ -173,9 +218,23 @@ gradually, governorate by governorate. Its contributions are set by art. 40 and 
 
 Source: Law No. 2 of 2018, art. 40 and tables 1-2 [@loi2-2018].
 
+The insured person also pays a share of the cost of some services, a
+[*co-payment*](#g-ticket-moderateur) (table 3): 100 EGP for a home
+visit; 10 % of the price of medicines, up to 1,000 EGP, rising to 15 % in the tenth year of
+application; 10 % of the cost of imaging and laboratory tests, up to 750 EGP per case; 5 % of a
+hospital stay, up to 300 EGP each time. Medicines, tests and hospital stays for chronic diseases
+and tumours are free of these shares. A note under table 4 raises the fixed amounts "mentioned
+above", including the national minimum wage, by 7 % a year.
+
+The Treasury pays the contributions of persons unable to pay, at 5 % of the national minimum wage
+(table 4). In the budget, this line amounts to 588 million EGP in 2023/24 and 2,399 million in
+2024/25 (actual), 4,979 million in the budget for 2025/26 and 15,725 million in the draft budget
+for 2026/27 [@bayan2026].
+
 The law also allocates to the insurance a levy of 75 piastres on each packet of cigarettes, raised
 by 25 piastres every three years up to 1.50 EGP. The solidarity contribution of firms was not
 deductible from income tax; Law No. 151 of 2026 makes it deductible (@sec-it-2026).
 
-<!-- TODO (documentaliste) : règlement d'exécution de la loi 2/2018, tableaux 3-5 (calendrier par
-gouvernorat), gouvernorats couverts par année ; modifications de la loi. -->
+<!-- TODO (documentaliste) : dates de démarrage par gouvernorat (décisions du ministre de la Santé
+ou du Premier ministre) ; modifications de la loi 2/2018 ; recettes de cotisations de l'Autorité
+du système (comptes hors budget). -->

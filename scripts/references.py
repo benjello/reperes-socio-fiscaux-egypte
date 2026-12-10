@@ -257,6 +257,9 @@ REFS = [
     loi("loi2-2018", "Law No. 2 of 2018 on the comprehensive health insurance system",
         (2018, 1, 11), "الجريدة الرسمية No. 2 تابع (ب) of 11 January 2018.",
         "https://manshurat.org/node/22914"),
+    loi("dec909-2018", "Prime Minister's decree No. 909 of 2018 issuing the implementing regulations of the "
+        "Comprehensive Health Insurance Law", (2018, 5, 8), "الجريدة الرسمية No. 18 مكرر (أ) of 8 May 2018.",
+        "https://manshurat.org/node/44092"),
     *[{"id": f"nosi-bornes-{a}", "type": "webpage",
        "title": f"Minimum and maximum contribution wage from 1 January {a} (notice of the Authority)",
        "author": [{"literal": "National Organization for Social Insurance (Egypt)"}],
